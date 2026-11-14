@@ -1,0 +1,2185 @@
+{
+ "schema": 1,
+ "bereiche": [
+  {
+   "id": "zv",
+   "titel": "Zahl und Variable"
+  },
+  {
+   "id": "fr",
+   "titel": "Form und Raum"
+  },
+  {
+   "id": "gf",
+   "titel": "Grössen, Funktionen, Daten und Zufall"
+  }
+ ],
+ "themen": [
+  {
+   "id": "M1K1",
+   "klasse": 1,
+   "kapitel": 1,
+   "titel": "Kongruenzabbildungen",
+   "bereich": "fr",
+   "teile": [
+    {
+     "id": "1a",
+     "titel": "Die Achsensymmetrie",
+     "lernziele": [
+      {
+       "id": "M1K1-1a-1",
+       "text": "Ich kann achsensymmetrische Figuren erkennen und ihre Symmetrieachsen einzeichnen."
+      },
+      {
+       "id": "M1K1-1a-2",
+       "text": "Ich kann geometrische Grundfiguren benennen und nach ihren Symmetrieachsen klassifizieren."
+      },
+      {
+       "id": "M1K1-1a-3",
+       "text": "Ich kann eine unvollständige achsensymmetrische Figur zu einer gegebenen Achse ergänzen."
+      }
+     ]
+    },
+    {
+     "id": "1b",
+     "titel": "Die Drehsymmetrie",
+     "lernziele": [
+      {
+       "id": "M1K1-1b-1",
+       "text": "Ich kann drehsymmetrische Figuren erkennen und den kleinsten Drehwinkel bestimmen."
+      },
+      {
+       "id": "M1K1-1b-2",
+       "text": "Ich kann eine unvollständige drehsymmetrische Figur ergänzen und erkenne die Punktsymmetrie als Spezialfall."
+      }
+     ]
+    },
+    {
+     "id": "1c",
+     "titel": "Die Achsenspiegelung",
+     "lernziele": [
+      {
+       "id": "M1K1-1c-1",
+       "text": "Ich kann einen Punkt oder eine Figur an einer Spiegelachse spiegeln."
+      },
+      {
+       "id": "M1K1-1c-2",
+       "text": "Ich kann die Mittelsenkrechte einer Strecke konstruieren."
+      },
+      {
+       "id": "M1K1-1c-3",
+       "text": "Ich kann die Winkelhalbierende eines Winkels konstruieren."
+      },
+      {
+       "id": "M1K1-1c-4",
+       "text": "Ich kann bei zwei sich schneidenden Geraden die Winkelhalbierenden konstruieren."
+      },
+      {
+       "id": "M1K1-1c-5",
+       "text": "Ich kann die Mittelparallele zu zwei parallelen Geraden konstruieren und weiss, wo sie angewendet wird."
+      },
+      {
+       "id": "M1K1-1c-6",
+       "text": "Ich kann zu einer Original- und einer Bildfigur die Spiegelachse konstruieren."
+      }
+     ]
+    },
+    {
+     "id": "1d",
+     "titel": "Die Punktspiegelung",
+     "lernziele": [
+      {
+       "id": "M1K1-1d-1",
+       "text": "Ich kann einen Punkt oder eine Figur an einem Spiegelzentrum spiegeln (Punktspiegelung)."
+      },
+      {
+       "id": "M1K1-1d-2",
+       "text": "Ich kann das Spiegelzentrum zu einer Original- und Bildfigur konstruieren und kenne den Zusammenhang zur Achsenspiegelung."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M1K2",
+   "klasse": 1,
+   "kapitel": 2,
+   "titel": "Natürliche Zahlen",
+   "bereich": "zv",
+   "teile": [
+    {
+     "id": "2a",
+     "titel": "Potenzen / Regeln und Gesetze",
+     "lernziele": [
+      {
+       "id": "M1K2-2a-1",
+       "text": "Ich kann erklären, was Basis, Hochzahl und Potenz sind, und Potenzen ausrechnen."
+      },
+      {
+       "id": "M1K2-2a-2",
+       "text": "Ich kann Terme mit der «Punkt-vor-Strich»-Regel und den Klammerregeln richtig berechnen."
+      },
+      {
+       "id": "M1K2-2a-3",
+       "text": "Ich kann Zahlen auf dem Zahlenstrahl markieren, ihren Stellenwert angeben und grosse Zahlen lesen."
+      }
+     ]
+    },
+    {
+     "id": "2b",
+     "titel": "Variablen",
+     "lernziele": [
+      {
+       "id": "M1K2-2b-1",
+       "text": "Ich kann für einen Sachverhalt einen Term mit einer oder zwei Variablen notieren."
+      },
+      {
+       "id": "M1K2-2b-2",
+       "text": "Ich kann in einen Term Zahlenwerte für die Variablen einsetzen und den Wert berechnen."
+      }
+     ]
+    },
+    {
+     "id": "2c",
+     "titel": "Teiler, Vielfache und Primzahlen",
+     "lernziele": [
+      {
+       "id": "M1K2-2c-1",
+       "text": "Ich kann Teiler und Vielfache einer Zahl bestimmen und alle Teiler einer Zahl systematisch finden."
+      },
+      {
+       "id": "M1K2-2c-2",
+       "text": "Ich kann Primzahlen erkennen und eine Zahl in Primfaktoren zerlegen."
+      },
+      {
+       "id": "M1K2-2c-3",
+       "text": "Ich kann ggT und kgV zweier Zahlen bestimmen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M1K3",
+   "klasse": 1,
+   "kapitel": 3,
+   "titel": "Daten, Grössen und Prozente",
+   "bereich": "gf",
+   "teile": [
+    {
+     "id": "3a",
+     "titel": "Daten darstellen",
+     "lernziele": [
+      {
+       "id": "M1K3-3a-1",
+       "text": "Ich kann Daten auszählen, in einer Tabelle darstellen und daraus ein Säulendiagramm zeichnen."
+      },
+      {
+       "id": "M1K3-3a-2",
+       "text": "Ich kann Aussagen aus Diagrammen herauslesen, Bruchteile berechnen und Veränderungen in einem Liniendiagramm beschreiben."
+      }
+     ]
+    },
+    {
+     "id": "3b",
+     "titel": "Grössen und Prozente",
+     "lernziele": [
+      {
+       "id": "M1K3-3b-1",
+       "text": "Ich kann Längen, Hohlmasse und Gewichte abschätzen und in andere Masseinheiten umrechnen."
+      },
+      {
+       "id": "M1K3-3b-2",
+       "text": "Ich kann Zeiten umrechnen sowie Additionen und Subtraktionen mit Zeiten durchführen."
+      },
+      {
+       "id": "M1K3-3b-3",
+       "text": "Ich kann Prozentanteile von Grössen berechnen und zwischen Prozenten und Brüchen umrechnen."
+      }
+     ]
+    },
+    {
+     "id": "3c",
+     "titel": "Flächen und Volumen",
+     "lernziele": [
+      {
+       "id": "M1K3-3c-1",
+       "text": "Ich kann Flächeninhalte abschätzen und zwischen den (100-teiligen) Flächenmasseinheiten umrechnen."
+      },
+      {
+       "id": "M1K3-3c-2",
+       "text": "Ich kann Rauminhalte abschätzen, zwischen den (1000-teiligen) Raummasseinheiten umrechnen und kenne den Zusammenhang zu den Hohlmassen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M1K4",
+   "klasse": 1,
+   "kapitel": 4,
+   "titel": "Körper und ihr Aufbau",
+   "bereich": "fr",
+   "teile": [
+    {
+     "id": "4a",
+     "titel": "Geometrische Körper und ihre Netze",
+     "lernziele": [
+      {
+       "id": "M1K4-4a-1",
+       "text": "Ich kann Ecken, Kanten und Flächen eines Körpers bestimmen und verschiedene Würfelnetze finden."
+      },
+      {
+       "id": "M1K4-4a-2",
+       "text": "Ich kann entscheiden, ob ein Netz ein Würfelnetz ist, und einen Fehler korrigieren."
+      },
+      {
+       "id": "M1K4-4a-3",
+       "text": "Ich kann Grund-, Deck- und Seitenflächen bei Prismen und Pyramiden unterscheiden und Körper benennen."
+      },
+      {
+       "id": "M1K4-4a-4",
+       "text": "Ich kann geometrische Körper in Alltagsgegenständen erkennen und benennen."
+      },
+      {
+       "id": "M1K4-4a-5",
+       "text": "Ich kann Netze von Körpern erkennen, Klebelaschen einzeichnen und den Polyedersatz von Euler anwenden."
+      }
+     ]
+    },
+    {
+     "id": "4b",
+     "titel": "Körper und ihre Ansichten",
+     "lernziele": [
+      {
+       "id": "M1K4-4b-1",
+       "text": "Ich kann bei einem Würfelkörper die Anzahl Würfel bestimmen und seine Lageveränderungen (kippen, drehen) beschreiben."
+      },
+      {
+       "id": "M1K4-4b-2",
+       "text": "Ich kann die drei Ansichten eines Würfelkörpers skizzieren und die Kanten im Innern fett markieren."
+      },
+      {
+       "id": "M1K4-4b-3",
+       "text": "Ich kann einen Körper aus seinen drei Ansichten bauen oder skizzieren und weiss, welche Körper welche Öffnungen ausfüllen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M1K6",
+   "klasse": 1,
+   "kapitel": 6,
+   "titel": "Ganze Zahlen",
+   "bereich": "zv",
+   "teile": [
+    {
+     "id": "6a",
+     "titel": "Negative Zahlen oder das «Unter-Null»",
+     "lernziele": [
+      {
+       "id": "M1K6-6a-1",
+       "text": "Ich kann mit der Zahlengeraden Rechnungen lösen, die in den Minusbereich gehen."
+      },
+      {
+       "id": "M1K6-6a-2",
+       "text": "Ich kann ganze Zahlen auf der Zahlengeraden markieren, vergleichen und ihre Gegenzahl bestimmen."
+      }
+     ]
+    },
+    {
+     "id": "6b",
+     "titel": "Koordinaten",
+     "lernziele": [
+      {
+       "id": "M1K6-6b-1",
+       "text": "Ich kann in einem Koordinatensystem Punkte einzeichnen und ihre Koordinaten ablesen."
+      },
+      {
+       "id": "M1K6-6b-2",
+       "text": "Ich kann bei Karten mit einem Massstab Kartendistanzen in wahre Distanzen umrechnen und umgekehrt."
+      }
+     ]
+    },
+    {
+     "id": "6c",
+     "titel": "Grundoperationen",
+     "lernziele": [
+      {
+       "id": "M1K6-6c-1",
+       "text": "Ich kann mit negativen ganzen Zahlen multiplizieren und dividieren."
+      },
+      {
+       "id": "M1K6-6c-2",
+       "text": "Ich kann Potenzen mit ganzzahliger Basis berechnen und voraussagen, ob das Ergebnis positiv oder negativ ist."
+      },
+      {
+       "id": "M1K6-6c-3",
+       "text": "Ich kann mit einem vorgegebenen Term Temperaturen zwischen Fahrenheit und Celsius umrechnen und kenne Windchill sowie Kelvin."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M1K7",
+   "klasse": 1,
+   "kapitel": 7,
+   "titel": "Ebene Figuren",
+   "bereich": "fr",
+   "teile": [
+    {
+     "id": "7a",
+     "titel": "Umfang und Flächeninhalt von Rechtecken",
+     "lernziele": [
+      {
+       "id": "M1K7-7a-1",
+       "text": "Ich kann Umfang und Flächeninhalt eines Rechtecks berechnen."
+      },
+      {
+       "id": "M1K7-7a-2",
+       "text": "Ich kann den Flächeninhalt zusammengesetzter Figuren mit der Zerlegungsmethode berechnen."
+      },
+      {
+       "id": "M1K7-7a-3",
+       "text": "Ich kann den Flächeninhalt zusammengesetzter Figuren mit der Ergänzungsmethode berechnen."
+      },
+      {
+       "id": "M1K7-7a-4",
+       "text": "Ich kann zusammengesetzte Figuren zu einer vorgegebenen Fläche zeichnen und finde mehrere Lösungen."
+      }
+     ]
+    },
+    {
+     "id": "7b",
+     "titel": "Vielfalt der Vierecksformen",
+     "lernziele": [
+      {
+       "id": "M1K7-7b-1",
+       "text": "Ich kann ein Parallelenviereck aus gegebenen Stücken konstruieren."
+      },
+      {
+       "id": "M1K7-7b-2",
+       "text": "Ich kann den Flächeninhalt der verschiedenen Viereckstypen berechnen."
+      }
+     ]
+    },
+    {
+     "id": "7c",
+     "titel": "Dreiecke – die halben Vierecke",
+     "lernziele": [
+      {
+       "id": "M1K7-7c-1",
+       "text": "Ich kann die Eckpunkte, Seiten und Winkel eines Dreiecks benennen und die Winkelsumme anwenden."
+      },
+      {
+       "id": "M1K7-7c-2",
+       "text": "Ich kann Dreiecke nach ihren Seiten und Winkeln in die sieben Dreiecktypen einteilen."
+      },
+      {
+       "id": "M1K7-7c-3",
+       "text": "Ich kann die Höhen eines Dreiecks konstruieren und weiss, wo der Höhenschnittpunkt liegt."
+      },
+      {
+       "id": "M1K7-7c-4",
+       "text": "Ich kann den Flächeninhalt eines Dreiecks berechnen."
+      },
+      {
+       "id": "M1K7-7c-5",
+       "text": "Ich kann Schwerlinien und den Schwerpunkt eines Dreiecks konstruieren und kenne das Teilverhältnis 2:1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M1K8",
+   "klasse": 1,
+   "kapitel": 8,
+   "titel": "Rechnen mit Variablen",
+   "bereich": "zv",
+   "teile": [
+    {
+     "id": "8a",
+     "titel": "Terme und Termumformungen",
+     "lernziele": [
+      {
+       "id": "M1K8-8a-1",
+       "text": "Ich kann Situationen mit Variablen und Termen beschreiben (vom Text zum Term)."
+      },
+      {
+       "id": "M1K8-8a-2",
+       "text": "Ich kann gleichwertige Terme erkennen und zusammenfassen."
+      },
+      {
+       "id": "M1K8-8a-3",
+       "text": "Ich kann Umfang und Flächeninhalt geometrischer Figuren mit Variablen ausdrücken."
+      }
+     ]
+    },
+    {
+     "id": "8b",
+     "titel": "Gleichungen",
+     "lernziele": [
+      {
+       "id": "M1K8-8b-1",
+       "text": "Ich kann lineare Gleichungen mit Äquivalenzumformungen lösen und die Lösung überprüfen."
+      },
+      {
+       "id": "M1K8-8b-2",
+       "text": "Ich kann Textaufgaben in eine Gleichung umwandeln und lösen (Textgleichungen)."
+      },
+      {
+       "id": "M1K8-8b-3",
+       "text": "Ich kann einfache Formeln nach einer anderen Variablen auflösen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M1K9",
+   "klasse": 1,
+   "kapitel": 9,
+   "titel": "Würfel und Quader",
+   "bereich": "fr",
+   "teile": [
+    {
+     "id": "9a",
+     "titel": "Körper untersuchen und skizzieren",
+     "lernziele": [
+      {
+       "id": "M1K9-9a-1",
+       "text": "Ich kann Würfel und Würfelkörper auf Punktpapier skizzieren."
+      },
+      {
+       "id": "M1K9-9a-2",
+       "text": "Ich kann Würfelkörper auf Häuschenpapier skizzieren und Baupläne lesen."
+      },
+      {
+       "id": "M1K9-9a-3",
+       "text": "Ich kann einen Würfelkörper in Gedanken drehen oder kippen und seine neue Lage skizzieren."
+      },
+      {
+       "id": "M1K9-9a-4",
+       "text": "Ich kann Drei- und Vierecke innerhalb eines Würfels erkennen und beschreiben."
+      }
+     ]
+    },
+    {
+     "id": "9b",
+     "titel": "Volumen und Oberflächeninhalt",
+     "lernziele": [
+      {
+       "id": "M1K9-9b-1",
+       "text": "Ich kann zwischen Raummass und Hohlmass umrechnen."
+      },
+      {
+       "id": "M1K9-9b-2",
+       "text": "Ich kann das Volumen von Würfel und Quader berechnen."
+      },
+      {
+       "id": "M1K9-9b-3",
+       "text": "Ich kann das Volumen von zusammengesetzten Körpern aus Quadern berechnen."
+      },
+      {
+       "id": "M1K9-9b-4",
+       "text": "Ich kann den Oberflächeninhalt von Würfel und Quader berechnen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M2K1",
+   "klasse": 2,
+   "kapitel": 1,
+   "titel": "Rationale Zahlen",
+   "bereich": "zv",
+   "teile": [
+    {
+     "id": "1a",
+     "titel": "Brüche",
+     "lernziele": [
+      {
+       "id": "M2K1-1a-1",
+       "text": "Ich kann Teile von Figuren mit Hilfe von Brüchen beschreiben."
+      },
+      {
+       "id": "M2K1-1a-2",
+       "text": "Ich kann gleichwertige Brüche durch Kürzen oder Erweitern erzeugen."
+      },
+      {
+       "id": "M2K1-1a-3",
+       "text": "Ich kann Brüche der Grösse nach ordnen."
+      },
+      {
+       "id": "M2K1-1a-4",
+       "text": "Ich kann positive und negative Brüche in Dezimalzahlen umrechnen und ordnen."
+      },
+      {
+       "id": "M2K1-1a-5",
+       "text": "Ich kann einen Teil des Ganzen als Bruch, als Dezimalzahl und als Prozentzahl schreiben."
+      }
+     ]
+    },
+    {
+     "id": "1b",
+     "titel": "Grundoperation mit Brüchen",
+     "lernziele": [
+      {
+       "id": "M2K1-1b-1",
+       "text": "Ich kann Brüche addieren und subtrahieren."
+      },
+      {
+       "id": "M2K1-1b-2",
+       "text": "Ich kann Klammerterme mit Brüchen umformen und ausrechnen."
+      },
+      {
+       "id": "M2K1-1b-3",
+       "text": "Ich kann Anteile (Bruchteile) vom Ganzen berechnen."
+      },
+      {
+       "id": "M2K1-1b-4",
+       "text": "Ich kann Brüche multiplizieren."
+      },
+      {
+       "id": "M2K1-1b-5",
+       "text": "Ich kann Brüche dividieren."
+      },
+      {
+       "id": "M2K1-1b-6",
+       "text": "Ich kann Terme mit Variablen, Klammern und Brüchen vereinfachen."
+      }
+     ]
+    },
+    {
+     "id": "1c",
+     "titel": "Gleichungen, Folgen und Wurzeln",
+     "lernziele": [
+      {
+       "id": "M2K1-1c-1",
+       "text": "Ich kann Gleichungen mit Brüchen lösen."
+      },
+      {
+       "id": "M2K1-1c-2",
+       "text": "Ich kann Gleichungen mit Brüchen aufstellen und lösen."
+      },
+      {
+       "id": "M2K1-1c-3",
+       "text": "Ich kann Wurzeln mit dem Taschenrechner bestimmen."
+      },
+      {
+       "id": "M2K1-1c-4",
+       "text": "Ich kann Wurzeln und Potenzen auf dem Zahlenstrahl ungefähr lokalisieren und der Grösse nach ordnen. (ohne TR)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M2K2",
+   "klasse": 2,
+   "kapitel": 2,
+   "titel": "Pythagoras",
+   "bereich": "fr",
+   "teile": [
+    {
+     "id": "2a",
+     "titel": "Die Sätze von Thales und Pythagoras",
+     "lernziele": [
+      {
+       "id": "M2K2-2a-1",
+       "text": "Ich kann den Satz des Thales erklären und anwenden."
+      },
+      {
+       "id": "M2K2-2a-2",
+       "text": "Ich kann den Satz von Pythagoras formulieren und die Grundidee eines Beweises nachvollziehen."
+      },
+      {
+       "id": "M2K2-2a-3",
+       "text": "Ich kann im rechtwinkligen Dreieck die Hypotenuse berechnen, wenn beide Katheten bekannt sind."
+      },
+      {
+       "id": "M2K2-2a-4",
+       "text": "Ich kann im rechtwinkligen Dreieck eine Kathete berechnen, wenn die Hypotenuse und die andere Kathete bekannt sind."
+      },
+      {
+       "id": "M2K2-2a-5",
+       "text": "Ich kann die Diagonale im Rechteck und Quadrat sowie die Höhe im gleichseitigen Dreieck berechnen."
+      },
+      {
+       "id": "M2K2-2a-6",
+       "text": "Ich kann mit dem Satz von Pythagoras Distanzen zwischen Punkten im Koordinatensystem berechnen."
+      }
+     ]
+    },
+    {
+     "id": "2c",
+     "titel": "Die Umkehrung des Satzes von Pythagoras",
+     "lernziele": [
+      {
+       "id": "M2K2-2c-1",
+       "text": "Ich kann mit der Umkehrung des Satzes von Pythagoras prüfen, ob ein Dreieck rechtwinklig ist."
+      }
+     ]
+    },
+    {
+     "id": "2d",
+     "titel": "Anwendungen im Raum",
+     "lernziele": [
+      {
+       "id": "M2K2-2d-1",
+       "text": "Ich kann mit dem Satz von Pythagoras Streckenlängen im Raum berechnen (Raumdiagonale von Würfel und Quader) und auf Alltagssituationen anwenden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M2K3",
+   "klasse": 2,
+   "kapitel": 3,
+   "titel": "Funktionale Zusammenhänge",
+   "bereich": "gf",
+   "teile": [
+    {
+     "id": "3a",
+     "titel": "Zuordnungen und Abhängigkeiten",
+     "lernziele": [
+      {
+       "id": "M2K3-3a-1",
+       "text": "Ich kann Wertepaare in einer Tabelle protokollieren und in einem Koordinatensystem darstellen."
+      },
+      {
+       "id": "M2K3-3a-2",
+       "text": "Ich kann einem Füllgraphen die passende Gefässform zuordnen und meine Zuordnung begründen."
+      },
+      {
+       "id": "M2K3-3a-3",
+       "text": "Ich kann einen Weg-Zeit-Graphen interpretieren und einzelne Bewegungsabschnitte beschreiben."
+      },
+      {
+       "id": "M2K3-3a-4",
+       "text": "Ich kann eine Wegbeschreibung den passenden Abschnitten eines Graphen zuordnen und selbst einen Graphen skizzieren."
+      }
+     ]
+    },
+    {
+     "id": "3b",
+     "titel": "Proportionalität",
+     "lernziele": [
+      {
+       "id": "M2K3-3b-1",
+       "text": "Ich kann entscheiden, ob zwei Grössen proportional zueinander sind."
+      },
+      {
+       "id": "M2K3-3b-2",
+       "text": "Ich kann Sachprobleme mit proportionalen Grössen mithilfe von Operatoren lösen."
+      },
+      {
+       "id": "M2K3-3b-3",
+       "text": "Ich kann Sachprobleme mit proportionalen Grössen mit einer Verhältnisgleichung lösen."
+      }
+     ]
+    },
+    {
+     "id": "3c",
+     "titel": "Umgekehrte Proportionalität",
+     "lernziele": [
+      {
+       "id": "M2K3-3c-1",
+       "text": "Ich kann entscheiden, ob zwei Grössen proportional, umgekehrt proportional oder weder noch sind."
+      },
+      {
+       "id": "M2K3-3c-2",
+       "text": "Ich kann bei umgekehrt proportionalen Grössen den unbekannten Wert mit Umkehroperatoren berechnen."
+      },
+      {
+       "id": "M2K3-3c-3",
+       "text": "Ich kann den Graphen einer proportionalen Abhängigkeit zeichnen und Wertepaare ablesen."
+      },
+      {
+       "id": "M2K3-3c-4",
+       "text": "Ich kann Sachprobleme mit einer Produktgleichung lösen und das Ergebnis auf Sinnhaftigkeit prüfen."
+      },
+      {
+       "id": "M2K3-3c-5",
+       "text": "Ich kann den Winkel bestimmen, den ein Zeiger einer Uhr in einer bestimmten Zeit überstreicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M2K4",
+   "klasse": 2,
+   "kapitel": 4,
+   "titel": "Prisma und Pyramide",
+   "bereich": "fr",
+   "teile": [
+    {
+     "id": "4a",
+     "titel": "Das gerade Prisma",
+     "lernziele": [
+      {
+       "id": "M2K4-4a-1",
+       "text": "Ich kann gerade Prismen an ihren Merkmalen erkennen und sie nach der Form ihrer Grundfläche benennen."
+      },
+      {
+       "id": "M2K4-4a-2",
+       "text": "Ich kann Netze gerader Prismen auf Vollständigkeit prüfen und selbst konstruieren."
+      },
+      {
+       "id": "M2K4-4a-3",
+       "text": "Ich kann zu einem geraden Prisma die drei Ansichten skizzieren und umgekehrt das Raumbild ableiten."
+      },
+      {
+       "id": "M2K4-4a-4",
+       "text": "Ich kann beschreiben, wie ein gerades Prisma gekippt oder gedreht wurde."
+      }
+     ]
+    },
+    {
+     "id": "4b",
+     "titel": "Volumen und Oberflächeninhalt beim geraden Prisma",
+     "lernziele": [
+      {
+       "id": "M2K4-4b-1",
+       "text": "Ich kann das Volumen eines geraden Prismas berechnen."
+      },
+      {
+       "id": "M2K4-4b-2",
+       "text": "Ich kann die Mantelfläche eines geraden Prismas berechnen."
+      },
+      {
+       "id": "M2K4-4b-3",
+       "text": "Ich kann den Oberflächeninhalt eines geraden Prismas berechnen."
+      }
+     ]
+    },
+    {
+     "id": "4c",
+     "titel": "Die Pyramide",
+     "lernziele": [
+      {
+       "id": "M2K4-4c-1",
+       "text": "Ich kann Pyramiden an ihren Merkmalen erkennen und nach der Anzahl ihrer Grundkanten benennen."
+      },
+      {
+       "id": "M2K4-4c-2",
+       "text": "Ich kann das Netz einer Pyramide konstruieren und den Höhenfusspunkt bestimmen."
+      },
+      {
+       "id": "M2K4-4c-3",
+       "text": "Ich kann das Volumen einer Pyramide berechnen."
+      },
+      {
+       "id": "M2K4-4c-4",
+       "text": "Ich kann den Oberflächeninhalt einer Pyramide berechnen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M2K5",
+   "klasse": 2,
+   "kapitel": 5,
+   "titel": "Kaufen und Bezahlen",
+   "bereich": "gf",
+   "teile": [
+    {
+     "id": "5a",
+     "titel": "Preise - Aktionen - Mehrwertsteuer",
+     "lernziele": [
+      {
+       "id": "M2K5-5a-1",
+       "text": "Ich kann Bruttopreis, Rabatt und Nettopreis erklären und aus zwei Angaben die dritte berechnen."
+      },
+      {
+       "id": "M2K5-5a-2",
+       "text": "Ich kann den Rabatt in Prozent schätzen, indem ich Preise geschickt runde."
+      },
+      {
+       "id": "M2K5-5a-3",
+       "text": "Ich kann Rabatte in Sachsituationen mit Bons, Mehrfachrabatten und Aktionen berechnen."
+      },
+      {
+       "id": "M2K5-5a-4",
+       "text": "Ich kann die Mehrwertsteuer berechnen und den Verkaufspreis in Anteil Anbieter und MWST aufteilen."
+      }
+     ]
+    },
+    {
+     "id": "5b",
+     "titel": "Währungen und Budget",
+     "lernziele": [
+      {
+       "id": "M2K5-5b-1",
+       "text": "Ich kann einen Wechselkurs berechnen und Beträge in beide Richtungen umrechnen."
+      },
+      {
+       "id": "M2K5-5b-2",
+       "text": "Ich kann Ankaufs- und Verkaufskurs unterscheiden und in Sachsituationen anwenden."
+      },
+      {
+       "id": "M2K5-5b-3",
+       "text": "Ich kann bei gegebener Budgetaufteilung in Prozent die entsprechenden Beträge in Franken berechnen."
+      },
+      {
+       "id": "M2K5-5b-4",
+       "text": "Ich kann für einen Schulanlass ein einfaches Budget mit Einnahmen und Ausgaben erstellen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M2K6",
+   "klasse": 2,
+   "kapitel": 6,
+   "titel": "Rund um den Kreis",
+   "bereich": "fr",
+   "teile": [
+    {
+     "id": "6a",
+     "titel": "Der Kreisumfang und die Kreisfläche",
+     "lernziele": [
+      {
+       "id": "M2K6-6a-1",
+       "text": "Ich kann den Umfang eines Kreises aus Radius oder Durchmesser berechnen – und umgekehrt."
+      },
+      {
+       "id": "M2K6-6a-2",
+       "text": "Ich kann ein regelmässiges Sechseck konstruieren und den Zusammenhang zum Kreisumfang begründen."
+      },
+      {
+       "id": "M2K6-6a-3",
+       "text": "Ich kann den Flächeninhalt eines Kreises aus dem Radius berechnen – und umgekehrt."
+      },
+      {
+       "id": "M2K6-6a-4",
+       "text": "Ich kann Umfang und Flächeninhalt von Figuren berechnen, die aus Rechtecken, Quadraten, Halb- und Viertelkreisen zusammengesetzt sind."
+      }
+     ]
+    },
+    {
+     "id": "6b",
+     "titel": "Der Kreissektor / Geraden und Kreise",
+     "lernziele": [
+      {
+       "id": "M2K6-6b-1",
+       "text": "Ich kann Flächeninhalt und Bogenlänge eines Kreissektors berechnen und in Kreisdiagrammen Winkel messen."
+      },
+      {
+       "id": "M2K6-6b-2",
+       "text": "Ich kann Tangenten an einen Kreis sowie den In- und Umkreis von Vielecken konstruieren."
+      },
+      {
+       "id": "M2K6-6b-3",
+       "text": "Ich kann Berechnungen mit Kreisen, Sehnen und Tangenten durchführen, auch mithilfe des Satzes von Pythagoras."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M2K7",
+   "klasse": 2,
+   "kapitel": 7,
+   "titel": "Wahrscheinlichkeit und Statistik",
+   "bereich": "gf",
+   "teile": [
+    {
+     "id": "7a",
+     "titel": "Baumdarstellungen",
+     "lernziele": [
+      {
+       "id": "M2K7-7a-1",
+       "text": "Ich kann die Wahrscheinlichkeit eines Ereignisses bei einfachen Zufallsgeräten berechnen und als Bruch, Dezimalzahl oder Prozentzahl angeben."
+      },
+      {
+       "id": "M2K7-7a-2",
+       "text": "Ich kann zu einer Zufallssituation einen Häufigkeits- oder Wahrscheinlichkeitsbaum zeichnen und daraus Wahrscheinlichkeiten mehrstufiger Zufallsexperimente berechnen."
+      },
+      {
+       "id": "M2K7-7a-3",
+       "text": "Ich kann die Additions- und die Multiplikationsregel anwenden und erklären, was ein faires Spiel ist."
+      }
+     ]
+    },
+    {
+     "id": "7b",
+     "titel": "Statistische Kennwerte",
+     "lernziele": [
+      {
+       "id": "M2K7-7b-1",
+       "text": "Ich kann Zentralwert (Median), Spannweite und arithmetisches Mittel einer Datensammlung berechnen."
+      },
+      {
+       "id": "M2K7-7b-2",
+       "text": "Ich kann Ausreisser erkennen und ihren Einfluss auf Mittelwert und Zentralwert beschreiben."
+      },
+      {
+       "id": "M2K7-7b-3",
+       "text": "Ich kann einen Boxplot erstellen und daraus Informationen ablesen, sowie den gleitenden Durchschnitt berechnen."
+      }
+     ]
+    },
+    {
+     "id": "7c",
+     "titel": "Simulation / Statistik praktisch",
+     "lernziele": [
+      {
+       "id": "M2K7-7c-1",
+       "text": "Ich kann eine Sachsituation mit einem Zufallsexperiment simulieren und die Ergebnisse auswerten und interpretieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M2K8",
+   "klasse": 2,
+   "kapitel": 8,
+   "titel": "Gerundete Körper",
+   "bereich": "fr",
+   "teile": [
+    {
+     "id": "8",
+     "titel": "Gerundete Körper",
+     "lernziele": [
+      {
+       "id": "M2K8-8-1",
+       "text": "Ich kann das Volumen eines Zylinders aus Radius oder Durchmesser und der Höhe berechnen."
+      },
+      {
+       "id": "M2K8-8-2",
+       "text": "Ich kann die Elemente eines Zylinders benennen und ein Zylindernetz konstruieren."
+      },
+      {
+       "id": "M2K8-8-3",
+       "text": "Ich kann den Mantel- und Oberflächeninhalt eines Zylinders berechnen und die Formeln in Sachaufgaben anwenden."
+      },
+      {
+       "id": "M2K8-8-4",
+       "text": "Ich kann Ansichten und das Raumbild von Bauwerken aus Zylindern, Würfeln und Quadern skizzieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M2K9",
+   "klasse": 2,
+   "kapitel": 9,
+   "titel": "In Bewegung",
+   "bereich": "gf",
+   "teile": [
+    {
+     "id": "9a",
+     "titel": "Weg-Zeit-Geschwindigkeit",
+     "lernziele": [
+      {
+       "id": "M2K9-9a-1",
+       "text": "Ich kann die Durchschnittsgeschwindigkeit berechnen und sie von der Momentangeschwindigkeit unterscheiden."
+      },
+      {
+       "id": "M2K9-9a-2",
+       "text": "Ich kann Geschwindigkeiten zwischen m/s und km/h umrechnen."
+      },
+      {
+       "id": "M2K9-9a-3",
+       "text": "Ich kann mit der Geschwindigkeitsformel die Streckenlänge oder die Zeit berechnen."
+      },
+      {
+       "id": "M2K9-9a-4",
+       "text": "Ich kann mit Faustregeln den Reaktions-, Brems- und Anhalteweg berechnen."
+      }
+     ]
+    },
+    {
+     "id": "9b",
+     "titel": "Steigung und Gefälle",
+     "lernziele": [
+      {
+       "id": "M2K9-9b-1",
+       "text": "Ich kann die Steigungszahl mit dem Steigungsdreieck bestimmen, auch bei Werten über 100%."
+      },
+      {
+       "id": "M2K9-9b-2",
+       "text": "Ich kann Steigungszahlen auf Verkehrsschildern anschaulich erklären und veranschaulichen."
+      },
+      {
+       "id": "M2K9-9b-3",
+       "text": "Ich kann die Steigungszahl bei kleinen Steigungen näherungsweise auch mit der Länge der Wegstrecke berechnen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M3K1",
+   "klasse": 3,
+   "kapitel": 1,
+   "titel": "Funktionen",
+   "bereich": "gf",
+   "teile": [
+    {
+     "id": "1a",
+     "titel": "Geraden",
+     "lernziele": [
+      {
+       "id": "M3K1-1a-1",
+       "text": "Ich kann aus einem proportionalen Sachverhalt eine Geradengleichung gewinnen, sie einem passenden Sachverhalt zuordnen und damit Probleme lösen."
+      },
+      {
+       "id": "M3K1-1a-2",
+       "text": "Ich kann bei einer Geradengleichung y = a·x + b die Steigung a und den y-Achsenabschnitt b bestimmen und ihre Bedeutung erklären."
+      },
+      {
+       "id": "M3K1-1a-3",
+       "text": "Ich kann bei einer im Koordinatensystem gegebenen Geraden deren Gleichung bestimmen, und umgekehrt bei gegebener Gleichung die Gerade zeichnen (auch mit Wertetabelle oder mit Punkt und Steigung)."
+      },
+      {
+       "id": "M3K1-1a-4",
+       "text": "Ich kann identische Geraden in unterschiedlich skalierten Koordinatensystemen erkennen."
+      },
+      {
+       "id": "M3K1-1a-5",
+       "text": "Ich kann Geradendarstellungen zum Lösen von Sachaufgaben nutzen und Weg-Zeit-Graphen abschnittweise interpretieren."
+      }
+     ]
+    },
+    {
+     "id": "1b",
+     "titel": "Lineare und nicht lineare Funktionen",
+     "lernziele": [
+      {
+       "id": "M3K1-1b-1",
+       "text": "Ich kann anhand einer Wertetabelle zwischen linearem und exponentiellem Wachstum unterscheiden und in Sachsituationen beurteilen, ob ein Wachstum eher linearen oder eher exponentiellen Charakter hat."
+      },
+      {
+       "id": "M3K1-1b-2",
+       "text": "Ich kann mit dem Wachstumsfaktor Werte einer Tabelle berechnen sowie Wachstumsfaktor und Zuwachs in Prozent wechselseitig umrechnen."
+      },
+      {
+       "id": "M3K1-1b-3",
+       "text": "Ich kann einfache Sachsituationen zum Thema «Wachstum» mithilfe von Wertetabelle und Grafik im Koordinatensystem untersuchen."
+      },
+      {
+       "id": "M3K1-1b-4",
+       "text": "Ich kann von Auge eine Trendgerade in eine Punktwolke einpassen, den «Mittelpunkt» der Datenpunkte berechnen und den Verlauf der Trendgeraden kommentieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M3K2",
+   "klasse": 3,
+   "kapitel": 2,
+   "titel": "Ähnlichkeit",
+   "bereich": "fr",
+   "teile": [
+    {
+     "id": "2a",
+     "titel": "Ähnliche Figuren",
+     "lernziele": [
+      {
+       "id": "M3K2-2a-1",
+       "text": "Ich kann ähnliche Figuren erkennen und die Ähnlichkeit begründen."
+      },
+      {
+       "id": "M3K2-2a-2",
+       "text": "Ich kann bei ähnlichen Figurenpaaren den Vergrösserungs- und den Verkleinerungsfaktor berechnen und kenne ihren Zusammenhang mit dem Ähnlichkeitsfaktor."
+      },
+      {
+       "id": "M3K2-2a-3",
+       "text": "Ich kann ähnliche Figuren skizzieren, Aussagen über ähnliche Figuren beurteilen und ähnliche Steigungsdreiecke erkennen."
+      },
+      {
+       "id": "M3K2-2a-4",
+       "text": "Ich kann Strecken in ähnlichen Figuren berechnen."
+      },
+      {
+       "id": "M3K2-2a-5",
+       "text": "Ich kann den Ähnlichkeitsfaktor der Flächen bei ähnlichen Figuren berechnen."
+      },
+      {
+       "id": "M3K2-2a-6",
+       "text": "Ich kann die Bedeutung eines Kartenmassstabs wie 1 : 50 000 erklären und für Umrechnungen nutzen."
+      }
+     ]
+    },
+    {
+     "id": "2b",
+     "titel": "Die Streckung / Ähnlichkeit bei Körpern",
+     "lernziele": [
+      {
+       "id": "M3K2-2b-1",
+       "text": "Ich kann ähnliche Figuren in Form einer Streckung anordnen und Fehler beim Strecken von Figuren erkennen und beschreiben."
+      },
+      {
+       "id": "M3K2-2b-2",
+       "text": "Ich kann die Lage der Bildfigur in Abhängigkeit vom Streckzentrum und vom Streckfaktor beschreiben und die Eigenschaften der Streckung in Konstruktionen nutzen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M3K3",
+   "klasse": 3,
+   "kapitel": 3,
+   "titel": "Potenzen, Wurzeln und Binome",
+   "bereich": "zv",
+   "teile": [
+    {
+     "id": "3a",
+     "titel": "Potenzen und Wurzeln",
+     "lernziele": [
+      {
+       "id": "M3K3-3a-1",
+       "text": "Ich kann Berechnungen mit der dritten Potenz und der dritten Wurzel bei geometrischen Körpern anwenden."
+      },
+      {
+       "id": "M3K3-3a-2",
+       "text": "Ich kann Formeln mit dritten Potenzen nach einer Variablen auflösen."
+      },
+      {
+       "id": "M3K3-3a-3",
+       "text": "Ich kann die wissenschaftliche Schreibweise auf grosse und kleine Zahlen anwenden."
+      },
+      {
+       "id": "M3K3-3a-4",
+       "text": "Ich kann Potenzen mit Hilfe der wissenschaftlichen Schreibweise ordnen."
+      },
+      {
+       "id": "M3K3-3a-5",
+       "text": "Ich kann eine Potenz mit negativem ganzem Exponenten als Bruch mit positivem Exponenten darstellen."
+      }
+     ]
+    },
+    {
+     "id": "3b",
+     "titel": "Vom Bild zum Term",
+     "lernziele": [
+      {
+       "id": "M3K3-3b-1",
+       "text": "Ich kann vier zusammenhängende Rechtecke mit Hilfe von Variablen als Produkt und als Summe darstellen."
+      },
+      {
+       "id": "M3K3-3b-2",
+       "text": "Ich kann Binome ausmultiplizieren."
+      },
+      {
+       "id": "M3K3-3b-3",
+       "text": "Ich kann Trinome faktorisieren."
+      },
+      {
+       "id": "M3K3-3b-4",
+       "text": "Ich kann Bruchterme kürzen, indem ich Zähler und Nenner zuerst faktorisiere."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M3K4",
+   "klasse": 3,
+   "kapitel": 4,
+   "titel": "Rund ums Geld",
+   "bereich": "gf",
+   "teile": [
+    {
+     "id": "4a",
+     "titel": "Jahreszins und Marchzins",
+     "lernziele": [
+      {
+       "id": "M3K4-4a-1",
+       "text": "Ich kann die Begriffe Gutschrift, Lastschrift, Saldo, Bruttojahreszins und Nettojahreszins erklären und die Verrechnungssteuer an einem Beispiel erläutern."
+      },
+      {
+       "id": "M3K4-4a-2",
+       "text": "Ich kann die Beziehung zwischen Kapital, Zinssatz und Jahreszins beschreiben und bei Berechnungen anwenden."
+      },
+      {
+       "id": "M3K4-4a-3",
+       "text": "Ich kann Diagramme mit den Grössen Kapital, Zinssatz und Jahreszins zeichnen und interpretieren."
+      },
+      {
+       "id": "M3K4-4a-4",
+       "text": "Ich kann den Unterschied zwischen Jahreszins und Marchzins an Beispielen erläutern und Laufzeiten bestimmen."
+      },
+      {
+       "id": "M3K4-4a-5",
+       "text": "Ich kann Marchzinsberechnungen korrekt ausführen."
+      },
+      {
+       "id": "M3K4-4a-6",
+       "text": "Ich kann eine Grafik interpretieren, die regelmässige Spareinlagen zeigt."
+      },
+      {
+       "id": "M3K4-4a-7",
+       "text": "Ich kann die Zinseszinsentwicklung als exponentielles Wachstum erkennen und Kapitalien mit Zinseszins berechnen."
+      }
+     ]
+    },
+    {
+     "id": "4b",
+     "titel": "Konsumkredit und Leasing",
+     "lernziele": [
+      {
+       "id": "M3K4-4b-1",
+       "text": "Ich kann die Summe der natürlichen Zahlen von 1 bis n berechnen und damit die Gesamtzinskosten eines Konsumkredits bestimmen."
+      },
+      {
+       "id": "M3K4-4b-2",
+       "text": "Ich kann wesentliche Begriffe eines Autoleasingvertrags erklären und Unterschiede zwischen Autoleasing und Autokauf aufzeigen."
+      },
+      {
+       "id": "M3K4-4b-3",
+       "text": "Ich kann die Folgekosten bei einer vorzeitigen Auflösung eines Leasingvertrags abschätzen."
+      },
+      {
+       "id": "M3K4-4b-4",
+       "text": "Ich kann die Kosten eines Autos berechnen und Kilometerkosten vergleichen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M3K5",
+   "klasse": 3,
+   "kapitel": 5,
+   "titel": "Geometrische Körper",
+   "bereich": "fr",
+   "teile": [
+    {
+     "id": "5a",
+     "titel": "Der Kegel und die Kugel",
+     "lernziele": [
+      {
+       "id": "M3K5-5a-1",
+       "text": "Ich kann beim Kegel den Zusammenhang zwischen Sektorwinkel und Höhe beschreiben und erkennen, welcher Körper aus einer rotierenden Fläche entsteht."
+      },
+      {
+       "id": "M3K5-5a-2",
+       "text": "Ich kann das Volumen des Kegels und der Kugel berechnen und weiss, dass ein Kegel im volumengleichen Zylinder dreimal Platz hat."
+      },
+      {
+       "id": "M3K5-5a-3",
+       "text": "Ich kann aus dem Kugelvolumen den Radius berechnen und Kegel- und Kugelvolumen in Sachkontexten anwenden."
+      },
+      {
+       "id": "M3K5-5a-4",
+       "text": "Ich kann das Volumen von zusammengesetzten Körpern berechnen und die keplersche Fassregel anwenden."
+      },
+      {
+       "id": "M3K5-5a-5",
+       "text": "Ich kann den Oberflächeninhalt kugelförmiger Gegenstände berechnen und in Sachkontexten anwenden."
+      }
+     ]
+    },
+    {
+     "id": "5b",
+     "titel": "Regelmässige Körper",
+     "lernziele": [
+      {
+       "id": "M3K5-5b-1",
+       "text": "Ich kann Merkmale eines platonischen Körpers beschreiben, die fünf platonischen Körper benennen und begründen, weshalb es nur fünf davon gibt."
+      },
+      {
+       "id": "M3K5-5b-2",
+       "text": "Ich kann Ansichten platonischer Körper skizzieren, den Zusammenhang zwischen Körper und Netz herstellen und mit Winkelsummen untersuchen, ob Ecken «spitz» oder «flach» sind."
+      },
+      {
+       "id": "M3K5-5b-3",
+       "text": "Ich kann das Volumen von platonischen Körpern berechnen."
+      },
+      {
+       "id": "M3K5-5b-4",
+       "text": "Ich kann erklären, was «Dualität» bei platonischen Körpern bedeutet, sie zeichnerisch darstellen und das Kuboktaeder erkennen."
+      }
+     ]
+    },
+    {
+     "id": "5c",
+     "titel": "Der Fussball",
+     "lernziele": [
+      {
+       "id": "M3K5-5c-1",
+       "text": "Ich kann Kriterien für die Herstellung eines Fussballs aus Flächenstücken nennen und die Eckenwinkelsumme bei archimedischen Körpern berechnen."
+      },
+      {
+       "id": "M3K5-5c-2",
+       "text": "Ich kann die Bedeutung der Eckenwinkelsumme für die Eignung eines Körpers als Fussball beschreiben und Vorzüge neuerer Fussball-Muster nennen."
+      }
+     ]
+    },
+    {
+     "id": "5d",
+     "titel": "Überblick und Anwendungen",
+     "lernziele": [
+      {
+       "id": "M3K5-5d-1",
+       "text": "Ich kann Würfel, Quader, Prisma, Pyramide, Zylinder, Kegel und Kugel erkennen, die zugehörigen Begriffe korrekt verwenden und Ansichten einfacher Körper skizzieren."
+      },
+      {
+       "id": "M3K5-5d-2",
+       "text": "Ich kann Volumen und Oberfläche bei einfachen Körpern berechnen."
+      },
+      {
+       "id": "M3K5-5d-3",
+       "text": "Ich kann die Begriffe Dichte und Masse erklären und aus zwei der drei Grössen Masse, Volumen und Dichte die dritte berechnen."
+      },
+      {
+       "id": "M3K5-5d-4",
+       "text": "Ich kann das Volumen zusammengesetzter Körper durch Zerlegen oder Ergänzen numerisch und algebraisch berechnen und bei Alltagsobjekten anwenden."
+      },
+      {
+       "id": "M3K5-5d-5",
+       "text": "Ich kann ebene Figuren im Massstab 1:10 oder 1:20 zeichnen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M3K6",
+   "klasse": 3,
+   "kapitel": 6,
+   "titel": "Training und Strategie",
+   "bereich": "zv",
+   "teile": [
+    {
+     "id": "6a",
+     "titel": "Wiederholung und Vertiefung",
+     "lernziele": [
+      {
+       "id": "M3K6-6a-1",
+       "text": "Ich kann Zahlen in den drei Darstellungsformen Bruch, Dezimalzahl und Prozentzahl schreiben."
+      },
+      {
+       "id": "M3K6-6a-2",
+       "text": "Ich kann Informationen aus Säulen-, Balken-, Linien- und Kreisdiagrammen herauslesen."
+      },
+      {
+       "id": "M3K6-6a-3",
+       "text": "Ich kann Anteile von Grössen in Prozent berechnen und Sachaufgaben mit Prozentrechnen lösen."
+      },
+      {
+       "id": "M3K6-6a-4",
+       "text": "Ich kann numerische Terme berechnen und algebraische Terme umformen/vereinfachen."
+      },
+      {
+       "id": "M3K6-6a-5",
+       "text": "Ich kann Gleichungen, auch mit Bruchtermen, lösen und die Lösung kontrollieren."
+      },
+      {
+       "id": "M3K6-6a-6",
+       "text": "Ich kann Formeln nach einer beliebigen Variablen auflösen."
+      },
+      {
+       "id": "M3K6-6a-7",
+       "text": "Ich kann Textgleichungen zu Sachaufgaben aufstellen und lösen."
+      },
+      {
+       "id": "M3K6-6a-8",
+       "text": "Ich kann den Zusammenhang zwischen Funktionsgleichung, Wertetabelle und Graph herstellen."
+      },
+      {
+       "id": "M3K6-6a-9",
+       "text": "Ich kann proportionale und nicht proportionale Beziehungen zwischen zwei Grössen erkennen und mit dem Dreisatz lösen."
+      },
+      {
+       "id": "M3K6-6a-10",
+       "text": "Ich kann Aussagen zur Wahrscheinlichkeit beurteilen und Wahrscheinlichkeiten (auch bei Glücksspielen) berechnen."
+      }
+     ]
+    },
+    {
+     "id": "6b",
+     "titel": "Problemlösen",
+     "lernziele": [
+      {
+       "id": "M3K6-6b-1",
+       "text": "Ich kann eine Rätsel- oder Knobelaufgabe mit einer Skizze oder einem Modell veranschaulichen und in eigenen Worten beschreiben."
+      },
+      {
+       "id": "M3K6-6b-2",
+       "text": "Ich kann eine Aufgabe durch Vorwärts- oder Rückwärtsarbeiten, mit einer Tabelle oder durch systematisches Auflisten aller Möglichkeiten lösen."
+      },
+      {
+       "id": "M3K6-6b-3",
+       "text": "Ich kann meinen Lösungsweg dokumentieren, das Resultat überprüfen und mein Vorgehen kritisch reflektieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M3K7",
+   "klasse": 3,
+   "kapitel": 7,
+   "titel": "Gleichungen",
+   "bereich": "zv",
+   "teile": [
+    {
+     "id": "7a",
+     "titel": "Gleichungen und Ungleichungen",
+     "lernziele": [
+      {
+       "id": "M3K7-7a-1",
+       "text": "Ich kann Formeln aus Geometrie, Physik und dem Alltag sowie Gleichungen mit mehreren Variablen nach einer bestimmten Variablen umformen."
+      },
+      {
+       "id": "M3K7-7a-2",
+       "text": "Ich kann Textaufgaben mit Hilfe von Gleichungen lösen, auch wenn dazu eine Formel verwendet wird."
+      },
+      {
+       "id": "M3K7-7a-3",
+       "text": "Ich kann einen Sachverhalt als quadratische Gleichung notieren und diese mit Hilfe des Faktorisierens lösen."
+      },
+      {
+       "id": "M3K7-7a-4",
+       "text": "Ich kann einen Sachverhalt als Ungleichung notieren und dabei die Zeichen <, >, ≤ und ≥ richtig verwenden."
+      },
+      {
+       "id": "M3K7-7a-5",
+       "text": "Ich kann Ungleichungen lösen und erklären, wann die Zeichen <, >, ≤ und ≥ gedreht werden müssen."
+      },
+      {
+       "id": "M3K7-7a-6",
+       "text": "Ich kann ganzzahlige Lösungen von Ungleichungen notieren und die Lösung auf der Zahlengeraden darstellen."
+      },
+      {
+       "id": "M3K7-7a-7",
+       "text": "Ich kann diophantische Gleichungen notieren und durch systematisches Probieren lösen."
+      }
+     ]
+    },
+    {
+     "id": "7b",
+     "titel": "Gleichungssysteme",
+     "lernziele": [
+      {
+       "id": "M3K7-7b-1",
+       "text": "Ich kann Lösungen einer linearen Gleichung mit zwei Variablen bestimmen und in einer Wertetabelle festhalten."
+      },
+      {
+       "id": "M3K7-7b-2",
+       "text": "Ich kann ein Gleichungssystem aus zwei linearen Gleichungen grafisch lösen, auch bei Textaufgaben."
+      },
+      {
+       "id": "M3K7-7b-3",
+       "text": "Ich kann ein Gleichungssystem rechnerisch mit dem Gleichsetzungsverfahren lösen."
+      },
+      {
+       "id": "M3K7-7b-4",
+       "text": "Ich kann ein Gleichungssystem rechnerisch mit dem Additionsverfahren lösen und Textaufgaben rechnerisch lösen."
+      },
+      {
+       "id": "M3K7-7b-5",
+       "text": "Ich kann ein lineares Ungleichungssystem grafisch lösen, auch bei Textaufgaben."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M3K9",
+   "klasse": 3,
+   "kapitel": 9,
+   "titel": "Umgang mit Daten",
+   "bereich": "gf",
+   "teile": [
+    {
+     "id": "9a",
+     "titel": "Mobilität",
+     "lernziele": [
+      {
+       "id": "M3K9-9a-1",
+       "text": "Ich kann statistische Darstellungen (Tabelle, Säulen-, Balken-, Linien- und Kreisdiagramm) interpretieren und beschreiben."
+      },
+      {
+       "id": "M3K9-9a-2",
+       "text": "Ich kann die Wirkung unterschiedlich dargestellter Diagramme beschreiben (2D/3D-Kreisdiagramme, Liniendiagramme mit unterschiedlicher y-Achsen-Einteilung)."
+      },
+      {
+       "id": "M3K9-9a-3",
+       "text": "Ich kann einem Spinnennetzdiagramm Informationen entnehmen und ein Spinnennetzdiagramm vervollständigen."
+      },
+      {
+       "id": "M3K9-9a-4",
+       "text": "Ich kann aus absoluten Werten Prozentangaben ableiten und einem Balkendiagramm mit Prozenten Informationen entnehmen bzw. es vervollständigen."
+      },
+      {
+       "id": "M3K9-9a-5",
+       "text": "Ich kann Piktogrammen mit unterschiedlichem Massstab Informationen entnehmen und selbst Piktogramme erstellen (auch mit flächenproportionalem Symbol)."
+      }
+     ]
+    },
+    {
+     "id": "9b",
+     "titel": "Kombinatorik",
+     "lernziele": [
+      {
+       "id": "M3K9-9b-1",
+       "text": "Ich kann Anordnungen mit der Baum- und der Platzdarstellung veranschaulichen und die Anzahl Anordnungen berechnen."
+      },
+      {
+       "id": "M3K9-9b-2",
+       "text": "Ich kann Binomialkoeffizienten (mit oder ohne Taschenrechner) berechnen und damit die Anzahl Kombinationen bestimmen."
+      },
+      {
+       "id": "M3K9-9b-3",
+       "text": "Ich kann mit Binomialkoeffizienten Wahrscheinlichkeiten berechnen (z.B. bei Lottoziehungen) und den Unterschied zwischen Anordnungen und Kombinationen beschreiben."
+      },
+      {
+       "id": "M3K9-9b-4",
+       "text": "Ich kann den Aufbau des pascalschen Dreiecks erklären."
+      }
+     ]
+    },
+    {
+     "id": "9c",
+     "titel": "Die Umfrage",
+     "lernziele": [
+      {
+       "id": "M3K9-9c-1",
+       "text": "Ich kann Kriterien für gute Fragen beschreiben, geeignete Fragen für eine Umfrage formulieren und den Begriff «repräsentative Umfrage» erklären."
+      },
+      {
+       "id": "M3K9-9c-2",
+       "text": "Ich kann eine Umfrage mit Fragebogen entwerfen, durchführen, auswerten und die Resultate darstellen."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "clips": [
+  {
+   "id": "pythagoras-flaechenbeweis",
+   "titel": "Satz des Pythagoras – warum er stimmt",
+   "lernziele": [
+    "M2K2-2a-2"
+   ],
+   "kernidee": "Vier gleiche rechtwinklige Dreiecke in einem Quadrat: einmal bleibt c² frei, nach dem Verschieben bleiben a² und b² frei. Die freie Fläche ist beide Male gleich gross.",
+   "merksatz": "Im rechtwinkligen Dreieck gilt: a² + b² = c² (c ist die Hypotenuse).",
+   "dauer": 37.1,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein rechtwinkliges Dreieck: Katheten a und b, Hypotenuse c."
+    },
+    {
+     "t": 5.7,
+     "text": "Vier gleiche Dreiecke passen in ein Quadrat mit der Seitenlänge a + b."
+    },
+    {
+     "t": 13.2,
+     "text": "In der Mitte bleibt ein Quadrat frei. Seine Seite ist c, seine Fläche c²."
+    },
+    {
+     "t": 17.6,
+     "text": "Dasselbe Quadrat noch einmal – jetzt verschieben wir drei Dreiecke."
+    },
+    {
+     "t": 25.1,
+     "text": "Jetzt bleiben zwei Quadrate frei: a² und b²."
+    },
+    {
+     "t": 30.0,
+     "text": "Gleiches Quadrat, gleiche vier Dreiecke – also ist die freie Fläche gleich gross."
+    }
+   ],
+   "datei": "clips/pythagoras-flaechenbeweis.mp4",
+   "poster": "clips/pythagoras-flaechenbeweis.jpg",
+   "quelle": "werkstatt/szenen/pythagoras_flaechenbeweis.py",
+   "stand": "2026-11-14",
+   "rev": 1794644838
+  },
+  {
+   "id": "dreieck-flaeche-halbes-rechteck",
+   "titel": "Flächeninhalt des Dreiecks – das halbe Rechteck",
+   "lernziele": [
+    "M1K7-7c-4"
+   ],
+   "kernidee": "Um jedes Dreieck passt ein Rechteck mit Grundseite g und Höhe h. Die Höhe teilt es in zwei Teile, und in jedem Teil füllt das Dreieck genau die Hälfte.",
+   "merksatz": "Dreieck: A = g · h : 2 (h steht senkrecht auf g).",
+   "dauer": 35.1,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Dreieck mit Grundseite g und Höhe h. Die Höhe steht senkrecht auf g."
+    },
+    {
+     "t": 6.7,
+     "text": "Wir legen ein Rechteck um das Dreieck: g breit und h hoch."
+    },
+    {
+     "t": 12.1,
+     "text": "Die Höhe teilt das Rechteck in zwei kleinere Rechtecke."
+    },
+    {
+     "t": 16.5,
+     "text": "In jedem Teil ist die leere Ecke genau so gross wie das Dreiecksstück."
+    },
+    {
+     "t": 24.5,
+     "text": "Das Dreieck ist also halb so gross wie das Rechteck."
+    },
+    {
+     "t": 30.2,
+     "text": "Beispiel: g = 6 cm und h = 4 cm ergeben 12 cm²."
+    }
+   ],
+   "datei": "clips/dreieck-flaeche-halbes-rechteck.mp4",
+   "poster": "clips/dreieck-flaeche-halbes-rechteck.jpg",
+   "quelle": "werkstatt/szenen/dreieck_flaeche.py",
+   "stand": "2026-11-14",
+   "rev": 1794644838
+  },
+  {
+   "id": "binom-flaechenbild",
+   "titel": "(a + b)² als Fläche – die erste binomische Formel",
+   "lernziele": [
+    "M3K3-3b-1",
+    "M3K3-3b-2"
+   ],
+   "kernidee": "Ein Quadrat mit der Seite a + b zerfällt in a², zweimal a·b und b². Produkt (a + b)² und Summe a² + 2ab + b² beschreiben dieselbe Fläche.",
+   "merksatz": "(a + b)² = a² + 2ab + b² – das «2ab» sind die zwei Rechtecke.",
+   "dauer": 35.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Quadrat mit der Seitenlänge a + b. Seine Fläche ist (a + b)²."
+    },
+    {
+     "t": 6.5,
+     "text": "Wir teilen jede Seite in a und b. So entstehen vier Teilflächen."
+    },
+    {
+     "t": 13.9,
+     "text": "Einzeln: ein Quadrat a², zwei Rechtecke a·b und ein Quadrat b²."
+    },
+    {
+     "t": 20.8,
+     "text": "Die zwei Rechtecke sind gleich gross: ab + ab = 2ab."
+    },
+    {
+     "t": 25.7,
+     "text": "Probe mit a = 3 und b = 2:  5² = 25  und  9 + 12 + 4 = 25."
+    },
+    {
+     "t": 29.6,
+     "text": "Produkt und Summe beschreiben dieselbe Fläche."
+    }
+   ],
+   "datei": "clips/binom-flaechenbild.mp4",
+   "poster": "clips/binom-flaechenbild.jpg",
+   "quelle": "werkstatt/szenen/binom_quadrat.py",
+   "stand": "2026-11-14",
+   "rev": 1794644838
+  },
+  {
+   "id": "thales-halbkreis",
+   "titel": "Satz des Thales – der rechte Winkel im Halbkreis",
+   "lernziele": [
+    "M2K2-2a-1"
+   ],
+   "kernidee": "Der Radius MC teilt das Dreieck ABC in zwei gleichschenklige Dreiecke. Bei C liegen darum α und β nebeneinander, und die Winkelsumme erzwingt α + β = 90°.",
+   "merksatz": "Liegt C auf dem Halbkreis über AB, so hat das Dreieck ABC bei C einen rechten Winkel.",
+   "dauer": 38.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Über der Strecke AB steht ein Halbkreis. M ist der Mittelpunkt."
+    },
+    {
+     "t": 5.5,
+     "text": "Ein Punkt C auf dem Halbkreis bildet mit A und B ein Dreieck."
+    },
+    {
+     "t": 8.9,
+     "text": "C wandert auf dem Halbkreis – der Winkel bei C bleibt immer 90°."
+    },
+    {
+     "t": 18.4,
+     "text": "Warum? Die Strecke MC ist ein Radius – genau wie MA und MB."
+    },
+    {
+     "t": 23.3,
+     "text": "Zwei gleichschenklige Dreiecke: In jedem sind die beiden Basiswinkel gleich."
+    },
+    {
+     "t": 30.2,
+     "text": "Winkelsumme im Dreieck ABC: α + β + (α + β) = 180°. Also ist α + β = 90°."
+    }
+   ],
+   "datei": "clips/thales-halbkreis.mp4",
+   "poster": "clips/thales-halbkreis.jpg",
+   "quelle": "werkstatt/szenen/thales_kreis.py",
+   "stand": "2026-11-14",
+   "rev": 1794661691
+  },
+  {
+   "id": "pythagoras-rechnen",
+   "titel": "Mit Pythagoras rechnen – Hypotenuse und Kathete",
+   "lernziele": [
+    "M2K2-2a-3",
+    "M2K2-2a-4"
+   ],
+   "kernidee": "Die Quadrate über den Seiten zeigen die Rechnung: Für die Hypotenuse werden die Kathetenquadrate addiert, für eine Kathete wird vom Hypotenusenquadrat subtrahiert. Am Schluss die Wurzel ziehen.",
+   "merksatz": "Hypotenuse: c = √(a² + b²).  Kathete: a = √(c² − b²).",
+   "dauer": 37.2,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Im rechtwinkligen Dreieck gilt a² + b² = c². Gesucht ist zuerst die Hypotenuse c."
+    },
+    {
+     "t": 6.5,
+     "text": "Die Quadrate über den Katheten haben 9 und 16 Häuschen."
+    },
+    {
+     "t": 12.3,
+     "text": "Zusammen 25 Häuschen: so gross ist das Quadrat über c. Seine Seite ist die Wurzel."
+    },
+    {
+     "t": 19.2,
+     "text": "Umgekehrt: c = 5 und a = 3 sind bekannt, die Kathete b ist gesucht."
+    },
+    {
+     "t": 24.1,
+     "text": "Vom grossen Quadrat das bekannte kleine abziehen: 25 − 9 = 16. Dann die Wurzel."
+    },
+    {
+     "t": 31.5,
+     "text": "Hypotenuse: Quadrate addieren. Kathete: vom Hypotenusenquadrat subtrahieren."
+    }
+   ],
+   "datei": "clips/pythagoras-rechnen.mp4",
+   "poster": "clips/pythagoras-rechnen.jpg",
+   "quelle": "werkstatt/szenen/pythagoras_rechnen.py",
+   "stand": "2026-11-14",
+   "rev": 1794661707
+  },
+  {
+   "id": "pythagoras-versteckte-dreiecke",
+   "titel": "Diagonale und Höhe – das versteckte rechtwinklige Dreieck",
+   "lernziele": [
+    "M2K2-2a-5"
+   ],
+   "kernidee": "In Rechteck, Quadrat und gleichseitigem Dreieck steckt ein rechtwinkliges Dreieck. Wer es findet und die Hypotenuse erkennt, kann Diagonale oder Höhe berechnen.",
+   "merksatz": "Zuerst das rechtwinklige Dreieck suchen: Wo ist der rechte Winkel, welche Seite ist die Hypotenuse?",
+   "dauer": 34.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Pythagoras braucht ein rechtwinkliges Dreieck. Oft ist es in der Figur versteckt."
+    },
+    {
+     "t": 5.3,
+     "text": "Rechteck: Die Diagonale d ist die Hypotenuse, die Seiten a und b sind die Katheten."
+    },
+    {
+     "t": 11.2,
+     "text": "Quadrat: Beide Katheten sind a. Die Diagonale ist darum a · √2."
+    },
+    {
+     "t": 18.1,
+     "text": "Gleichseitiges Dreieck: Die Höhe h halbiert die Grundseite."
+    },
+    {
+     "t": 23.0,
+     "text": "Achtung: Hier ist a die Hypotenuse. Gesucht ist eine Kathete – also subtrahieren."
+    },
+    {
+     "t": 29.4,
+     "text": "Immer zuerst fragen: Wo ist der rechte Winkel? Welche Seite ist die Hypotenuse?"
+    }
+   ],
+   "datei": "clips/pythagoras-versteckte-dreiecke.mp4",
+   "poster": "clips/pythagoras-versteckte-dreiecke.jpg",
+   "quelle": "werkstatt/szenen/versteckte_dreiecke.py",
+   "stand": "2026-11-14",
+   "rev": 1794661719
+  },
+  {
+   "id": "pythagoras-abstand-koordinaten",
+   "titel": "Abstand zweier Punkte im Koordinatensystem",
+   "lernziele": [
+    "M2K2-2a-6"
+   ],
+   "kernidee": "Der waagrechte und der senkrechte Unterschied zweier Punkte sind die Katheten eines rechtwinkligen Dreiecks. Die Verbindungsstrecke ist die Hypotenuse.",
+   "merksatz": "Abstand = √(Unterschied der x-Werte² + Unterschied der y-Werte²).",
+   "dauer": 28.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Zwei Punkte: P(1|2) und Q(5|5). Wie lang ist die Strecke PQ?"
+    },
+    {
+     "t": 6.5,
+     "text": "Waagrecht von P aus: von x = 1 bis x = 5 sind es 4 Einheiten."
+    },
+    {
+     "t": 10.4,
+     "text": "Senkrecht hinauf zu Q: von y = 2 bis y = 5 sind es 3 Einheiten."
+    },
+    {
+     "t": 15.3,
+     "text": "Ein rechtwinkliges Dreieck! Die Strecke PQ ist die Hypotenuse."
+    },
+    {
+     "t": 21.7,
+     "text": "Allgemein: Die Unterschiede der x-Werte und der y-Werte sind die Katheten."
+    }
+   ],
+   "datei": "clips/pythagoras-abstand-koordinaten.mp4",
+   "poster": "clips/pythagoras-abstand-koordinaten.jpg",
+   "quelle": "werkstatt/szenen/abstand_punkte.py",
+   "stand": "2026-11-14",
+   "rev": 1794661733
+  },
+  {
+   "id": "pythagoras-umkehrung",
+   "titel": "Umkehrung des Pythagoras – ist das Dreieck rechtwinklig?",
+   "lernziele": [
+    "M2K2-2c-1"
+   ],
+   "kernidee": "Bei festen Seiten a und b hängt c vom Winkel dazwischen ab. Nur beim rechten Winkel ist c² genau a² + b²; ist c² kleiner, ist der Winkel spitz, ist c² grösser, ist er stumpf.",
+   "merksatz": "Gilt a² + b² = c² (c ist die längste Seite), dann ist das Dreieck rechtwinklig.",
+   "dauer": 35.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Dreieck mit a = 4 und b = 3. Die beiden Seiten sind wie ein Scharnier verbunden."
+    },
+    {
+     "t": 7.0,
+     "text": "Rechts vergleichen wir: a² + b² = 25 bleibt fest, c² ändert sich mit dem Winkel."
+    },
+    {
+     "t": 11.9,
+     "text": "Kleiner Winkel: c ist kurz. c² ist kleiner als a² + b² – das Dreieck ist spitzwinklig."
+    },
+    {
+     "t": 16.8,
+     "text": "Grosser Winkel: c ist lang. c² ist grösser als a² + b² – das Dreieck ist stumpfwinklig."
+    },
+    {
+     "t": 22.2,
+     "text": "Genau bei 90° sind beide Quadrate gleich gross: a² + b² = c²."
+    },
+    {
+     "t": 28.6,
+     "text": "Das ist die Umkehrung: Stimmt die Gleichung, dann ist das Dreieck rechtwinklig."
+    }
+   ],
+   "datei": "clips/pythagoras-umkehrung.mp4",
+   "poster": "clips/pythagoras-umkehrung.jpg",
+   "quelle": "werkstatt/szenen/pythagoras_umkehrung.py",
+   "stand": "2026-11-14",
+   "rev": 1794661753
+  },
+  {
+   "id": "pythagoras-raumdiagonale",
+   "titel": "Raumdiagonale im Quader – zweimal Pythagoras",
+   "lernziele": [
+    "M2K2-2d-1"
+   ],
+   "kernidee": "Die Flächendiagonale e der Grundfläche und die Höhe h stehen senkrecht aufeinander. Sie bilden mit der Raumdiagonale d ein zweites rechtwinkliges Dreieck.",
+   "merksatz": "Quader: d = √(l² + b² + h²). Würfel: d = a · √3.",
+   "dauer": 32.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Quader mit Länge l, Breite b und Höhe h. Gesucht ist die Raumdiagonale d."
+    },
+    {
+     "t": 7.5,
+     "text": "Erster Schritt am Boden: Die Flächendiagonale e ist die Hypotenuse zu l und b."
+    },
+    {
+     "t": 12.9,
+     "text": "Die Höhe h steht senkrecht auf e. So entsteht ein zweites rechtwinkliges Dreieck."
+    },
+    {
+     "t": 17.8,
+     "text": "In diesem Dreieck ist d die Hypotenuse: d² = e² + h²."
+    },
+    {
+     "t": 21.7,
+     "text": "Für e² setzen wir l² + b² ein. Am Schluss die Wurzel ziehen."
+    },
+    {
+     "t": 27.9,
+     "text": "Beispiel: l = 4 cm, b = 3 cm, h = 12 cm. d = √(16 + 9 + 144) = √169 = 13 cm."
+    }
+   ],
+   "datei": "clips/pythagoras-raumdiagonale.mp4",
+   "poster": "clips/pythagoras-raumdiagonale.jpg",
+   "quelle": "werkstatt/szenen/raumdiagonale.py",
+   "stand": "2026-11-14",
+   "rev": 1794661763
+  },
+  {
+   "id": "daten-strichliste-saeulendiagramm",
+   "titel": "Von der Strichliste zum Säulendiagramm",
+   "lernziele": [
+    "M1K3-3a-1"
+   ],
+   "kernidee": "Daten werden zuerst gezählt (Strichliste), dann als Zahl in die Tabelle geschrieben. Im Säulendiagramm wird jede Zahl zu einer Säule mit genau dieser Höhe.",
+   "merksatz": "Säulendiagramm: Achsen beschriften, gleichmässige Skala, gleich breite Säulen mit Abstand.",
+   "dauer": 35.5,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Umfrage in einer Klasse: Wie kommst du zur Schule? Jede Antwort gibt einen Strich."
+    },
+    {
+     "t": 7.5,
+     "text": "Auszählen: Fünferbündel helfen. Die Anzahl kommt als Zahl in die Tabelle."
+    },
+    {
+     "t": 13.5,
+     "text": "Das Diagramm braucht zwei Achsen: unten die Antworten, links die Anzahl."
+    },
+    {
+     "t": 18.4,
+     "text": "Jede Zahl wird zu einer Säule – genau so hoch wie die Anzahl."
+    },
+    {
+     "t": 25.2,
+     "text": "Wichtig: gleichmässige Skala, gleich breite Säulen mit Abstand, beschriftete Achsen."
+    },
+    {
+     "t": 30.1,
+     "text": "Auf einen Blick: Am meisten kommen mit dem Velo, am wenigsten mit dem Auto."
+    }
+   ],
+   "datei": "clips/daten-strichliste-saeulendiagramm.mp4",
+   "poster": "clips/daten-strichliste-saeulendiagramm.jpg",
+   "quelle": "werkstatt/szenen/strichliste_saeulen.py",
+   "stand": "2026-11-14",
+   "rev": 1794661776
+  },
+  {
+   "id": "groessen-komma-wandert",
+   "titel": "Längen umrechnen – das Komma wandert",
+   "lernziele": [
+    "M1K3-3b-1"
+   ],
+   "kernidee": "In der Stellentafel bleiben die Ziffern stehen. Beim Wechsel der Einheit rückt nur das Komma hinter die Spalte der neuen Einheit; leere Spalten werden mit 0 gefüllt.",
+   "merksatz": "Kleinere Einheit → grössere Masszahl (×10 pro Spalte). Grössere Einheit → kleinere Masszahl (:10 pro Spalte).",
+   "dauer": 39.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Die Längeneinheiten in der Stellentafel: Von Spalte zu Spalte ist es 10-mal kleiner."
+    },
+    {
+     "t": 6.0,
+     "text": "2.35 m bedeutet: 2 m, 3 dm und 5 cm. Das Komma steht hinter der m-Spalte."
+    },
+    {
+     "t": 11.4,
+     "text": "In dm: Das Komma rückt hinter die dm-Spalte. Die Ziffern bleiben stehen."
+    },
+    {
+     "t": 16.7,
+     "text": "In cm: noch eine Spalte weiter. Hinter dem Komma steht nichts mehr."
+    },
+    {
+     "t": 22.0,
+     "text": "In mm: Die leere Spalte wird mit einer 0 gefüllt."
+    },
+    {
+     "t": 27.3,
+     "text": "In km: Das Komma wandert nach links. Auch hier füllen Nullen die leeren Spalten."
+    },
+    {
+     "t": 33.1,
+     "text": "Die Ziffern bleiben – nur das Komma und die Einheit wechseln."
+    }
+   ],
+   "datei": "clips/groessen-komma-wandert.mp4",
+   "poster": "clips/groessen-komma-wandert.jpg",
+   "quelle": "werkstatt/szenen/einheiten_stellentafel.py",
+   "stand": "2026-11-14",
+   "rev": 1794661790
+  },
+  {
+   "id": "zeit-rechnet-mit-60",
+   "titel": "Zeit rechnet mit 60 – Stunden und Minuten",
+   "lernziele": [
+    "M1K3-3b-2"
+   ],
+   "kernidee": "Eine Stunde hat 60 Minuten, nicht 100. Darum ist 0.5 h = 30 min, und beim Addieren wird zuerst bis zur vollen Stunde aufgefüllt.",
+   "merksatz": "1 h = 60 min. 0.5 h = 30 min, 0.25 h = 15 min. Beim Addieren: zuerst zur vollen Stunde auffüllen.",
+   "dauer": 34.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Stunde hat 60 Minuten – nicht 100. Der Balken zeigt eine ganze Stunde."
+    },
+    {
+     "t": 5.5,
+     "text": "Die halbe Stunde: 0.5 h ist die Hälfte von 60 Minuten, also 30 min."
+    },
+    {
+     "t": 10.4,
+     "text": "Darum: 1.5 h sind 1 h 30 min – und nicht 1 h 50 min!"
+    },
+    {
+     "t": 16.8,
+     "text": "Eine Viertelstunde: 0.25 h ist ein Viertel von 60 Minuten, also 15 min."
+    },
+    {
+     "t": 21.7,
+     "text": "Zeiten addieren: 9:45 Uhr + 40 min. Zuerst auffüllen bis zur vollen Stunde."
+    },
+    {
+     "t": 27.6,
+     "text": "Von den 40 min sind 15 verbraucht. Die restlichen 25 min führen zu 10:25 Uhr."
+    }
+   ],
+   "datei": "clips/zeit-rechnet-mit-60.mp4",
+   "poster": "clips/zeit-rechnet-mit-60.jpg",
+   "quelle": "werkstatt/szenen/zeit_sechzig.py",
+   "stand": "2026-11-14",
+   "rev": 1794661806
+  },
+  {
+   "id": "prozent-hunderterfeld",
+   "titel": "Prozent heisst «von hundert»",
+   "lernziele": [
+    "M1K3-3b-3"
+   ],
+   "kernidee": "Im Hunderterfeld ist 1 % ein Feld. 25 % sind 25 von 100 Feldern und zugleich ein Viertel. Prozentanteile einer Grösse findet man über 10 % oder 1 %.",
+   "merksatz": "1 % = 1/100. Prozentanteil: zuerst 1 % (: 100) oder 10 % (: 10) bestimmen, dann vervielfachen.",
+   "dauer": 37.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Prozent heisst «von hundert». Das ganze Feld hat 100 Felder: das sind 100 %."
+    },
+    {
+     "t": 6.5,
+     "text": "25 Felder sind gefärbt: 25 von 100, also 25 Hundertstel oder 25 %."
+    },
+    {
+     "t": 12.2,
+     "text": "Der Block passt genau viermal ins ganze Feld: 25 % ist ein Viertel."
+    },
+    {
+     "t": 18.5,
+     "text": "Aufgabe: 30 % von 250 cm. Zuerst 10 % bestimmen – das Ganze durch 10 teilen."
+    },
+    {
+     "t": 25.5,
+     "text": "30 % sind drei solche Teile: 3 · 25 cm = 75 cm."
+    },
+    {
+     "t": 32.9,
+     "text": "Immer so: zuerst 1 % oder 10 % bestimmen, dann vervielfachen."
+    }
+   ],
+   "datei": "clips/prozent-hunderterfeld.mp4",
+   "poster": "clips/prozent-hunderterfeld.jpg",
+   "quelle": "werkstatt/szenen/prozent_hunderterfeld.py",
+   "stand": "2026-11-14",
+   "rev": 1794661817
+  },
+  {
+   "id": "flaechenmasse-mal-hundert",
+   "titel": "Flächenmasse – warum der Schritt ×100 ist",
+   "lernziele": [
+    "M1K3-3c-1"
+   ],
+   "kernidee": "Ein Quadratdezimeter ist 10 cm lang und 10 cm breit, enthält also 10 · 10 = 100 Quadratzentimeter. Weil eine Fläche zwei Richtungen hat, ist jeder Schritt ×100.",
+   "merksatz": "Flächenmasse: benachbarte Einheiten unterscheiden sich um den Faktor 100 (Komma um zwei Stellen).",
+   "dauer": 36.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Quadrat mit 1 dm Seitenlänge hat den Flächeninhalt 1 dm²."
+    },
+    {
+     "t": 6.5,
+     "text": "1 dm sind 10 cm. Wir teilen jede Seite in 10 gleiche Teile."
+    },
+    {
+     "t": 11.4,
+     "text": "Ein kleines Quadrat ist 1 cm². In einer Reihe liegen 10 davon, und es gibt 10 Reihen."
+    },
+    {
+     "t": 19.3,
+     "text": "10 · 10 = 100. Also ist 1 dm² = 100 cm²."
+    },
+    {
+     "t": 24.7,
+     "text": "Bei Längen ist der Schritt ×10. Eine Fläche hat zwei Richtungen – darum ×100."
+    },
+    {
+     "t": 30.6,
+     "text": "Das gilt für jede Stufe: Das Komma rückt um zwei Stellen. 2.4 m² = 240 dm²."
+    }
+   ],
+   "datei": "clips/flaechenmasse-mal-hundert.mp4",
+   "poster": "clips/flaechenmasse-mal-hundert.jpg",
+   "quelle": "werkstatt/szenen/flaechenmasse_hundert.py",
+   "stand": "2026-11-14",
+   "rev": 1794661829
+  },
+  {
+   "id": "raummasse-mal-tausend",
+   "titel": "Raummasse – warum der Schritt ×1000 ist",
+   "lernziele": [
+    "M1K3-3c-2"
+   ],
+   "kernidee": "Ein Kubikdezimeter besteht aus 10 Schichten zu je 10 · 10 Zentimeterwürfeln, also aus 1000 cm³. Er fasst genau einen Liter.",
+   "merksatz": "Raummasse: Faktor 1000 zwischen benachbarten Einheiten. 1 dm³ = 1 l, 1 cm³ = 1 ml.",
+   "dauer": 41.0,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Würfel mit 1 dm Kantenlänge hat das Volumen 1 dm³."
+    },
+    {
+     "t": 6.5,
+     "text": "1 dm = 10 cm. Die unterste Schicht: 10 Reihen mit je 10 Zentimeterwürfeln."
+    },
+    {
+     "t": 12.9,
+     "text": "Der Würfel ist 10 cm hoch. Es passen genau 10 solche Schichten übereinander."
+    },
+    {
+     "t": 21.5,
+     "text": "10 Schichten zu 100 Würfeln: 10 · 10 · 10 = 1000. Also ist 1 dm³ = 1000 cm³."
+    },
+    {
+     "t": 26.9,
+     "text": "Ein Körper hat drei Richtungen – darum ×1000. Das Komma rückt um drei Stellen."
+    },
+    {
+     "t": 32.3,
+     "text": "Und: In diesen Würfel passt genau 1 Liter. 1 dm³ = 1 l, 1 cm³ = 1 ml."
+    }
+   ],
+   "datei": "clips/raummasse-mal-tausend.mp4",
+   "poster": "clips/raummasse-mal-tausend.jpg",
+   "quelle": "werkstatt/szenen/raummasse_tausend.py",
+   "stand": "2026-11-14",
+   "rev": 1794661847
+  }
+ ]
+}
