@@ -121,3 +121,16 @@ def winkelmitte(scheitel, p1, p2, abstand=0.9):
 
 def punkt(p, farbe=TINTE, radius=0.07):
     return Dot(np.array(p, dtype=float), radius=radius, color=farbe)
+
+
+def kasten(x, y, breite, hoehe, farbe=None, deckkraft=0.6, rand=TINTE, randbreite=3):
+    """Rechteck mit linker unterer Ecke (x, y)."""
+    r = Rectangle(width=breite, height=hoehe, color=rand, stroke_width=randbreite)
+    if farbe is not None:
+        r.set_fill(farbe, deckkraft)
+    return r.move_to([x + breite / 2, y + hoehe / 2, 0])
+
+
+def streichen(m, farbe=ROT, breite=6):
+    """Schräger Strich durch ein Objekt («falsch»)."""
+    return Line(m.get_corner(DL) + V(-0.1, -0.05), m.get_corner(UR) + V(0.1, 0.05), color=farbe, stroke_width=breite)
