@@ -126,7 +126,7 @@
   <div id="themen"></div>
 
   <footer>
-    <span>Matheo <span id="appVersionLabel">v2026-11-14.2</span></span>
+    <span>Matheo <span id="appVersionLabel">v2026-11-18.1</span></span>
     <span id="katalogInfo"></span>
     <span>Keine Anmeldung, keine Schülerdaten. Clips brauchen eine Internetverbindung.</span>
   </footer>
@@ -210,13 +210,17 @@ function filterBauen() {
 }
 
 /* ------------------------------------------------------------ Anzeige */
-const worte = () => zustand.suche.toLowerCase().split(/\s+/).filter(Boolean);
-const passt = (text, w) => w.every((x) => text.toLowerCase().includes(x));
+// Umlaute falten, damit «Bruch» auch «Brüche» und «Flaeche» auch «Fläche» findet
+const falten = (s) => s.toLowerCase().replace(/ä|ae/g, "a").replace(/ö|oe/g, "o").replace(/ü|ue/g, "u").replace(/ß/g, "ss");
+const worte = () => falten(zustand.suche).split(/\s+/).filter(Boolean);
+const passt = (text, w) => { const t = falten(text); return w.every((x) => t.includes(x)); };
+const VARIANTE = { a: "(?:ä|ae|a)", o: "(?:ö|oe|o)", u: "(?:ü|ue|u)" };
 function hervor(text) {
   let h = esc(text);
   for (const w of worte()) {
     if (w.length < 2) continue;
-    h = h.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![^<]*>)", "gi"), "<mark>$1</mark>");
+    const muster = [...w].map((z) => VARIANTE[z] || z.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("").replace(/ss/g, "(?:ß|ss)");
+    h = h.replace(new RegExp("(" + muster + ")(?![^<]*>)", "gi"), "<mark>$1</mark>");
   }
   return h;
 }
