@@ -134,3 +134,37 @@ def kasten(x, y, breite, hoehe, farbe=None, deckkraft=0.6, rand=TINTE, randbreit
 def streichen(m, farbe=ROT, breite=6):
     """Schräger Strich durch ein Objekt («falsch»)."""
     return Line(m.get_corner(DL) + V(-0.1, -0.05), m.get_corner(UR) + V(0.1, 0.05), color=farbe, stroke_width=breite)
+
+
+# ------------------------------------------------------------------ Helfer für Vorgehens-Clips (ab 22.11.2026)
+def raster(x0, y0, x1, y1, schritt=0.5, farbe="#DDD5C4", breite=1.5):
+    """Häuschenpapier im Rechteck (x0, y0)–(x1, y1)."""
+    g = VGroup()
+    n = int(round((x1 - x0) / schritt))
+    for i in range(n + 1):
+        g.add(Line(V(x0 + i * schritt, y0), V(x0 + i * schritt, y1), color=farbe, stroke_width=breite))
+    m = int(round((y1 - y0) / schritt))
+    for j in range(m + 1):
+        g.add(Line(V(x0, y0 + j * schritt), V(x1, y0 + j * schritt), color=farbe, stroke_width=breite))
+    return g
+
+
+def liste(zeilen, x, y, groesse=26, abstand=0.55, farbe=TINTE):
+    """Linksbündige Textzeilen ab (x, y) nach unten – für «So geht's»-Listen.
+    Einzeln einblenden: for z in g: self.play(FadeIn(z))."""
+    g = VGroup()
+    for i, z in enumerate(zeilen):
+        t = Text(z, font_size=groesse, color=farbe)
+        t.move_to(V(x, y - i * abstand), aligned_edge=LEFT)
+        g.add(t)
+    return g
+
+
+def sprung(a, b, hoch=True, farbe=ROT, breite=4):
+    """Bogen mit Pfeilspitze von Punkt a nach b (Sprung auf der Zahlengeraden)."""
+    a, b = np.array(a, dtype=float), np.array(b, dtype=float)
+    links = b[0] < a[0]
+    winkel = PI / 1.6 if (hoch == links) else -PI / 1.6
+    bogen = ArcBetweenPoints(a, b, angle=winkel, color=farbe, stroke_width=breite)
+    bogen.add_tip(tip_length=0.16, tip_width=0.16)
+    return bogen

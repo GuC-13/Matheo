@@ -2634,6 +2634,854 @@
     "m3-3a-negexp",
     "m3-3a-negexp-mc"
    ]
+  },
+  {
+   "id": "spiegeln-an-der-achse",
+   "titel": "Eine Figur an einer Achse spiegeln",
+   "lernziele": [
+    "M1K1-1c-1",
+    "M1K1-1a-3"
+   ],
+   "kernidee": "Jeder Bildpunkt liegt genau gegenüber: senkrecht zur Achse und gleich weit weg wie der Originalpunkt. Man spiegelt Punkt für Punkt und verbindet am Schluss.",
+   "merksatz": "Senkrecht zur Achse gehen, Häuschen zählen, auf der anderen Seite gleich weit weitergehen.",
+   "uebungen": [
+    "1c-bildpunkt",
+    "1c-bildpunkt-tippen",
+    "1c-x",
+    "1c-y"
+   ],
+   "dauer": 37.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Die Achse ist wie ein Spiegel. Das Bild liegt genau gegenüber."
+    },
+    {
+     "t": 8.0,
+     "text": "Von A gerade zur Achse gehen, im rechten Winkel. Häuschen zählen: 4."
+    },
+    {
+     "t": 15.2,
+     "text": "Auf der anderen Seite gleich weit weitergehen: wieder 4 Häuschen. Dort ist A'."
+    },
+    {
+     "t": 21.2,
+     "text": "Genau gleich mit B (2 Häuschen) und C (1 Häuschen)."
+    },
+    {
+     "t": 27.6,
+     "text": "Bildpunkte verbinden. Das Bild ist umgeklappt, aber genau gleich gross."
+    },
+    {
+     "t": 33.2,
+     "text": "Merke: Jeder Punkt hat genau gegenüber seinen Spiegelpunkt – gleich weit weg."
+    }
+   ],
+   "datei": "clips/spiegeln-an-der-achse.mp4",
+   "poster": "clips/spiegeln-an-der-achse.jpg",
+   "quelle": "werkstatt/szenen/spiegeln_achse.py",
+   "stand": "2026-11-22",
+   "rev": 1795359426
+  },
+  {
+   "id": "zahlengerade-minus",
+   "titel": "Rechnen über die Null hinaus – mit der Zahlengeraden",
+   "lernziele": [
+    "M1K6-6a-1",
+    "M1K6-6a-2"
+   ],
+   "kernidee": "Die Zahlengerade geht links von 0 weiter mit den Minuszahlen. Plus heisst «nach rechts gehen», minus heisst «nach links gehen» – so kommt man auch unter 0.",
+   "merksatz": "Plus: nach rechts gehen. Minus: nach links gehen. Links von 0 liegen die Minuszahlen.",
+   "uebungen": [
+    "6c-addsub",
+    "6a-kontext",
+    "6a-compare"
+   ],
+   "dauer": 38.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Die Zahlengerade geht nach links weiter. Unter 0 kommen die Minuszahlen."
+    },
+    {
+     "t": 7.3,
+     "text": "Rechnung 3 − 5. Wir starten bei 3."
+    },
+    {
+     "t": 12.7,
+     "text": "Minus heisst: nach links gehen. Wir machen 5 Schritte nach links."
+    },
+    {
+     "t": 18.1,
+     "text": "Wir landen bei −2. Also: 3 − 5 = −2."
+    },
+    {
+     "t": 23.0,
+     "text": "Plus heisst: nach rechts gehen. −2 + 6: von −2 aus 6 Schritte nach rechts."
+    },
+    {
+     "t": 28.7,
+     "text": "Wir landen bei 4. Also: −2 + 6 = 4."
+    },
+    {
+     "t": 33.1,
+     "text": "Merke: Plus geht nach rechts, minus geht nach links – auch über die 0 hinaus."
+    }
+   ],
+   "datei": "clips/zahlengerade-minus.mp4",
+   "poster": "clips/zahlengerade-minus.jpg",
+   "quelle": "werkstatt/szenen/zahlengerade_minus.py",
+   "stand": "2026-11-22",
+   "rev": 1795359442
+  },
+  {
+   "id": "quader-volumen-wuerfel",
+   "titel": "Volumen des Quaders – mit Würfeln füllen",
+   "lernziele": [
+    "M1K9-9b-2",
+    "M1K9-9b-3"
+   ],
+   "kernidee": "Das Volumen zählt, wie viele 1-cm³-Würfel in den Quader passen: zuerst eine Schicht (Länge · Breite), dann so viele Schichten, wie der Quader hoch ist.",
+   "merksatz": "Volumen Quader = Länge · Breite · Höhe. Bei Würfeln: Kante · Kante · Kante.",
+   "uebungen": [
+    "9b-vol-quader",
+    "9b-vol",
+    "3c-box"
+   ],
+   "dauer": 33.0,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wir füllen einen Quader mit kleinen Würfeln. Jeder Würfel ist 1 cm³."
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Die unterste Schicht legen. 4 Würfel lang und 3 Würfel breit."
+    },
+    {
+     "t": 11.1,
+     "text": "In einer Schicht liegen 3 Reihen mit je 4 Würfeln: 4 · 3 = 12 Würfel."
+    },
+    {
+     "t": 16.0,
+     "text": "Schritt 2: Schichten stapeln. Der Quader ist 2 Würfel hoch, also 2 Schichten."
+    },
+    {
+     "t": 21.4,
+     "text": "2 Schichten mit je 12 Würfeln: 12 · 2 = 24. Das Volumen ist 24 cm³."
+    },
+    {
+     "t": 26.3,
+     "text": "Kurz gesagt: Länge mal Breite mal Höhe. Hier 4 · 3 · 2 = 24."
+    }
+   ],
+   "datei": "clips/quader-volumen-wuerfel.mp4",
+   "poster": "clips/quader-volumen-wuerfel.jpg",
+   "quelle": "werkstatt/szenen/quader_volumen.py",
+   "stand": "2026-11-22",
+   "rev": 1795359453
+  },
+  {
+   "id": "dreisatz-proportional",
+   "titel": "Dreisatz – zuerst für 1 Stück rechnen",
+   "lernziele": [
+    "M2K3-3b-2",
+    "M2K3-3b-1"
+   ],
+   "kernidee": "Bei proportionalen Grössen rechnet man links und rechts immer dasselbe: zuerst auf 1 Stück zurück (teilen), dann auf die gesuchte Anzahl (malnehmen).",
+   "merksatz": "Zuerst auf 1 zurückrechnen, dann auf die gesuchte Menge. Links und rechts immer dasselbe rechnen.",
+   "uebungen": [
+    "m2-3b-1",
+    "m2-3b-sach",
+    "m2-3b-preisvergleich"
+   ],
+   "dauer": 30.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "3 Brötchen kosten 2.40 Fr. Wie viel kosten 5 Brötchen?"
+    },
+    {
+     "t": 6.5,
+     "text": "Schritt 1: Zuerst für 1 Brötchen rechnen. Von 3 auf 1 heisst: durch 3."
+    },
+    {
+     "t": 11.9,
+     "text": "Beim Preis genauso: 2.40 Fr. durch 3 = 0.80 Fr. für 1 Brötchen."
+    },
+    {
+     "t": 16.8,
+     "text": "Schritt 2: Von 1 auf 5 Brötchen heisst: mal 5."
+    },
+    {
+     "t": 21.2,
+     "text": "Beim Preis auch mal 5: 0.80 Fr. · 5 = 4.00 Fr. So viel kosten 5 Brötchen."
+    },
+    {
+     "t": 26.1,
+     "text": "Merke: Was du links rechnest, rechnest du rechts genauso."
+    }
+   ],
+   "datei": "clips/dreisatz-proportional.mp4",
+   "poster": "clips/dreisatz-proportional.jpg",
+   "quelle": "werkstatt/szenen/dreisatz.py",
+   "stand": "2026-11-22",
+   "rev": 1795359565
+  },
+  {
+   "id": "prisma-volumen-scheiben",
+   "titel": "Volumen des Prismas – Grundfläche mal Höhe",
+   "lernziele": [
+    "M2K4-4b-1"
+   ],
+   "kernidee": "Ein gerades Prisma ist ein Stapel aus gleich grossen Scheiben in Form der Grundfläche. Darum ist sein Volumen Grundfläche mal Höhe – wie beim Quader.",
+   "merksatz": "Volumen Prisma: V = G · h (Grundfläche mal Höhe).",
+   "uebungen": [
+    "m2-4a-1",
+    "m2-4a-fehlend"
+   ],
+   "dauer": 29.6,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Prisma hat unten und oben die gleiche Fläche. Sie heisst Grundfläche G."
+    },
+    {
+     "t": 7.0,
+     "text": "Stell dir dünne Scheiben vor, alle genau so gross wie G. Wir stapeln sie."
+    },
+    {
+     "t": 12.2,
+     "text": "Der Stapel ist so hoch wie das Prisma. Diese Höhe heisst h."
+    },
+    {
+     "t": 16.1,
+     "text": "Also: Volumen = Grundfläche mal Höhe. Genau wie beim Quader."
+    },
+    {
+     "t": 20.0,
+     "text": "Beispiel: G = 6 cm² und h = 5 cm. Dann ist V = 6 · 5 = 30 cm³."
+    },
+    {
+     "t": 24.9,
+     "text": "Das gilt für jedes gerade Prisma – egal, welche Form die Grundfläche hat."
+    }
+   ],
+   "datei": "clips/prisma-volumen-scheiben.mp4",
+   "poster": "clips/prisma-volumen-scheiben.jpg",
+   "quelle": "werkstatt/szenen/prisma_volumen.py",
+   "stand": "2026-11-22",
+   "rev": 1795359574
+  },
+  {
+   "id": "rabatt-nettopreis",
+   "titel": "Rabatt berechnen – vom Bruttopreis zum Nettopreis",
+   "lernziele": [
+    "M2K5-5a-1",
+    "M2K5-5a-2"
+   ],
+   "kernidee": "Der Bruttopreis ist 100 %. Zuerst rechnet man aus, wie viele Franken der Rabatt ist, dann zieht man ihn ab. Was übrig bleibt, ist der Nettopreis.",
+   "merksatz": "Nettopreis = Bruttopreis − Rabatt. 25 % Rabatt: Man bezahlt noch 75 %.",
+   "uebungen": [
+    "m2-5a-rabatt",
+    "m2-5a-rabattpct",
+    "m2-5a-brutto"
+   ],
+   "dauer": 32.0,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Schuhe kosten 80 Fr. Das ist der Bruttopreis. Er zählt als 100 %."
+    },
+    {
+     "t": 5.7,
+     "text": "Es gibt 25 % Rabatt. 25 % ist ein Viertel. Wir teilen den Balken in 4 Teile."
+    },
+    {
+     "t": 9.6,
+     "text": "Schritt 1: Rabatt in Franken. Ein Viertel von 80 Fr. ist 80 : 4 = 20 Fr."
+    },
+    {
+     "t": 15.5,
+     "text": "Schritt 2: Den Rabatt vom Preis abziehen: 80 − 20 = 60 Fr."
+    },
+    {
+     "t": 20.4,
+     "text": "Du bezahlst noch 60 Fr. Das ist der Nettopreis – 3 von 4 Teilen, also 75 %."
+    },
+    {
+     "t": 25.3,
+     "text": "Merke: Zuerst den Rabatt in Franken ausrechnen, dann abziehen."
+    }
+   ],
+   "datei": "clips/rabatt-nettopreis.mp4",
+   "poster": "clips/rabatt-nettopreis.jpg",
+   "quelle": "werkstatt/szenen/rabatt.py",
+   "stand": "2026-11-22",
+   "rev": 1795359584
+  },
+  {
+   "id": "kreisumfang-abrollen",
+   "titel": "Der Kreisumfang – ein Rad abrollen",
+   "lernziele": [
+    "M2K6-6a-1"
+   ],
+   "kernidee": "Rollt man einen Kreis einmal ab, wird sein Rand zur Strecke. Sie ist etwas mehr als 3 Durchmesser lang – genau π-mal (π ≈ 3.14).",
+   "merksatz": "u = π · d = 2 · π · r   (π ≈ 3.14)",
+   "uebungen": [
+    "m2-6a-u",
+    "m2-6a-r-von-u"
+   ],
+   "dauer": 36.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Der rote Rand des Kreises heisst Umfang u. Quer durch die Mitte: Durchmesser d."
+    },
+    {
+     "t": 5.7,
+     "text": "Wir rollen den Kreis genau einmal ab. Sein Rand legt sich als Strecke auf den Boden."
+    },
+    {
+     "t": 14.1,
+     "text": "Jetzt messen wir mit dem Durchmesser: 1-mal, 2-mal, 3-mal … und noch ein Stückchen."
+    },
+    {
+     "t": 20.1,
+     "text": "Der Umfang ist immer etwa 3.14-mal so lang wie der Durchmesser. Die Zahl heisst Pi."
+    },
+    {
+     "t": 25.0,
+     "text": "Beispiel: Ein Teller mit d = 10 cm hat einen Rand von etwa 31.4 cm."
+    },
+    {
+     "t": 29.9,
+     "text": "Kennst du nur den Radius r? Der Durchmesser ist 2 · r. Also: u = 2 mal Pi mal r."
+    }
+   ],
+   "datei": "clips/kreisumfang-abrollen.mp4",
+   "poster": "clips/kreisumfang-abrollen.jpg",
+   "quelle": "werkstatt/szenen/kreisumfang.py",
+   "stand": "2026-11-22",
+   "rev": 1795359596
+  },
+  {
+   "id": "median-mittelwert",
+   "titel": "Median, Spannweite und Mittelwert",
+   "lernziele": [
+    "M2K7-7b-1",
+    "M2K7-7b-2"
+   ],
+   "kernidee": "Median: Werte ordnen und den mittleren nehmen. Spannweite: grösster minus kleinster Wert. Mittelwert: alles zusammenzählen und gerecht verteilen (durch die Anzahl teilen).",
+   "merksatz": "Median = Wert in der Mitte der geordneten Liste. Mittelwert = Summe : Anzahl. Spannweite = Max − Min.",
+   "uebungen": [
+    "m2-7b-median",
+    "m2-7b-mean",
+    "m2-7b-range",
+    "3a-mean",
+    "3a-median"
+   ],
+   "dauer": 36.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "5 Kinder zählen ihre Murmeln: 3, 7, 2, 4 und 9. Was ist ein typischer Wert?"
+    },
+    {
+     "t": 6.1,
+     "text": "Für den Median zuerst der Grösse nach ordnen: 2, 3, 4, 7, 9."
+    },
+    {
+     "t": 10.0,
+     "text": "Der Wert genau in der Mitte heisst Median. Hier ist das 4."
+    },
+    {
+     "t": 14.9,
+     "text": "Spannweite: grösster Wert minus kleinster Wert. 9 − 2 = 7."
+    },
+    {
+     "t": 20.8,
+     "text": "Für den Mittelwert alle Murmeln zusammenzählen: 25 Murmeln."
+    },
+    {
+     "t": 24.2,
+     "text": "Dann gerecht verteilen: 25 : 5 = 5. Jedes Kind hätte 5 Murmeln."
+    },
+    {
+     "t": 31.6,
+     "text": "Median: die Mitte. Mittelwert: alles gerecht verteilt. Beide zeigen einen typischen Wert."
+    }
+   ],
+   "datei": "clips/median-mittelwert.mp4",
+   "poster": "clips/median-mittelwert.jpg",
+   "quelle": "werkstatt/szenen/median_mittelwert.py",
+   "stand": "2026-11-22",
+   "rev": 1795359950
+  },
+  {
+   "id": "zylinder-volumen",
+   "titel": "Volumen des Zylinders – Kreisscheiben stapeln",
+   "lernziele": [
+    "M2K8-8-1"
+   ],
+   "kernidee": "Ein Zylinder ist ein Stapel aus Kreisscheiben. Wie beim Prisma gilt: Volumen = Grundfläche mal Höhe, nur ist die Grundfläche ein Kreis (r · r · π).",
+   "merksatz": "V = r · r · π · h = r² · π · h. Ist d gegeben: zuerst r = d : 2.",
+   "uebungen": [
+    "m2-8-vol",
+    "m2-8-fehlend"
+   ],
+   "dauer": 29.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Zylinder ist wie eine Dose. Unten und oben ist ein Kreis."
+    },
+    {
+     "t": 4.6,
+     "text": "Die Grundfläche G ist ein Kreis. Kreisfläche = r mal r mal Pi."
+    },
+    {
+     "t": 9.5,
+     "text": "Wir stapeln Kreisscheiben, alle so gross wie G, bis ganz nach oben."
+    },
+    {
+     "t": 15.3,
+     "text": "Volumen = Grundfläche mal Höhe. Also: V = r · r · Pi · h."
+    },
+    {
+     "t": 19.2,
+     "text": "Beispiel: r = 2 cm, h = 5 cm. Rechne 2 · 2 · 3.14 · 5 = 62.8 cm³."
+    },
+    {
+     "t": 25.1,
+     "text": "Tipp: Steht der Durchmesser d da, zuerst halbieren. Der Radius ist r = d : 2."
+    }
+   ],
+   "datei": "clips/zylinder-volumen.mp4",
+   "poster": "clips/zylinder-volumen.jpg",
+   "quelle": "werkstatt/szenen/zylinder_volumen.py",
+   "stand": "2026-11-22",
+   "rev": 1795359961
+  },
+  {
+   "id": "geschwindigkeit-weg-zeit",
+   "titel": "Geschwindigkeit – wie viele km in einer Stunde?",
+   "lernziele": [
+    "M2K9-9a-1",
+    "M2K9-9a-3"
+   ],
+   "kernidee": "Die Geschwindigkeit sagt, wie weit man in 1 Stunde kommt: Weg durch Zeit. Daraus folgen auch Weg = Geschwindigkeit · Zeit und Zeit = Weg : Geschwindigkeit.",
+   "merksatz": "v = s : t   ·   s = v · t   ·   t = s : v",
+   "uebungen": [
+    "m2-9a-v",
+    "m2-9a-s",
+    "m2-9a-zeit"
+   ],
+   "dauer": 34.37,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Velo fährt 30 km in 2 Stunden. Wie schnell ist es?"
+    },
+    {
+     "t": 7.5,
+     "text": "Geschwindigkeit heisst: Wie viele km schafft es in 1 Stunde?"
+    },
+    {
+     "t": 12.77,
+     "text": "30 km auf 2 Stunden verteilt: 30 : 2 = 15. Das Velo fährt 15 km pro Stunde."
+    },
+    {
+     "t": 17.67,
+     "text": "Wie weit kommt es in 3 Stunden? Jede Stunde 15 km: 15 · 3 = 45 km."
+    },
+    {
+     "t": 24.77,
+     "text": "Wie lange braucht es für 60 km? Wie oft passen 15 km in 60 km? 60 : 15 = 4 h."
+    },
+    {
+     "t": 29.67,
+     "text": "Merke: v = Weg durch Zeit. Daraus kannst du auch Weg oder Zeit ausrechnen."
+    }
+   ],
+   "datei": "clips/geschwindigkeit-weg-zeit.mp4",
+   "poster": "clips/geschwindigkeit-weg-zeit.jpg",
+   "quelle": "werkstatt/szenen/geschwindigkeit.py",
+   "stand": "2026-11-22",
+   "rev": 1795359975
+  },
+  {
+   "id": "gerade-steigung-achsenabschnitt",
+   "titel": "Die Gerade y = a·x + b zeichnen",
+   "lernziele": [
+    "M3K1-1a-2",
+    "M3K1-1a-3"
+   ],
+   "kernidee": "b sagt, wo die Gerade die y-Achse schneidet (Startpunkt). a ist die Steigung: 1 nach rechts, a nach oben. So entsteht die Gerade Treppe für Treppe.",
+   "merksatz": "y = a · x + b: Bei b auf der y-Achse starten, dann 1 nach rechts und a nach oben.",
+   "uebungen": [
+    "m3-1a-graph-m",
+    "m3-1a-graph-q",
+    "m3-1a-gleichung"
+   ],
+   "dauer": 38.1,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Gerade hat eine Gleichung, zum Beispiel y = 2x + 1. Was sagen 2 und 1?"
+    },
+    {
+     "t": 5.9,
+     "text": "Die Zahl ohne x (hier 1) ist der Start: Dort schneidet die Gerade die y-Achse."
+    },
+    {
+     "t": 10.8,
+     "text": "Die Zahl vor dem x (hier 2) ist die Steigung: 1 nach rechts, dann 2 nach oben."
+    },
+    {
+     "t": 17.2,
+     "text": "Und noch einmal: 1 nach rechts, 2 nach oben. So geht es Treppe für Treppe."
+    },
+    {
+     "t": 23.6,
+     "text": "Alle Punkte liegen auf einer Linie. Verbinden – das ist die Gerade y = 2x + 1."
+    },
+    {
+     "t": 27.5,
+     "text": "Probe: Für x = 2 rechnen wir y = 2 · 2 + 1 = 5. Der Punkt (2 | 5) liegt darauf."
+    },
+    {
+     "t": 32.4,
+     "text": "Merke: Bei der Zahl ohne x starten. Dann 1 nach rechts und «Zahl vor x» nach oben."
+    }
+   ],
+   "datei": "clips/gerade-steigung-achsenabschnitt.mp4",
+   "poster": "clips/gerade-steigung-achsenabschnitt.jpg",
+   "quelle": "werkstatt/szenen/gerade_steigung.py",
+   "stand": "2026-11-22",
+   "rev": 1795359990
+  },
+  {
+   "id": "aehnlichkeit-faktor",
+   "titel": "Ähnliche Figuren – mit dem Faktor rechnen",
+   "lernziele": [
+    "M3K2-2a-2",
+    "M3K2-2a-4"
+   ],
+   "kernidee": "Ähnliche Figuren haben die gleiche Form: gleiche Winkel, und alle Seiten sind mit demselben Faktor vergrössert. Den Faktor findet man an einem Seitenpaar, dann rechnet man jede Seite damit.",
+   "merksatz": "Faktor k = neue Seite : alte Seite. Jede Seite mal k. Zurück: durch k.",
+   "uebungen": [
+    "m3-2a-1",
+    "m3-2a-faktor"
+   ],
+   "dauer": 31.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Zwei Dreiecke mit der gleichen Form. Das grosse ist eine Vergrösserung."
+    },
+    {
+     "t": 6.5,
+     "text": "Gleiche Form heisst: Alle Winkel sind gleich gross. Nur die Grösse ist anders."
+    },
+    {
+     "t": 10.4,
+     "text": "Schritt 1: Den Faktor finden. Zwei passende Seiten teilen: 4 cm : 2 cm = 2."
+    },
+    {
+     "t": 15.3,
+     "text": "Jede Seite ist 2-mal so lang. Prüfen: 1.5 cm · 2 = 3 cm. Stimmt!"
+    },
+    {
+     "t": 20.2,
+     "text": "Schritt 2: Die fehlende Seite. 2.5 cm mal 2 = 5 cm."
+    },
+    {
+     "t": 26.1,
+     "text": "Vom grossen zum kleinen Dreieck geht es umgekehrt: durch 2 teilen."
+    }
+   ],
+   "datei": "clips/aehnlichkeit-faktor.mp4",
+   "poster": "clips/aehnlichkeit-faktor.jpg",
+   "quelle": "werkstatt/szenen/aehnlichkeit.py",
+   "stand": "2026-11-22",
+   "rev": 1795360161
+  },
+  {
+   "id": "jahreszins-berechnen",
+   "titel": "Jahreszins – was gibt die Bank dazu?",
+   "lernziele": [
+    "M3K4-4a-2"
+   ],
+   "kernidee": "Der Zinssatz sagt, wie viele Prozent des Kapitals man in einem Jahr dazubekommt. Zuerst 1 % ausrechnen (durch 100), dann mal den Zinssatz.",
+   "merksatz": "Jahreszins = Kapital : 100 · Zinssatz",
+   "uebungen": [
+    "m3-4a-jz"
+   ],
+   "dauer": 32.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Du legst 2000 Fr. auf die Bank. Dieses Geld heisst Kapital. Es ist 100 %."
+    },
+    {
+     "t": 6.0,
+     "text": "Die Bank gibt 1.5 % Zins pro Jahr. Das ist der Zinssatz."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 1: 1 % ist ein Feld von 100. 2000 : 100 = 20 Fr."
+    },
+    {
+     "t": 15.3,
+     "text": "Schritt 2: 1.5 % ist eineinhalb Felder: 20 · 1.5 = 30 Fr."
+    },
+    {
+     "t": 21.2,
+     "text": "Nach einem Jahr kommen 30 Fr. Zins dazu. Jetzt hast du 2030 Fr."
+    },
+    {
+     "t": 26.1,
+     "text": "Merke: Kapital durch 100 gibt 1 %. Dann mal den Zinssatz."
+    }
+   ],
+   "datei": "clips/jahreszins-berechnen.mp4",
+   "poster": "clips/jahreszins-berechnen.jpg",
+   "quelle": "werkstatt/szenen/jahreszins.py",
+   "stand": "2026-11-22",
+   "rev": 1795360171
+  },
+  {
+   "id": "kegel-ein-drittel-zylinder",
+   "titel": "Volumen des Kegels – ein Drittel vom Zylinder",
+   "lernziele": [
+    "M3K5-5a-2"
+   ],
+   "kernidee": "Ein Kegel passt genau 3-mal in den Zylinder mit gleicher Grundfläche und gleicher Höhe. Darum ist sein Volumen ein Drittel des Zylindervolumens.",
+   "merksatz": "V Kegel = G · h : 3 = r · r · π · h : 3",
+   "uebungen": [
+    "m3-5a-kegel",
+    "m2-8-kegel"
+   ],
+   "dauer": 33.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Kegel und ein Zylinder: gleich grosser Kreis unten, gleich hoch."
+    },
+    {
+     "t": 5.5,
+     "text": "Wir füllen den Kegel mit Wasser und schütten es in den Zylinder."
+    },
+    {
+     "t": 9.9,
+     "text": "Noch einmal … und noch einmal. Jetzt ist der Zylinder genau voll."
+    },
+    {
+     "t": 16.3,
+     "text": "Der Kegel passt 3-mal in den Zylinder. Er ist also ein Drittel davon."
+    },
+    {
+     "t": 21.2,
+     "text": "Zylinder: r · r · Pi · h. Für den Kegel am Schluss noch durch 3 teilen."
+    },
+    {
+     "t": 26.1,
+     "text": "Beispiel: r = 3 cm, h = 10 cm. Ergibt 94.2 cm³."
+    }
+   ],
+   "datei": "clips/kegel-ein-drittel-zylinder.mp4",
+   "poster": "clips/kegel-ein-drittel-zylinder.jpg",
+   "quelle": "werkstatt/szenen/kegel_drittel.py",
+   "stand": "2026-11-22",
+   "rev": 1795360181
+  },
+  {
+   "id": "bruch-dezimal-prozent",
+   "titel": "Bruch, Dezimalzahl, Prozent – drei Namen für denselben Teil",
+   "lernziele": [
+    "M3K6-6a-1",
+    "M2K1-1a-5"
+   ],
+   "kernidee": "3/4, 0.75 und 75 % beschreiben denselben Teil. Bruch → Dezimalzahl: Zähler durch Nenner. Dezimalzahl → Prozent: mal 100. Hundertstel sind die Brücke.",
+   "merksatz": "Bruch → Dezimalzahl: Zähler : Nenner. Dezimalzahl → Prozent: · 100.",
+   "uebungen": [
+    "m3-6a-fdp",
+    "m2-1a-fdp",
+    "bw-b2d",
+    "bw-d2p"
+   ],
+   "dauer": 34.1,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Drei Viertel des Feldes sind gefärbt. Wie kann man das aufschreiben?"
+    },
+    {
+     "t": 7.7,
+     "text": "Bruch zu Dezimalzahl: Zähler durch Nenner rechnen. 3 : 4 = 0.75."
+    },
+    {
+     "t": 13.6,
+     "text": "Dezimalzahl zu Prozent: mal 100 rechnen. 0.75 · 100 = 75. Also 75 %."
+    },
+    {
+     "t": 19.5,
+     "text": "Zähl im Feld nach: 75 von 100 Feldern sind gefärbt. Prozent heisst «von 100»."
+    },
+    {
+     "t": 24.5,
+     "text": "Trick: Auf Hundertstel erweitern. 3/4 = 75/100. Das sind 0.75 oder 75 %."
+    },
+    {
+     "t": 29.4,
+     "text": "Drei Namen, ein Teil: Bruch, Dezimalzahl und Prozent sind gleich viel."
+    }
+   ],
+   "datei": "clips/bruch-dezimal-prozent.mp4",
+   "poster": "clips/bruch-dezimal-prozent.jpg",
+   "quelle": "werkstatt/szenen/bruch_dezimal_prozent.py",
+   "stand": "2026-11-22",
+   "rev": 1795360192
+  },
+  {
+   "id": "ungleichung-zeichen-drehen",
+   "titel": "Ungleichungen lösen – wann dreht sich das Zeichen?",
+   "lernziele": [
+    "M3K7-7a-5",
+    "M3K7-7a-6"
+   ],
+   "kernidee": "Ungleichungen löst man wie Gleichungen. Nur wenn man mit einer negativen Zahl malnimmt oder teilt, dreht sich das Zeichen – weil sich auf der Zahlengeraden die Reihenfolge umkehrt.",
+   "merksatz": "Mal oder durch eine Minuszahl: < wird zu >, und > wird zu <.",
+   "uebungen": [
+    "m3-7a-ungl",
+    "m3-7a-ganzzahl"
+   ],
+   "dauer": 36.0,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Ungleichung löst man fast wie eine Gleichung. Beispiel: 3x + 2 < 14."
+    },
+    {
+     "t": 4.0,
+     "text": "Auf beiden Seiten minus 2: 3x < 12. Dann durch 3: x < 4."
+    },
+    {
+     "t": 10.4,
+     "text": "Lösung: alle Zahlen kleiner als 4. Die 4 selbst gehört nicht dazu (leerer Kreis)."
+    },
+    {
+     "t": 16.5,
+     "text": "Achtung! Rechnest du mal oder durch eine Minuszahl, dreht sich das Zeichen."
+    },
+    {
+     "t": 19.9,
+     "text": "Warum? 2 < 5. Mal (−1) gibt −2 und −5. Und −2 liegt rechts von −5: −2 > −5."
+    },
+    {
+     "t": 27.3,
+     "text": "Beispiel: −2x < 6. Durch (−2) teilen: x > −3. Das Zeichen hat sich gedreht!"
+    }
+   ],
+   "datei": "clips/ungleichung-zeichen-drehen.mp4",
+   "poster": "clips/ungleichung-zeichen-drehen.jpg",
+   "quelle": "werkstatt/szenen/ungleichung.py",
+   "stand": "2026-11-22",
+   "rev": 1795360213
+  },
+  {
+   "id": "anordnungen-baum",
+   "titel": "Wie viele Reihenfolgen gibt es? – mit dem Baum zählen",
+   "lernziele": [
+    "M3K9-9b-1"
+   ],
+   "kernidee": "Für den ersten Platz gibt es 3 Möglichkeiten, für den zweiten nur noch 2, für den letzten 1. Der Baum zeigt alle Reihenfolgen: 3 · 2 · 1 = 6.",
+   "merksatz": "Anzahl Reihenfolgen = Anzahl · (Anzahl − 1) · … · 1. Bei 3: 3 · 2 · 1 = 6.",
+   "uebungen": [
+    "m3-9b-1",
+    "m2-7a-1"
+   ],
+   "dauer": 31.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Drei Kinder A, B und C stellen sich in eine Reihe. Wie viele Reihenfolgen gibt es?"
+    },
+    {
+     "t": 4.5,
+     "text": "Platz 1: Jedes der 3 Kinder kann vorne stehen. 3 Möglichkeiten."
+    },
+    {
+     "t": 10.4,
+     "text": "Platz 2: Ein Kind steht schon vorne. Es bleiben nur noch 2 Möglichkeiten."
+    },
+    {
+     "t": 15.8,
+     "text": "Platz 3: Jetzt ist nur noch 1 Kind übrig. Es muss hinten stehen."
+    },
+    {
+     "t": 20.8,
+     "text": "Am Ende jedes Astes steht eine Reihenfolge. Es sind 3 · 2 · 1 = 6."
+    },
+    {
+     "t": 26.2,
+     "text": "Bei 4 Kindern geht es genauso: 4 · 3 · 2 · 1 = 24 Reihenfolgen."
+    }
+   ],
+   "datei": "clips/anordnungen-baum.mp4",
+   "poster": "clips/anordnungen-baum.jpg",
+   "quelle": "werkstatt/szenen/anordnungen.py",
+   "stand": "2026-11-22",
+   "rev": 1795360223
+  },
+  {
+   "id": "ecken-kanten-flaechen-euler",
+   "titel": "Ecken, Kanten, Flächen – und der Trick von Euler",
+   "lernziele": [
+    "M1K4-4a-1",
+    "M1K4-4a-5"
+   ],
+   "kernidee": "Flächen sind die ebenen Seiten, Kanten die Linien dazwischen, Ecken die Spitzen. Bei allen solchen Körpern gilt: Ecken + Flächen − Kanten = 2.",
+   "merksatz": "Ecken + Flächen − Kanten = 2 (Polyedersatz von Euler)",
+   "uebungen": [
+    "4a-faces",
+    "4a-edges",
+    "4a-vertices",
+    "4a-euler"
+   ],
+   "dauer": 34.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Würfel hat Flächen, Kanten und Ecken. Wir zählen alles der Reihe nach."
+    },
+    {
+     "t": 4.5,
+     "text": "Flächen sind die flachen Seiten. Vorne, oben, rechts – und hinten, unten, links: 6."
+    },
+    {
+     "t": 11.8,
+     "text": "Kanten sind die Linien, wo zwei Flächen zusammenstossen. Es sind 12."
+    },
+    {
+     "t": 18.4,
+     "text": "Ecken sind die Spitzen, wo Kanten zusammenkommen. Es sind 8."
+    },
+    {
+     "t": 24.2,
+     "text": "Eulers Trick: Ecken plus Flächen minus Kanten. 8 + 6 − 12 = 2."
+    },
+    {
+     "t": 28.1,
+     "text": "Das klappt bei jedem solchen Körper. Pyramide: 5 Ecken, 5 Flächen, 8 Kanten → 2."
+    }
+   ],
+   "datei": "clips/ecken-kanten-flaechen-euler.mp4",
+   "poster": "clips/ecken-kanten-flaechen-euler.jpg",
+   "quelle": "werkstatt/szenen/koerper_euler.py",
+   "stand": "2026-11-22",
+   "rev": 1795360243
   }
  ]
 }
