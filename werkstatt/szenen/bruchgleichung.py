@@ -3,7 +3,7 @@ from matheo_stil import *
 META = {
     "id": "gleichung-mit-bruechen",
     "titel": "Gleichungen mit Brüchen – mit dem Hauptnenner malnehmen",
-    "lernziele": ["M2K1-1c-2", "M3K6-6a-5"],
+    "lernziele": ["M2K1-1c-2", "M3K6-6a-5", "M2K1-1c-1"],
     "uebungen": ["m2-1c-fraceq", "m2-1c-eq"],
     "kernidee": "Stehen Brüche in einer Gleichung, multipliziert man beide Seiten mit dem Hauptnenner. Dann "
                 "verschwinden die Brüche, und man löst wie gewohnt. Probe nicht vergessen.",
