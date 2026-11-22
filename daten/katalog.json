@@ -5362,6 +5362,182 @@
    "quelle": "werkstatt/szenen/spiegelzentrum_finden.py",
    "stand": "2026-11-22",
    "rev": 1795362554
+  },
+  {
+   "id": "grosse-zahlen-stellenwert",
+   "titel": "Grosse Zahlen lesen – Dreiergruppen und Stellenwerttafel",
+   "lernziele": [
+    "M1K2-2a-3"
+   ],
+   "kernidee": "Grosse Zahlen von rechts in Dreiergruppen teilen: Einer, Tausender, Millionen. Jede Ziffer hat ihren Stellenwert. Auf dem Zahlenstrahl liegt die Zahl zwischen zwei runden Nachbarn.",
+   "merksatz": "Von rechts in Dreiergruppen teilen: E – T – Mio. Dann Gruppe für Gruppe lesen.",
+   "uebungen": [
+    "2a-stellenwert",
+    "2a-grosse-zahlen"
+   ],
+   "dauer": 28.2,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wie liest man diese Zahl? Alles hintereinander ist schwer zu lesen."
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Von rechts her in Dreiergruppen teilen."
+    },
+    {
+     "t": 6.9,
+     "text": "Schritt 2: In die Stellenwerttafel eintragen. Rot: Millionen, Blau: Tausender, Grün: Einer."
+    },
+    {
+     "t": 11.7,
+     "text": "Schritt 3: Gruppe für Gruppe lesen: vier Millionen dreihundertsiebentausend zweiundfünfzig."
+    },
+    {
+     "t": 16.6,
+     "text": "Auf dem Zahlenstrahl liegt sie zwischen 4 Millionen und 5 Millionen, nahe bei 4,3 Millionen."
+    },
+    {
+     "t": 22.5,
+     "text": "Merke: Von rechts in Dreiergruppen teilen, dann Gruppe für Gruppe lesen."
+    }
+   ],
+   "datei": "clips/grosse-zahlen-stellenwert.mp4",
+   "poster": "clips/grosse-zahlen-stellenwert.jpg",
+   "quelle": "werkstatt/szenen/stellenwert.py",
+   "stand": "2026-11-22",
+   "rev": 1795362642
+  },
+  {
+   "id": "wuerfelnetz",
+   "titel": "Ist das ein Würfelnetz? – drei einfache Tests",
+   "lernziele": [
+    "M1K4-4a-2"
+   ],
+   "kernidee": "Ein Würfelnetz besteht aus 6 Quadraten. Es darf keinen 2×2-Block und keine Reihe mit mehr als 4 Quadraten haben. Gegenüberliegende Flächen berühren sich im Netz nie.",
+   "merksatz": "6 Quadrate, kein 2×2-Block, höchstens 4 in einer Reihe.",
+   "uebungen": [
+    "4a-faces",
+    "4a-klassify"
+   ],
+   "dauer": 30.07,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Würfel hat 6 gleiche Quadrate. Schneidet man ihn auf, entsteht ein Netz."
+    },
+    {
+     "t": 5.77,
+     "text": "Schritt 1: Zählen. Es müssen genau 6 Quadrate sein."
+    },
+    {
+     "t": 8.67,
+     "text": "Schritt 2: Gegenüberliegende Flächen haben hier die gleiche Farbe. Sie berühren sich nie."
+    },
+    {
+     "t": 13.57,
+     "text": "Schritt 3: Dieses Netz geht nicht. Es hat einen 2×2-Block – dort würden Flächen übereinander liegen."
+    },
+    {
+     "t": 19.47,
+     "text": "So korrigieren wir: Das Quadrat oben links wandert nach unten. Jetzt ist es ein Würfelnetz."
+    },
+    {
+     "t": 24.37,
+     "text": "Merke: 6 Quadrate, kein 2×2-Block und höchstens 4 Quadrate in einer Reihe."
+    }
+   ],
+   "datei": "clips/wuerfelnetz.mp4",
+   "poster": "clips/wuerfelnetz.jpg",
+   "quelle": "werkstatt/szenen/wuerfelnetz.py",
+   "stand": "2026-11-22",
+   "rev": 1795362648
+  },
+  {
+   "id": "prisma-pyramide-erkennen",
+   "titel": "Prisma oder Pyramide? – Grundfläche, Deckfläche, Seitenflächen",
+   "lernziele": [
+    "M1K4-4a-3",
+    "M2K4-4a-1",
+    "M2K4-4c-1"
+   ],
+   "kernidee": "Ein Prisma hat zwei gleiche, parallele Flächen (Grund- und Deckfläche) und Rechtecke als Seitenflächen. Eine Pyramide hat nur eine Grundfläche und Dreiecke, die sich in der Spitze treffen. Benannt werden beide nach der Form der Grundfläche.",
+   "merksatz": "Prisma: Grund- und Deckfläche gleich, Seiten sind Rechtecke. Pyramide: Dreiecke bis zur Spitze.",
+   "uebungen": [
+    "4a-klassify",
+    "4a-faces",
+    "4a-edges"
+   ],
+   "dauer": 26.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Links ein Prisma. Unten und oben liegen zwei gleiche Dreiecke: Grundfläche und Deckfläche."
+    },
+    {
+     "t": 5.0,
+     "text": "Schritt 1: Die Seitenflächen eines Prismas sind Rechtecke."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Rechts eine Pyramide. Sie hat nur eine Grundfläche – oben ist eine Spitze."
+    },
+    {
+     "t": 15.8,
+     "text": "Schritt 3: Den Namen gibt die Grundfläche: Dreiecksprisma und Vierecks-Pyramide."
+    },
+    {
+     "t": 21.2,
+     "text": "Merke: Prisma – zwei gleiche Flächen und Rechtecke. Pyramide – Dreiecke bis zur Spitze."
+    }
+   ],
+   "datei": "clips/prisma-pyramide-erkennen.mp4",
+   "poster": "clips/prisma-pyramide-erkennen.jpg",
+   "quelle": "werkstatt/szenen/prisma_pyramide.py",
+   "stand": "2026-11-22",
+   "rev": 1795362655
+  },
+  {
+   "id": "bauplan-wuerfelkoerper",
+   "titel": "Würfelkörper und Bauplan – Würfel richtig zählen",
+   "lernziele": [
+    "M1K4-4b-1",
+    "M1K9-9a-2"
+   ],
+   "kernidee": "Ein Bauplan zeigt den Würfelkörper von oben. Die Zahl in jedem Feld sagt, wie viele Würfel dort übereinander stehen. Die Summe aller Zahlen ist die Anzahl Würfel – auch die versteckten.",
+   "merksatz": "Bauplan: Zahl = Würfel übereinander. Alle Zahlen addieren.",
+   "uebungen": [
+    "9b-vol",
+    "4a-faces"
+   ],
+   "dauer": 23.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wie viele Würfel sind das? Einige sind von vorne gar nicht zu sehen!"
+    },
+    {
+     "t": 4.7,
+     "text": "Schritt 1: Wir schauen von oben. Jedes Feld zeigt eine Säule."
+    },
+    {
+     "t": 8.6,
+     "text": "Schritt 2: In jedes Feld schreiben wir, wie viele Würfel dort übereinander stehen."
+    },
+    {
+     "t": 13.7,
+     "text": "Schritt 3: Alle Zahlen zusammenzählen. Das sind alle Würfel, auch die versteckten."
+    },
+    {
+     "t": 17.6,
+     "text": "Merke: Im Bauplan steht, wie viele Würfel übereinander stehen. Alle Zahlen addieren."
+    }
+   ],
+   "datei": "clips/bauplan-wuerfelkoerper.mp4",
+   "poster": "clips/bauplan-wuerfelkoerper.jpg",
+   "quelle": "werkstatt/szenen/bauplan.py",
+   "stand": "2026-11-22",
+   "rev": 1795362660
   }
  ]
 }
