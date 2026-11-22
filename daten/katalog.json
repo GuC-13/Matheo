@@ -4654,6 +4654,224 @@
    "quelle": "werkstatt/szenen/ggt_kgv.py",
    "stand": "2026-11-22",
    "rev": 1795361919
+  },
+  {
+   "id": "sechseck-im-kreis",
+   "titel": "Regelmässiges Sechseck – sechsmal den Radius abtragen",
+   "lernziele": [
+    "M2K6-6a-2"
+   ],
+   "kernidee": "Den Radius kann man genau sechsmal auf dem Kreis abtragen. Die Punkte bilden ein regelmässiges Sechseck mit Umfang 6 · r = 3 · d. Der Kreis ist etwas länger – darum ist π etwas mehr als 3.",
+   "merksatz": "Sechseck: Umfang 6 · r = 3 · d. Kreis: Umfang π · d, also π > 3.",
+   "uebungen": [
+    "m2-6a-u"
+   ],
+   "dauer": 33.63,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Kreis mit Radius r. Wir zeichnen ein Sechseck mit lauter gleichen Seiten hinein."
+    },
+    {
+     "t": 5.5,
+     "text": "Schritt 1: Zirkel so weit öffnen wie r. Oben einstechen und einen Bogen auf den Kreis machen."
+    },
+    {
+     "t": 10.9,
+     "text": "Schritt 2: Im neuen Punkt einstechen und weiter. Sechsmal – genau einmal rundherum!"
+    },
+    {
+     "t": 16.63,
+     "text": "Schritt 3: Die 6 Punkte verbinden. Fertig ist das regelmässige Sechseck."
+    },
+    {
+     "t": 21.03,
+     "text": "Jede Seite ist so lang wie r. Umfang vom Sechseck: 6 · r. Das sind 3 Durchmesser."
+    },
+    {
+     "t": 25.93,
+     "text": "Der Kreis ist aussen herum etwas länger als das Sechseck. Darum ist Pi etwas mehr als 3."
+    }
+   ],
+   "datei": "clips/sechseck-im-kreis.mp4",
+   "poster": "clips/sechseck-im-kreis.jpg",
+   "quelle": "werkstatt/szenen/sechseck_kreis.py",
+   "stand": "2026-11-22",
+   "rev": 1795362003
+  },
+  {
+   "id": "kreisflaeche-pizza",
+   "titel": "Fläche des Kreises – Pizzastücke zum Rechteck legen",
+   "lernziele": [
+    "M2K6-6a-3"
+   ],
+   "kernidee": "Schneidet man den Kreis in viele Stücke und legt sie abwechselnd nebeneinander, entsteht fast ein Rechteck: r hoch und einen halben Umfang (π · r) lang. Also A = r · r · π.",
+   "merksatz": "A = r · r · π",
+   "uebungen": [
+    "m2-6a-a",
+    "m2-6a-r-von-a"
+   ],
+   "dauer": 31.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Kreis mit Radius r. Wie gross ist seine Fläche?"
+    },
+    {
+     "t": 5.5,
+     "text": "Schritt 1: Wir schneiden den Kreis in 12 gleiche Stücke – wie eine Pizza."
+    },
+    {
+     "t": 9.9,
+     "text": "Schritt 2: Die Stücke abwechselnd verkehrt herum nebeneinanderlegen."
+    },
+    {
+     "t": 15.8,
+     "text": "Fast ein Rechteck! Es ist r hoch und einen halben Kreisumfang lang: Pi · r."
+    },
+    {
+     "t": 20.2,
+     "text": "Fläche = Länge mal Breite = r · r · Pi. Beispiel r = 3 cm: etwa 28.3 cm²."
+    },
+    {
+     "t": 26.6,
+     "text": "Merke: Kreisfläche = r · r · Pi. Zuerst r mal r rechnen, dann mal Pi."
+    }
+   ],
+   "datei": "clips/kreisflaeche-pizza.mp4",
+   "poster": "clips/kreisflaeche-pizza.jpg",
+   "quelle": "werkstatt/szenen/kreisflaeche.py",
+   "stand": "2026-11-22",
+   "rev": 1795362011
+  },
+  {
+   "id": "kreissektor-anteil",
+   "titel": "Kreissektor – welcher Teil vom ganzen Kreis?",
+   "lernziele": [
+    "M2K6-6b-1"
+   ],
+   "kernidee": "Ein Sektor ist ein Teil des Kreises. Sein Anteil ist Winkel : 360°. Fläche und Bogenlänge sind derselbe Anteil von Kreisfläche und Kreisumfang.",
+   "merksatz": "Sektor = Kreis · Winkel : 360°",
+   "uebungen": [
+    "m2-6b-1",
+    "m2-6b-bogen"
+   ],
+   "dauer": 29.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Kreisausschnitt heisst Sektor – wie ein Stück Pizza. Hier mit Winkel 90°."
+    },
+    {
+     "t": 5.5,
+     "text": "Schritt 1: Welcher Teil vom Kreis ist das? 90° von 360°. Das ist ein Viertel."
+    },
+    {
+     "t": 10.4,
+     "text": "Schritt 2: Fläche vom ganzen Kreis: etwa 50.3 cm². Ein Viertel davon: etwa 12.6 cm²."
+    },
+    {
+     "t": 17.3,
+     "text": "Schritt 3: Der Bogen ist ein Viertel vom Umfang: etwa 25.1 : 4 = 6.3 cm."
+    },
+    {
+     "t": 25.2,
+     "text": "Merke: Anteil = Winkel : 360°. Fläche und Bogen sind derselbe Teil vom ganzen Kreis."
+    }
+   ],
+   "datei": "clips/kreissektor-anteil.mp4",
+   "poster": "clips/kreissektor-anteil.jpg",
+   "quelle": "werkstatt/szenen/kreissektor.py",
+   "stand": "2026-11-22",
+   "rev": 1795362021
+  },
+  {
+   "id": "figur-mit-halbkreis",
+   "titel": "Figuren mit Halbkreis – Fläche und Umfang",
+   "lernziele": [
+    "M2K6-6a-4"
+   ],
+   "kernidee": "Zusammengesetzte Figuren in bekannte Teile zerlegen (Quadrat, Halbkreis). Fläche: Teilflächen addieren. Umfang: nur den äusseren Rand zusammenzählen – innere Linien zählen nicht.",
+   "merksatz": "Fläche: Teile addieren. Umfang: nur den Rand aussen herum.",
+   "uebungen": [
+    "m2-6a-zusammen"
+   ],
+   "dauer": 35.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Fenster: unten ein Quadrat mit 4 cm Seite, oben ein Halbkreis."
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: In bekannte Teile zerlegen. Das Quadrat hat 4 · 4 = 16 cm²."
+    },
+    {
+     "t": 10.4,
+     "text": "Halbkreis mit Radius 2 cm: 2 · 2 · Pi : 2, also etwa 6.28 cm²."
+    },
+    {
+     "t": 16.3,
+     "text": "Fläche zusammen: 16 + 6.28 = 22.28 cm²."
+    },
+    {
+     "t": 22.2,
+     "text": "Umfang: nur aussen herum! 3 Quadratseiten (12 cm) und der halbe Kreisbogen (6.28 cm)."
+    },
+    {
+     "t": 30.6,
+     "text": "Merke: Fläche – Teile zusammenzählen. Umfang – nur der Rand aussen herum."
+    }
+   ],
+   "datei": "clips/figur-mit-halbkreis.mp4",
+   "poster": "clips/figur-mit-halbkreis.jpg",
+   "quelle": "werkstatt/szenen/kreisteile_figur.py",
+   "stand": "2026-11-22",
+   "rev": 1795362032
+  },
+  {
+   "id": "umkreis-dreieck",
+   "titel": "Umkreis eines Dreiecks – mit zwei Mittelsenkrechten",
+   "lernziele": [
+    "M2K6-6b-2"
+   ],
+   "kernidee": "Jeder Punkt auf der Mittelsenkrechten von AB ist von A und B gleich weit weg. Der Schnittpunkt zweier Mittelsenkrechten ist von allen drei Ecken gleich weit weg: das Zentrum des Umkreises.",
+   "merksatz": "Mittelsenkrechten schneiden sich im Umkreismittelpunkt U.",
+   "uebungen": [
+    "1c-konstruktion"
+   ],
+   "dauer": 29.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wir suchen einen Kreis, der genau durch alle drei Ecken des Dreiecks geht."
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Mittelsenkrechte von AB. Ihre Punkte sind von A und B gleich weit weg."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Auch die Mittelsenkrechte von BC. Wo sie sich kreuzen, liegt der Punkt U."
+    },
+    {
+     "t": 14.3,
+     "text": "U ist von A, B und C gleich weit weg. Diese Länge ist der Radius."
+    },
+    {
+     "t": 19.2,
+     "text": "Schritt 3: Zirkel in U einstechen, bis A öffnen und den Kreis zeichnen. Er trifft alle Ecken."
+    },
+    {
+     "t": 24.1,
+     "text": "Merke: Der Umkreismittelpunkt ist der Schnittpunkt der Mittelsenkrechten."
+    }
+   ],
+   "datei": "clips/umkreis-dreieck.mp4",
+   "poster": "clips/umkreis-dreieck.jpg",
+   "quelle": "werkstatt/szenen/umkreis.py",
+   "stand": "2026-11-22",
+   "rev": 1795362041
   }
  ]
 }
