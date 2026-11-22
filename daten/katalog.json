@@ -2547,50 +2547,6 @@
    ]
   },
   {
-   "id": "gleichung-mit-bruechen",
-   "titel": "Gleichungen mit Brüchen – die Nenner loswerden",
-   "lernziele": [
-    "M2K1-1c-1"
-   ],
-   "kernidee": "Multipliziert man beide Seiten mit einem gemeinsamen Nenner, verschwinden alle Brüche. Übrig bleibt eine gewöhnliche Gleichung.",
-   "merksatz": "Gleichung mit Brüchen: beide Seiten mit dem gemeinsamen Nenner multiplizieren – jeden Summanden!",
-   "dauer": 30.8,
-   "schritte": [
-    {
-     "t": 0.6,
-     "text": "Eine Gleichung mit Brüchen: x/2 + x/3 = 5. Die Nenner 2 und 3 stören."
-    },
-    {
-     "t": 4.5,
-     "text": "Idee: beide Seiten mit einem gemeinsamen Nenner multiplizieren. Hier mit 6."
-    },
-    {
-     "t": 8.4,
-     "text": "Wichtig: Jeder Summand wird mal 6 gerechnet – links beide Brüche, rechts die 5."
-    },
-    {
-     "t": 14.3,
-     "text": "Kürzen: 6 : 2 = 3 und 6 : 3 = 2. Die Brüche sind weg: 3x + 2x = 30."
-    },
-    {
-     "t": 19.2,
-     "text": "Zusammenfassen und durch 5 teilen: 5x = 30, also x = 6."
-    },
-    {
-     "t": 25.9,
-     "text": "Probe: 6/2 + 6/3 = 3 + 2 = 5. Stimmt!"
-    }
-   ],
-   "datei": "clips/gleichung-mit-bruechen.mp4",
-   "poster": "clips/gleichung-mit-bruechen.jpg",
-   "quelle": "werkstatt/szenen/gleichung_brueche.py",
-   "stand": "2026-11-14",
-   "rev": 1794664360,
-   "uebungen": [
-    "m2-1c-fraceq"
-   ]
-  },
-  {
    "id": "potenz-negative-hochzahl",
    "titel": "Negative Hochzahlen – das Muster geht weiter",
    "lernziele": [
@@ -6197,6 +6153,304 @@
    "quelle": "werkstatt/szenen/quader_oberflaeche.py",
    "stand": "2026-11-22",
    "rev": 1795363019
+  },
+  {
+   "id": "bruchteile-figur",
+   "titel": "Bruchteile von Figuren – Nenner und Zähler",
+   "lernziele": [
+    "M2K1-1a-1"
+   ],
+   "kernidee": "Der Nenner sagt, in wie viele gleich grosse Teile das Ganze geteilt ist. Der Zähler sagt, wie viele Teile gefärbt sind. Die Teile müssen gleich gross sein!",
+   "merksatz": "Nenner = Anzahl gleicher Teile. Zähler = Anzahl gefärbter Teile.",
+   "uebungen": [
+    "m2-1a-von",
+    "m2-1a-comp"
+   ],
+   "dauer": 26.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Streifen ist in 8 gleich grosse Teile geteilt."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Die Anzahl Teile kommt nach unten. Das ist der Nenner: 8."
+    },
+    {
+     "t": 6.4,
+     "text": "Schritt 2: 3 Teile sind gefärbt. Diese Zahl kommt nach oben. Das ist der Zähler."
+    },
+    {
+     "t": 10.8,
+     "text": "Schritt 3: Beim Kreis ist es genauso. 1 von 4 gleichen Teilen ist gefärbt: ein Viertel."
+    },
+    {
+     "t": 16.2,
+     "text": "Achtung: Die Teile müssen gleich gross sein. Sonst ist es kein halbes Quadrat!"
+    },
+    {
+     "t": 20.6,
+     "text": "Merke: Der Nenner zählt die gleichen Teile, der Zähler die gefärbten Teile."
+    }
+   ],
+   "datei": "clips/bruchteile-figur.mp4",
+   "poster": "clips/bruchteile-figur.jpg",
+   "quelle": "werkstatt/szenen/bruchteile.py",
+   "stand": "2026-11-22",
+   "rev": 1795363135
+  },
+  {
+   "id": "brueche-ordnen",
+   "titel": "Brüche ordnen – gleichnamig machen",
+   "lernziele": [
+    "M2K1-1a-3"
+   ],
+   "kernidee": "Um Brüche zu vergleichen, macht man sie gleichnamig: Alle bekommen denselben Nenner. Dann muss man nur noch die Zähler vergleichen.",
+   "merksatz": "Gleicher Nenner → der grössere Zähler gewinnt.",
+   "uebungen": [
+    "m2-1a-comp",
+    "m2-1a-strahl"
+   ],
+   "dauer": 23.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Welcher Bruch ist am grössten: zwei Drittel, drei Viertel oder fünf Achtel?"
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Einen gemeinsamen Nenner suchen. 24 geht durch 3, 4 und 8."
+    },
+    {
+     "t": 7.9,
+     "text": "Schritt 2: Alle Brüche erweitern, bis unten 24 steht."
+    },
+    {
+     "t": 12.5,
+     "text": "Schritt 3: Jetzt nur noch die Zähler vergleichen: 15 < 16 < 18."
+    },
+    {
+     "t": 18.2,
+     "text": "Merke: Bei gleichem Nenner ist der Bruch mit dem grösseren Zähler grösser."
+    }
+   ],
+   "datei": "clips/brueche-ordnen.mp4",
+   "poster": "clips/brueche-ordnen.jpg",
+   "quelle": "werkstatt/szenen/brueche_ordnen.py",
+   "stand": "2026-11-22",
+   "rev": 1795363145
+  },
+  {
+   "id": "bruch-in-dezimalzahl",
+   "titel": "Brüche in Dezimalzahlen umwandeln – auch negative",
+   "lernziele": [
+    "M2K1-1a-4"
+   ],
+   "kernidee": "Ein Bruchstrich ist ein Geteiltzeichen: 3/4 = 3 : 4 = 0,75. Das Minus bleibt einfach vorne. Als Dezimalzahlen lassen sich Brüche leicht auf dem Zahlenstrahl ordnen.",
+   "merksatz": "Bruchstrich = geteilt: Zähler : Nenner.",
+   "uebungen": [
+    "m2-1a-fdp",
+    "bw-b2d"
+   ],
+   "dauer": 26.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Der Bruchstrich bedeutet «geteilt durch»."
+    },
+    {
+     "t": 5.0,
+     "text": "Schritt 1: Bei einem negativen Bruch bleibt das Minus einfach vorne."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Manchmal hört die Division nie auf. Bei einem Drittel wiederholt sich die 3."
+    },
+    {
+     "t": 13.8,
+     "text": "Schritt 3: Als Dezimalzahlen kann man sie leicht auf dem Zahlenstrahl ordnen."
+    },
+    {
+     "t": 20.7,
+     "text": "Merke: Der Bruchstrich heisst geteilt. Zähler durch Nenner rechnen."
+    }
+   ],
+   "datei": "clips/bruch-in-dezimalzahl.mp4",
+   "poster": "clips/bruch-in-dezimalzahl.jpg",
+   "quelle": "werkstatt/szenen/bruch_dezimal.py",
+   "stand": "2026-11-22",
+   "rev": 1795363156
+  },
+  {
+   "id": "terme-mit-bruechen",
+   "titel": "Terme mit Brüchen und Klammern ausrechnen und vereinfachen",
+   "lernziele": [
+    "M2K1-1b-2",
+    "M2K1-1b-6"
+   ],
+   "kernidee": "Zuerst die Klammer: Brüche gleichnamig machen und addieren. Dann malrechnen: Zähler mal Zähler, Nenner mal Nenner, kürzen. Mit Variablen geht es genauso: x/2 + x/3 = 3x/6 + 2x/6 = 5x/6.",
+   "merksatz": "Klammer zuerst. Plus: gleichnamig machen. Mal: Zähler · Zähler, Nenner · Nenner.",
+   "uebungen": [
+    "m2-1b-add",
+    "m2-1b-mul"
+   ],
+   "dauer": 22.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wir rechnen diesen Term aus. Zuerst kommt die Klammer."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: In der Klammer gleichnamig machen: Halbe und Drittel werden zu Sechsteln."
+    },
+    {
+     "t": 7.9,
+     "text": "Schritt 2: Mal rechnen: Zähler mal Zähler, Nenner mal Nenner. 30 durch 30 gibt 1."
+    },
+    {
+     "t": 11.3,
+     "text": "Schritt 3: Mit Variablen geht es genauso. x halbe plus x drittel gibt fünf Sechstel x."
+    },
+    {
+     "t": 17.2,
+     "text": "Merke: Klammer zuerst. Bei plus gleichnamig machen. Bei mal oben mal oben, unten mal unten."
+    }
+   ],
+   "datei": "clips/terme-mit-bruechen.mp4",
+   "poster": "clips/terme-mit-bruechen.jpg",
+   "quelle": "werkstatt/szenen/terme_brueche.py",
+   "stand": "2026-11-22",
+   "rev": 1795363165
+  },
+  {
+   "id": "anteil-vom-ganzen",
+   "titel": "Drei Fünftel von 40 – Anteile vom Ganzen berechnen",
+   "lernziele": [
+    "M2K1-1b-3"
+   ],
+   "kernidee": "3/5 von 40: Zuerst das Ganze durch den Nenner teilen (ein Fünftel = 8), dann mal den Zähler (drei Fünftel = 24). «von» heisst mal: 3/5 · 40.",
+   "merksatz": "Bruchteil von: durch den Nenner, mal den Zähler.",
+   "uebungen": [
+    "m2-1a-von",
+    "3b-bruchteil"
+   ],
+   "dauer": 23.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Tüte hat 40 Bonbons. Drei Fünftel davon sind rot. Wie viele sind das?"
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Das Ganze in 5 gleiche Teile teilen. Ein Fünftel ist 40 : 5 = 8."
+    },
+    {
+     "t": 8.4,
+     "text": "Schritt 2: Drei solche Teile nehmen: 3 · 8 = 24."
+    },
+    {
+     "t": 12.8,
+     "text": "Schritt 3: Kurz geschrieben: «von» heisst mal."
+    },
+    {
+     "t": 17.7,
+     "text": "Merke: Für einen Bruchteil durch den Nenner teilen und mit dem Zähler malnehmen."
+    }
+   ],
+   "datei": "clips/anteil-vom-ganzen.mp4",
+   "poster": "clips/anteil-vom-ganzen.jpg",
+   "quelle": "werkstatt/szenen/anteil_vom_ganzen.py",
+   "stand": "2026-11-22",
+   "rev": 1795363170
+  },
+  {
+   "id": "gleichung-mit-bruechen",
+   "titel": "Gleichungen mit Brüchen – mit dem Hauptnenner malnehmen",
+   "lernziele": [
+    "M2K1-1c-2",
+    "M3K6-6a-5"
+   ],
+   "kernidee": "Stehen Brüche in einer Gleichung, multipliziert man beide Seiten mit dem Hauptnenner. Dann verschwinden die Brüche, und man löst wie gewohnt. Probe nicht vergessen.",
+   "merksatz": "Beide Seiten mal den Hauptnenner – dann sind die Brüche weg.",
+   "uebungen": [
+    "m2-1c-fraceq",
+    "m2-1c-eq"
+   ],
+   "dauer": 23.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Die Hälfte einer Zahl plus ein Drittel davon ergibt 10. Welche Zahl ist es?"
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Der Hauptnenner von 2 und 3 ist 6. Beide Seiten mal 6 nehmen."
+    },
+    {
+     "t": 7.9,
+     "text": "Schritt 2: Kürzen – die Brüche verschwinden."
+    },
+    {
+     "t": 10.8,
+     "text": "Schritt 3: Zusammenfassen und durch 5 teilen. x ist 12."
+    },
+    {
+     "t": 14.2,
+     "text": "Probe: 12 halbe sind 6, 12 drittel sind 4. Zusammen 10. Stimmt!"
+    },
+    {
+     "t": 17.6,
+     "text": "Merke: Beide Seiten mit dem Hauptnenner malnehmen. Dann sind die Brüche weg."
+    }
+   ],
+   "datei": "clips/gleichung-mit-bruechen.mp4",
+   "poster": "clips/gleichung-mit-bruechen.jpg",
+   "quelle": "werkstatt/szenen/bruchgleichung.py",
+   "stand": "2026-11-22",
+   "rev": 1795363178
+  },
+  {
+   "id": "wurzeln-abschaetzen",
+   "titel": "Wurzeln ohne Taschenrechner abschätzen",
+   "lernziele": [
+    "M2K1-1c-4",
+    "M2K1-1c-3"
+   ],
+   "kernidee": "Für √50 sucht man die Quadratzahlen links und rechts: 49 = 7² und 64 = 8². Also liegt √50 zwischen 7 und 8 – sehr nahe bei 7. Mit dem Taschenrechner kontrollieren: √50 ≈ 7,07.",
+   "merksatz": "Nächste Quadratzahlen suchen: √49 = 7 < √50 < √64 = 8.",
+   "uebungen": [
+    "m2-1c-root",
+    "m2-1b-wurzel"
+   ],
+   "dauer": 25.6,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wie gross ist die Wurzel aus 50? Ohne Taschenrechner schätzen wir."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Die Quadratzahlen aufschreiben: 36, 49, 64, 81 …"
+    },
+    {
+     "t": 7.6,
+     "text": "Schritt 2: 50 liegt zwischen 49 und 64. Also liegt die Wurzel zwischen 7 und 8."
+    },
+    {
+     "t": 12.0,
+     "text": "Schritt 3: 50 ist ganz nahe bei 49. Darum ist die Wurzel nur wenig grösser als 7."
+    },
+    {
+     "t": 19.9,
+     "text": "Merke: Die Quadratzahlen links und rechts suchen. Dazwischen liegt die Wurzel."
+    }
+   ],
+   "datei": "clips/wurzeln-abschaetzen.mp4",
+   "poster": "clips/wurzeln-abschaetzen.jpg",
+   "quelle": "werkstatt/szenen/wurzel_abschaetzen.py",
+   "stand": "2026-11-22",
+   "rev": 1795363190
   }
  ]
 }
