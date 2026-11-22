@@ -5538,6 +5538,228 @@
    "quelle": "werkstatt/szenen/bauplan.py",
    "stand": "2026-11-22",
    "rev": 1795362660
+  },
+  {
+   "id": "koordinaten-ablesen",
+   "titel": "Punkte im Koordinatensystem – erst x, dann y",
+   "lernziele": [
+    "M1K6-6b-1"
+   ],
+   "kernidee": "Ein Punkt wird mit zwei Zahlen beschrieben: Zuerst die x-Koordinate (waagrecht, rechts/links), dann die y-Koordinate (senkrecht, oben/unten). Negative Zahlen gehen nach links oder unten.",
+   "merksatz": "Erst x (waagrecht), dann y (senkrecht): P(x | y).",
+   "uebungen": [
+    "6b-read",
+    "6b-quad",
+    "bw-koord-1"
+   ],
+   "dauer": 28.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Das Koordinatensystem hat zwei Achsen: x geht waagrecht, y geht senkrecht."
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Punkt P(3 | 2) einzeichnen. Zuerst 3 nach rechts …"
+    },
+    {
+     "t": 6.4,
+     "text": "… dann 2 nach oben. Dort liegt P."
+    },
+    {
+     "t": 11.8,
+     "text": "Schritt 2: Negative Zahlen gehen nach links oder nach unten. Q(−3 | −2):"
+    },
+    {
+     "t": 17.2,
+     "text": "Schritt 3: Ablesen geht umgekehrt. R liegt 2 nach links und 1 nach oben: R(−2 | 1)."
+    },
+    {
+     "t": 23.1,
+     "text": "Merke: Zuerst x, also waagrecht. Dann y, also senkrecht."
+    }
+   ],
+   "datei": "clips/koordinaten-ablesen.mp4",
+   "poster": "clips/koordinaten-ablesen.jpg",
+   "quelle": "werkstatt/szenen/koordinaten.py",
+   "stand": "2026-11-22",
+   "rev": 1795362767
+  },
+  {
+   "id": "massstab-karte",
+   "titel": "Massstab 1 : 50 000 – von der Karte in die Wirklichkeit",
+   "lernziele": [
+    "M1K6-6b-2",
+    "M3K2-2a-6",
+    "M3K5-5d-5"
+   ],
+   "kernidee": "1 : 50 000 heisst: 1 cm auf der Karte sind 50 000 cm in Wirklichkeit, also 500 m. Karte → Wirklichkeit: mal 50 000. Wirklichkeit → Karte: durch 50 000. Beim Zeichnen im Massstab 1 : 10 wird alles 10-mal kleiner.",
+   "merksatz": "Karte → Wirklichkeit: mal Massstabzahl. Wirklichkeit → Karte: durch Massstabzahl.",
+   "uebungen": [
+    "6b-massstab",
+    "m3-2a-massstab"
+   ],
+   "dauer": 33.7,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Auf der Karte steht der Massstab 1 : 50 000."
+    },
+    {
+     "t": 4.0,
+     "text": "Das heisst: 1 cm auf der Karte sind 50 000 cm in Wirklichkeit. Das sind 500 m."
+    },
+    {
+     "t": 8.9,
+     "text": "Schritt 1: Auf der Karte messen. Von Au nach Berg sind es 6 cm (Luftlinie)."
+    },
+    {
+     "t": 13.3,
+     "text": "Schritt 2: Mal 50 000 rechnen. Dann in km umwandeln."
+    },
+    {
+     "t": 19.2,
+     "text": "Schritt 3: Umgekehrt geht es mit geteilt: 2 km in Wirklichkeit sind 4 cm auf der Karte."
+    },
+    {
+     "t": 24.1,
+     "text": "Beim Zeichnen im Massstab 1 : 10 wird alles 10-mal kleiner: 80 cm werden 8 cm."
+    },
+    {
+     "t": 28.0,
+     "text": "Merke: Von der Karte in die Wirklichkeit mal, zurück durch die Massstabzahl."
+    }
+   ],
+   "datei": "clips/massstab-karte.mp4",
+   "poster": "clips/massstab-karte.jpg",
+   "quelle": "werkstatt/szenen/massstab_karte.py",
+   "stand": "2026-11-22",
+   "rev": 1795362776
+  },
+  {
+   "id": "vorzeichenregel",
+   "titel": "Minus mal Minus gibt Plus – die Vorzeichenregel",
+   "lernziele": [
+    "M1K6-6c-1"
+   ],
+   "kernidee": "Bei Mal und Geteilt rechnet man zuerst ohne Vorzeichen. Dann: gleiche Vorzeichen ergeben plus, verschiedene Vorzeichen ergeben minus. Die Reihe (−3)·2, (−3)·1, (−3)·0 … zeigt, warum.",
+   "merksatz": "Gleiche Vorzeichen → plus. Verschiedene Vorzeichen → minus.",
+   "uebungen": [
+    "6c-mul",
+    "6c-div"
+   ],
+   "dauer": 32.2,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Was gibt (−3) · 4? Das heisst: 4-mal −3. Wir gehen 4 Sprünge nach links."
+    },
+    {
+     "t": 8.0,
+     "text": "Schritt 1: Und (−3) · (−2)? Schau die Reihe an: Das Ergebnis wird jedes Mal um 3 grösser."
+    },
+    {
+     "t": 17.8,
+     "text": "Schritt 2: Also: Minus mal Minus ergibt Plus. Minus mal Plus ergibt Minus."
+    },
+    {
+     "t": 22.6,
+     "text": "Schritt 3: Beim Teilen gilt dieselbe Regel: (−12) : (−4) = 3."
+    },
+    {
+     "t": 26.5,
+     "text": "Merke: Gleiche Vorzeichen ergeben plus, verschiedene Vorzeichen ergeben minus."
+    }
+   ],
+   "datei": "clips/vorzeichenregel.mp4",
+   "poster": "clips/vorzeichenregel.jpg",
+   "quelle": "werkstatt/szenen/vorzeichenregel.py",
+   "stand": "2026-11-22",
+   "rev": 1795362790
+  },
+  {
+   "id": "potenz-negative-basis",
+   "titel": "Potenzen mit negativer Basis – gerade oder ungerade Hochzahl?",
+   "lernziele": [
+    "M1K6-6c-2"
+   ],
+   "kernidee": "(−2)⁴ heisst (−2)·(−2)·(−2)·(−2). Je zwei Minus geben ein Plus. Bei gerader Hochzahl ist das Ergebnis positiv, bei ungerader negativ. Achtung: −2² ohne Klammer ist −4.",
+   "merksatz": "Gerade Hochzahl → plus. Ungerade Hochzahl → minus. Klammer beachten!",
+   "uebungen": [
+    "6c-potenz"
+   ],
+   "dauer": 26.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Die Hochzahl sagt, wie oft wir die Basis mit sich selbst malnehmen."
+    },
+    {
+     "t": 5.0,
+     "text": "Schritt 1: Immer zwei Minus zusammen ergeben ein Plus."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Wir rechnen eine Reihe. Das Vorzeichen wechselt jedes Mal."
+    },
+    {
+     "t": 17.3,
+     "text": "Schritt 3: Achtung Klammer! Bei −2² gehört das Minus nicht zur Basis: −2² = −4."
+    },
+    {
+     "t": 21.2,
+     "text": "Merke: Gerade Hochzahl ergibt plus, ungerade ergibt minus. Klammer beachten!"
+    }
+   ],
+   "datei": "clips/potenz-negative-basis.mp4",
+   "poster": "clips/potenz-negative-basis.jpg",
+   "quelle": "werkstatt/szenen/potenz_negativ.py",
+   "stand": "2026-11-22",
+   "rev": 1795362800
+  },
+  {
+   "id": "celsius-fahrenheit",
+   "titel": "Celsius und Fahrenheit umrechnen – mit einem Term",
+   "lernziele": [
+    "M1K6-6c-3"
+   ],
+   "kernidee": "Von Celsius nach Fahrenheit: F = 1,8 · C + 32. Zurück rechnet man umgekehrt: zuerst minus 32, dann durch 1,8. Windchill: Bei Wind fühlt sich die Temperatur tiefer an.",
+   "merksatz": "°C → °F: mal 1,8, plus 32. °F → °C: minus 32, durch 1,8.",
+   "uebungen": [
+    "6c-fahrenheit"
+   ],
+   "dauer": 27.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "In den USA misst man in Fahrenheit (°F), bei uns in Celsius (°C)."
+    },
+    {
+     "t": 4.0,
+     "text": "Für die Umrechnung gibt es einen Term: F = 1,8 · C + 32."
+    },
+    {
+     "t": 7.4,
+     "text": "Schritt 1: 20 °C einsetzen. Zuerst mal 1,8, dann plus 32. Das gibt 68 °F."
+    },
+    {
+     "t": 12.8,
+     "text": "Schritt 2: Zurück von 50 °F: alles umgekehrt. Zuerst minus 32, dann durch 1,8."
+    },
+    {
+     "t": 17.7,
+     "text": "Schritt 3: Windchill. Bei starkem Wind fühlen sich −5 °C an wie etwa −13 °C."
+    },
+    {
+     "t": 21.6,
+     "text": "Merke: Hin mal 1,8 plus 32. Zurück minus 32, dann durch 1,8."
+    }
+   ],
+   "datei": "clips/celsius-fahrenheit.mp4",
+   "poster": "clips/celsius-fahrenheit.jpg",
+   "quelle": "werkstatt/szenen/fahrenheit.py",
+   "stand": "2026-11-22",
+   "rev": 1795362807
   }
  ]
 }
