@@ -40,6 +40,11 @@
   #lzTitel, #clipTitel { scroll-margin-top: 12px; }
 
   .raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+  .klassenspalten { display: grid; grid-template-columns: repeat(var(--spalten, 3), minmax(0, 1fr)); gap: 16px; align-items: start; }
+  .klassenspalten .spalte { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .klassenspalten .spalte h3 { font-size: 14px; text-transform: uppercase; letter-spacing: .5px; color: var(--leise); margin: 0; padding-bottom: 4px; border-bottom: 2px solid var(--linie); }
+  .klassenspalten.eine .spalte .liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+  .klassenspalten .spalte .liste { display: flex; flex-direction: column; gap: 10px; }
   .kachel { display: flex; gap: 10px; text-align: left; padding: 10px 12px; border: 2px solid var(--linie); border-radius: 14px; background: var(--karte); }
   .kachel:hover { border-color: var(--blau); }
   .kachel[aria-pressed="true"] { border-color: var(--tinte); box-shadow: 0 0 0 2px var(--tinte); }
@@ -122,6 +127,8 @@
     .kachel span.k { font-size: 12px; }
   }
   @media (max-width: 800px) {
+    .klassenspalten { grid-template-columns: 1fr; }
+    .klassenspalten .spalte .liste, .klassenspalten.eine .spalte .liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
     .sp-rumpf { grid-template-columns: 1fr; }
     .filter .name { width: 100%; }
   }
@@ -144,7 +151,7 @@
   </div>
 
   <h2><span class="nr">1</span> Thema wählen <small id="themaZahl"></small></h2>
-  <div class="raster" id="themenRaster"></div>
+  <div class="klassenspalten" id="themenRaster"></div>
 
   <h2 id="lzTitel"><span class="nr">2</span> <span id="lzName">Lernziel finden</span> <small id="lzZahl"></small></h2>
   <div id="themen"></div>
@@ -153,7 +160,7 @@
   <div class="clips" id="clips"></div>
 
   <footer>
-    <span>Matheo <span id="appVersionLabel">v2026-11-22.1</span></span>
+    <span>Matheo <span id="appVersionLabel">v2026-11-22.2</span></span>
     <span id="katalogInfo"></span>
     <span>Keine Anmeldung, keine Schülerdaten. Clips brauchen eine Internetverbindung.</span>
   </footer>
@@ -288,12 +295,21 @@ function zeichnen() {
   // 1 · Themen-Kacheln
   const sichtbar = KAT.themen.filter(themaSichtbar);
   $("themaZahl").textContent = sichtbar.length + " Themen";
-  $("themenRaster").innerHTML = sichtbar.map((th) => {
+  // je Klasse eine Spalte (1. | 2. | 3. Klasse)
+  const kachel = (th) => {
     const [n, mit] = zahlMitClip(th);
     return '<button class="kachel" data-thema="' + th.id + '" aria-pressed="' + (th.id === zustand.thema) + '"><span class="balken ' + th.bereich + '"></span>' +
-      '<span class="t"><b>' + esc(th.titel) + '</b><span class="k">' + th.klasse + ". Klasse · Kapitel " + th.kapitel + '</span>' +
+      '<span class="t"><b>' + esc(th.titel) + '</b><span class="k">Kapitel ' + th.kapitel + '</span>' +
       '<span class="k zaehler' + (mit ? " hat" : "") + '">' + mit + " von " + n + " mit Clip</span></span></button>";
-  }).join("");
+  };
+  const klassen = [1, 2, 3].filter((k) => sichtbar.some((th) => th.klasse === k));
+  const raster = $("themenRaster");
+  raster.style.setProperty("--spalten", Math.max(klassen.length, 1));
+  raster.classList.toggle("eine", klassen.length === 1);
+  raster.innerHTML = klassen.length ? klassen.map((k) =>
+    '<div class="spalte"><h3>' + k + '. Klasse</h3><div class="liste">' +
+    sichtbar.filter((th) => th.klasse === k).map(kachel).join("") + "</div></div>").join("")
+    : '<p class="leer">Keine Themen für diesen Filter.</p>';
 
   // 3 · Clips
   const clips = KAT.clips.filter((c) => {

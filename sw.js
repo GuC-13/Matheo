@@ -1,4 +1,4 @@
-const CACHE_NAME = "matheo-cache-v4";
+const CACHE_NAME = "matheo-cache-v5";
 const FILES_TO_CACHE = ["./", "./index.html", "./daten/katalog.json"];
 
 self.addEventListener("install", (event) => {
