@@ -5099,6 +5099,269 @@
    "quelle": "werkstatt/szenen/quadratische_faktorisieren.py",
    "stand": "2026-11-22",
    "rev": 1795362169
+  },
+  {
+   "id": "achsensymmetrie",
+   "titel": "Achsensymmetrie – falten, bis beide Hälften passen",
+   "lernziele": [
+    "M1K1-1a-1",
+    "M1K1-1a-2"
+   ],
+   "kernidee": "Eine Symmetrieachse ist eine Faltlinie: Faltet man die Figur dort, liegen beide Hälften genau aufeinander. Grundfiguren haben unterschiedlich viele Achsen.",
+   "merksatz": "Symmetrieachse = Faltlinie. Beide Hälften decken sich genau.",
+   "uebungen": [
+    "1a-symachse",
+    "1a-symachse-mehrere",
+    "1a-1"
+   ],
+   "dauer": 35.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Achsensymmetrisch: Man kann die Figur so falten, dass beide Hälften aufeinander liegen."
+    },
+    {
+     "t": 10.4,
+     "text": "Schritt 1: Rechteck. Senkrecht und waagrecht in der Mitte falten geht. Die Diagonale passt nicht!"
+    },
+    {
+     "t": 18.3,
+     "text": "Schritt 2: Quadrat. Hier passen auch die Diagonalen: 4 Achsen."
+    },
+    {
+     "t": 24.2,
+     "text": "Schritt 3: Gleichseitiges Dreieck. Von jeder Ecke zur Mitte der Gegenseite: 3 Achsen."
+    },
+    {
+     "t": 30.1,
+     "text": "Merke: Eine Symmetrieachse ist eine Faltlinie. Beide Hälften decken sich genau."
+    }
+   ],
+   "datei": "clips/achsensymmetrie.mp4",
+   "poster": "clips/achsensymmetrie.jpg",
+   "quelle": "werkstatt/szenen/achsensymmetrie.py",
+   "stand": "2026-11-22",
+   "rev": 1795362509
+  },
+  {
+   "id": "drehsymmetrie",
+   "titel": "Drehsymmetrie – wie oft deckt sich die Figur?",
+   "lernziele": [
+    "M1K1-1b-1",
+    "M1K1-1b-2"
+   ],
+   "kernidee": "Eine Figur ist drehsymmetrisch, wenn sie sich bei einer Drehung um ihr Zentrum schon vor 360° wieder mit sich selbst deckt. Kleinster Drehwinkel = 360° : Anzahl Deckungen. Bei 180° heisst sie punktsymmetrisch.",
+   "merksatz": "Kleinster Drehwinkel = 360° : Anzahl Deckungen. 180° = punktsymmetrisch.",
+   "uebungen": [
+    "1b-1",
+    "1d-typ"
+   ],
+   "dauer": 37.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wir drehen das Dreieck um seine Mitte. Die graue Linie zeigt, wo es am Anfang war."
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Nach 120° deckt es sich schon wieder genau mit dem Anfang!"
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Bei einer ganzen Drehung (360°) deckt es sich 3-mal."
+    },
+    {
+     "t": 16.3,
+     "text": "Schritt 3: Beim Quadrat sind es 4 Deckungen. Kleinster Drehwinkel: 360° : 4 = 90°."
+    },
+    {
+     "t": 23.8,
+     "text": "Ein Spezialfall: Deckt sich eine Figur nach 180°, heisst sie punktsymmetrisch."
+    },
+    {
+     "t": 31.7,
+     "text": "Merke: Kleinster Drehwinkel = 360° geteilt durch die Anzahl Deckungen."
+    }
+   ],
+   "datei": "clips/drehsymmetrie.mp4",
+   "poster": "clips/drehsymmetrie.jpg",
+   "quelle": "werkstatt/szenen/drehsymmetrie.py",
+   "stand": "2026-11-22",
+   "rev": 1795362519
+  },
+  {
+   "id": "winkelhalbierende-zwei-geraden",
+   "titel": "Winkelhalbierende von zwei sich schneidenden Geraden",
+   "lernziele": [
+    "M1K1-1c-4"
+   ],
+   "kernidee": "Zwei Geraden, die sich schneiden, bilden vier Winkel. Halbiert man zwei Nachbarwinkel, erhält man zwei Winkelhalbierende. Sie stehen immer senkrecht aufeinander.",
+   "merksatz": "Zwei Geraden haben zwei Winkelhalbierende. Sie stehen senkrecht aufeinander.",
+   "uebungen": [
+    "1c-konstruktion"
+   ],
+   "dauer": 29.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Die Geraden g und h schneiden sich im Punkt S. Es entstehen vier Winkel."
+    },
+    {
+     "t": 5.0,
+     "text": "Schritt 1: Zirkel in S einstechen und einen Kreis zeichnen. Er trifft g und h."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Von zwei Nachbarpunkten aus gleich grosse Bögen. Linie durch S und den Kreuzpunkt."
+    },
+    {
+     "t": 14.8,
+     "text": "Schritt 3: Dasselbe beim Nachbarwinkel. So entsteht die zweite Winkelhalbierende."
+    },
+    {
+     "t": 18.7,
+     "text": "Die beiden Winkelhalbierenden bilden immer einen rechten Winkel."
+    },
+    {
+     "t": 23.6,
+     "text": "Merke: Zwei Geraden haben zwei Winkelhalbierende. Sie stehen senkrecht aufeinander."
+    }
+   ],
+   "datei": "clips/winkelhalbierende-zwei-geraden.mp4",
+   "poster": "clips/winkelhalbierende-zwei-geraden.jpg",
+   "quelle": "werkstatt/szenen/winkelhalbierende_geraden.py",
+   "stand": "2026-11-22",
+   "rev": 1795362526
+  },
+  {
+   "id": "mittelparallele",
+   "titel": "Die Mittelparallele – genau in der Mitte zwischen zwei Parallelen",
+   "lernziele": [
+    "M1K1-1c-5"
+   ],
+   "kernidee": "Senkrecht von einer Parallelen zur anderen eine Strecke ziehen, ihren Mittelpunkt bestimmen und durch diesen eine Parallele zeichnen. Jeder Punkt darauf ist von beiden Geraden gleich weit weg.",
+   "merksatz": "Die Mittelparallele ist von beiden Parallelen überall gleich weit weg.",
+   "uebungen": [
+    "1c-konstruktion"
+   ],
+   "dauer": 29.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Die Geraden g und h sind parallel. Wir suchen die Linie genau in der Mitte."
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Eine Strecke senkrecht von g nach h zeichnen."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Den Mittelpunkt M dieser Strecke bestimmen."
+    },
+    {
+     "t": 13.8,
+     "text": "Schritt 3: Durch M eine Parallele zu g zeichnen. Das ist die Mittelparallele m."
+    },
+    {
+     "t": 18.7,
+     "text": "Egal wo du auf m bist: Der Abstand zu g und zu h ist immer gleich gross."
+    },
+    {
+     "t": 24.1,
+     "text": "Merke: Die Mittelparallele ist von beiden Parallelen überall gleich weit weg."
+    }
+   ],
+   "datei": "clips/mittelparallele.mp4",
+   "poster": "clips/mittelparallele.jpg",
+   "quelle": "werkstatt/szenen/mittelparallele.py",
+   "stand": "2026-11-22",
+   "rev": 1795362536
+  },
+  {
+   "id": "spiegelachse-finden",
+   "titel": "Die Spiegelachse finden – mit der Mittelsenkrechten",
+   "lernziele": [
+    "M1K1-1c-6"
+   ],
+   "kernidee": "Original- und Bildpunkt liegen gleich weit von der Achse entfernt, ihre Verbindung steht senkrecht auf der Achse. Darum ist die Spiegelachse die Mittelsenkrechte von A und A'.",
+   "merksatz": "Spiegelachse = Mittelsenkrechte von A und A'.",
+   "uebungen": [
+    "1c-bildpunkt",
+    "1c-konstruktion"
+   ],
+   "dauer": 23.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Das grüne Dreieck ist das Spiegelbild vom blauen. Aber wo liegt die Spiegelachse?"
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Einen Punkt mit seinem Bildpunkt verbinden: A mit A'."
+    },
+    {
+     "t": 7.4,
+     "text": "Schritt 2: Die Mittelsenkrechte von A und A' konstruieren. Das ist die Spiegelachse!"
+    },
+    {
+     "t": 13.3,
+     "text": "Schritt 3: Kontrolle mit B und B'. Auch ihre Verbindung wird von der Achse senkrecht halbiert."
+    },
+    {
+     "t": 18.2,
+     "text": "Merke: Die Spiegelachse ist die Mittelsenkrechte von einem Punkt und seinem Bildpunkt."
+    }
+   ],
+   "datei": "clips/spiegelachse-finden.mp4",
+   "poster": "clips/spiegelachse-finden.jpg",
+   "quelle": "werkstatt/szenen/spiegelachse_finden.py",
+   "stand": "2026-11-22",
+   "rev": 1795362544
+  },
+  {
+   "id": "spiegelzentrum-finden",
+   "titel": "Das Spiegelzentrum finden – zwei Verbindungslinien kreuzen",
+   "lernziele": [
+    "M1K1-1d-2"
+   ],
+   "kernidee": "Bei einer Punktspiegelung geht jede Verbindung Punkt–Bildpunkt durch das Zentrum Z und wird dort halbiert. Zwei Verbindungen genügen: Ihr Schnittpunkt ist Z. Zwei Achsenspiegelungen an senkrechten Achsen ergeben zusammen eine Punktspiegelung.",
+   "merksatz": "Verbinde A mit A' und B mit B'. Der Schnittpunkt ist das Zentrum Z.",
+   "uebungen": [
+    "1d-spiegelzentrum",
+    "1d-1"
+   ],
+   "dauer": 28.5,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Das grüne Dreieck ist am Punkt gespiegelt – es steht auf dem Kopf. Wo ist das Zentrum Z?"
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: A mit A' verbinden."
+    },
+    {
+     "t": 7.1,
+     "text": "Schritt 2: B mit B' verbinden. Wo sich die zwei Linien kreuzen, liegt Z."
+    },
+    {
+     "t": 11.5,
+     "text": "Schritt 3: Kontrolle. Z liegt genau in der Mitte: A bis Z ist gleich lang wie Z bis A'."
+    },
+    {
+     "t": 17.4,
+     "text": "Übrigens: Zwei Spiegelungen an senkrechten Achsen durch Z ergeben dieselbe Punktspiegelung."
+    },
+    {
+     "t": 22.8,
+     "text": "Merke: Verbinde A mit A' und B mit B'. Der Schnittpunkt ist das Spiegelzentrum Z."
+    }
+   ],
+   "datei": "clips/spiegelzentrum-finden.mp4",
+   "poster": "clips/spiegelzentrum-finden.jpg",
+   "quelle": "werkstatt/szenen/spiegelzentrum_finden.py",
+   "stand": "2026-11-22",
+   "rev": 1795362554
   }
  ]
 }
