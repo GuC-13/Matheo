@@ -4425,6 +4425,235 @@
    "quelle": "werkstatt/szenen/auswahl_binom.py",
    "stand": "2026-11-22",
    "rev": 1795361587
+  },
+  {
+   "id": "punkt-vor-strich",
+   "titel": "Punkt vor Strich – und Klammern zuerst",
+   "lernziele": [
+    "M1K2-2a-2"
+   ],
+   "kernidee": "In einem Term rechnet man zuerst die Klammern, dann Mal und Durch (Punktrechnungen), zuletzt Plus und Minus (Strichrechnungen).",
+   "merksatz": "1. Klammern  2. Punkt (· :)  3. Strich (+ −)",
+   "uebungen": [
+    "2a-reihenfolge",
+    "2a-klammer"
+   ],
+   "dauer": 30.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wie viel gibt 3 + 4 · 5? Von links nach rechts gerechnet gibt es 35. Das ist falsch!"
+    },
+    {
+     "t": 6.5,
+     "text": "Die Regel heisst: Punkt vor Strich. Mal und durch zuerst, plus und minus danach."
+    },
+    {
+     "t": 11.4,
+     "text": "Schritt 1: Zuerst die Punktrechnung: 4 · 5 = 20."
+    },
+    {
+     "t": 16.3,
+     "text": "Schritt 2: Dann die Strichrechnung: 3 + 20 = 23."
+    },
+    {
+     "t": 20.2,
+     "text": "Mit Klammern ist es anders: Klammern rechnet man zuerst. (3 + 4) · 5 = 35."
+    },
+    {
+     "t": 25.6,
+     "text": "Merke: Zuerst Klammern, dann Punkt (mal, durch), dann Strich (plus, minus)."
+    }
+   ],
+   "datei": "clips/punkt-vor-strich.mp4",
+   "poster": "clips/punkt-vor-strich.jpg",
+   "quelle": "werkstatt/szenen/punkt_vor_strich.py",
+   "stand": "2026-11-22",
+   "rev": 1795361873
+  },
+  {
+   "id": "term-einsetzen",
+   "titel": "Terme mit Variablen – Zahl einsetzen",
+   "lernziele": [
+    "M1K2-2b-1",
+    "M1K2-2b-2"
+   ],
+   "kernidee": "Eine Variable ist ein Platzhalter für eine Zahl. Ein Term beschreibt eine Rechnung für jede Zahl. Setzt man eine Zahl für die Variable ein, rechnet man den Wert aus (Punkt vor Strich).",
+   "merksatz": "Variable durch die Zahl ersetzen, dann ausrechnen.",
+   "uebungen": [
+    "2b-1",
+    "2b-sachterm",
+    "2b-zwei"
+   ],
+   "dauer": 28.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Velo mieten: 2 Fr. Grundgebühr und 3 Fr. für jede Stunde."
+    },
+    {
+     "t": 5.5,
+     "text": "Die Stunden kennen wir noch nicht. Wir schreiben x dafür: Kosten = 3 · x + 2."
+    },
+    {
+     "t": 10.9,
+     "text": "Schritt 1: Du fährst 4 Stunden. Setze für x die Zahl 4 ein: 3 · 4 + 2."
+    },
+    {
+     "t": 14.8,
+     "text": "Schritt 2: Ausrechnen, Punkt vor Strich: 3 · 4 = 12, dann 12 + 2 = 14 Fr."
+    },
+    {
+     "t": 18.7,
+     "text": "Gleicher Term, andere Zahl: 6 Stunden kosten 3 · 6 + 2 = 20 Fr."
+    },
+    {
+     "t": 23.6,
+     "text": "Merke: Für die Variable die Zahl einsetzen und dann ausrechnen."
+    }
+   ],
+   "datei": "clips/term-einsetzen.mp4",
+   "poster": "clips/term-einsetzen.jpg",
+   "quelle": "werkstatt/szenen/term_einsetzen.py",
+   "stand": "2026-11-22",
+   "rev": 1795361881
+  },
+  {
+   "id": "teiler-systematisch",
+   "titel": "Alle Teiler finden – mit Teilerpaaren",
+   "lernziele": [
+    "M1K2-2c-1"
+   ],
+   "kernidee": "Teiler kommen in Paaren: 24 = 1 · 24 = 2 · 12 = 3 · 8 = 4 · 6. Man prüft der Reihe nach 1, 2, 3, … und hört auf, wenn sich die Paare wiederholen.",
+   "merksatz": "Der Reihe nach prüfen, Teiler paarweise notieren, aufhören, wenn sich die Paare wiederholen.",
+   "uebungen": [
+    "2c-teiler",
+    "2c-teilbar"
+   ],
+   "dauer": 31.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "24 Plättchen. Auf wie viele Arten kann man sie in ein Rechteck legen?"
+    },
+    {
+     "t": 5.5,
+     "text": "Schritt 1: Der Reihe nach prüfen. 2 geht: 2 Reihen mit 12. Also sind 2 und 12 Teiler."
+    },
+    {
+     "t": 10.4,
+     "text": "3 geht auch: 3 Reihen mit 8. Und 4 geht: 4 Reihen mit 6."
+    },
+    {
+     "t": 15.3,
+     "text": "5 geht nicht. Bei 6 kommt 6 · 4 – dieses Paar haben wir schon. Jetzt aufhören!"
+    },
+    {
+     "t": 21.2,
+     "text": "Schritt 2: Alle Zahlen aus den Paaren aufschreiben. 24 hat 8 Teiler."
+    },
+    {
+     "t": 26.6,
+     "text": "Merke: Teiler kommen in Paaren. Prüfe der Reihe nach, bis sich die Paare wiederholen."
+    }
+   ],
+   "datei": "clips/teiler-systematisch.mp4",
+   "poster": "clips/teiler-systematisch.jpg",
+   "quelle": "werkstatt/szenen/teiler_finden.py",
+   "stand": "2026-11-22",
+   "rev": 1795361891
+  },
+  {
+   "id": "primfaktoren-baum",
+   "titel": "Primfaktorzerlegung mit dem Faktorbaum",
+   "lernziele": [
+    "M1K2-2c-2"
+   ],
+   "kernidee": "Primzahlen haben genau zwei Teiler (1 und sich selbst). Jede Zahl kann man so lange in Faktoren zerlegen, bis nur noch Primzahlen übrig sind.",
+   "merksatz": "Zerlegen, bis nur noch Primzahlen dastehen: 60 = 2 · 2 · 3 · 5",
+   "uebungen": [
+    "2c-primfaktor",
+    "2c-prim",
+    "2c-pfz-zahl"
+   ],
+   "dauer": 28.7,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Primzahl kann man nur durch 1 und durch sich selbst teilen."
+    },
+    {
+     "t": 4.5,
+     "text": "Wir zerlegen 60. Schritt 1: Zwei Zahlen suchen, die mal gerechnet 60 geben: 6 · 10."
+    },
+    {
+     "t": 10.4,
+     "text": "Schritt 2: 6 und 10 sind keine Primzahlen. Weiter zerlegen: 6 = 2 · 3, 10 = 2 · 5."
+    },
+    {
+     "t": 15.7,
+     "text": "Unten stehen nur noch Primzahlen. Wir kreisen sie ein – fertig zerlegt."
+    },
+    {
+     "t": 19.1,
+     "text": "Schritt 3: Alle Primzahlen der Grösse nach aufschreiben: 60 = 2 · 2 · 3 · 5."
+    },
+    {
+     "t": 24.0,
+     "text": "Merke: Zerlegen, bis nur noch Primzahlen übrig sind. Das Ergebnis ist immer gleich."
+    }
+   ],
+   "datei": "clips/primfaktoren-baum.mp4",
+   "poster": "clips/primfaktoren-baum.jpg",
+   "quelle": "werkstatt/szenen/primfaktoren.py",
+   "stand": "2026-11-22",
+   "rev": 1795361902
+  },
+  {
+   "id": "ggt-kgv",
+   "titel": "ggT und kgV – gemeinsame Teiler und Vielfache",
+   "lernziele": [
+    "M1K2-2c-3"
+   ],
+   "kernidee": "ggT: alle Teiler beider Zahlen aufschreiben, die grösste gemeinsame Zahl nehmen. kgV: Vielfache beider Zahlen aufschreiben, die kleinste gemeinsame Zahl nehmen.",
+   "merksatz": "ggT(12, 18) = 6 · kgV(12, 18) = 36",
+   "uebungen": [
+    "2c-ggt",
+    "2c-kgv",
+    "2c-sachaufgabe"
+   ],
+   "dauer": 31.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Zahlen 12 und 18. Schritt 1: Alle Teiler von beiden aufschreiben."
+    },
+    {
+     "t": 5.5,
+     "text": "Gemeinsame Teiler: 1, 2, 3 und 6. Der grösste ist 6. Das ist der ggT."
+    },
+    {
+     "t": 11.4,
+     "text": "Schritt 2: Jetzt die Vielfachen aufschreiben: 12, 24, 36 … und 18, 36, 54 …"
+    },
+    {
+     "t": 16.3,
+     "text": "Die kleinste Zahl, die in beiden Reihen vorkommt, ist 36. Das ist das kgV."
+    },
+    {
+     "t": 21.2,
+     "text": "Zwei Busse fahren alle 12 und alle 18 Minuten ab. Nach 36 Minuten wieder zusammen."
+    },
+    {
+     "t": 26.6,
+     "text": "Merke: ggT = grösster gemeinsamer Teiler. kgV = kleinstes gemeinsames Vielfaches."
+    }
+   ],
+   "datei": "clips/ggt-kgv.mp4",
+   "poster": "clips/ggt-kgv.jpg",
+   "quelle": "werkstatt/szenen/ggt_kgv.py",
+   "stand": "2026-11-22",
+   "rev": 1795361919
   }
  ]
 }
