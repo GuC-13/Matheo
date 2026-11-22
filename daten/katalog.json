@@ -4296,7 +4296,9 @@
    "id": "formel-umstellen",
    "titel": "Formel umstellen – die gesuchte Grösse allein",
    "lernziele": [
-    "M3K6-6a-6"
+    "M3K6-6a-6",
+    "M1K8-8b-3",
+    "M3K7-7a-1"
    ],
    "kernidee": "Eine Formel stellt man um wie eine Gleichung: Was mit der gesuchten Grösse gemacht wird, macht man auf beiden Seiten rückgängig (mal → durch).",
    "merksatz": "A = l · b → b = A : l (auf beiden Seiten durch l teilen)",
