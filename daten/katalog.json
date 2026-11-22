@@ -7817,6 +7817,483 @@
    "quelle": "werkstatt/szenen/bruchterm_kuerzen.py",
    "stand": "2026-11-22",
    "rev": 1795363989
+  },
+  {
+   "id": "bruttozins-nettozins",
+   "titel": "Bruttozins, Verrechnungssteuer, Nettozins",
+   "lernziele": [
+    "M3K4-4a-1"
+   ],
+   "kernidee": "Die Bank schreibt den Zins gut (Gutschrift). Der Bruttozins ist der ganze Zins. Davon werden 35 % Verrechnungssteuer abgezogen; was bleibt, ist der Nettozins. Der Saldo ist der Kontostand nach allen Gutschriften und Lastschriften.",
+   "merksatz": "Bruttozins − 35 % Verrechnungssteuer = Nettozins (65 %).",
+   "uebungen": [
+    "m3-4a-netto",
+    "m3-4a-jz"
+   ],
+   "dauer": 27.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Auf einem Sparkonto liegen 5000 Fr. Der Zinssatz ist 1 % pro Jahr."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Bruttozins: 1 % von 5000 Fr. = 50 Fr."
+    },
+    {
+     "t": 8.4,
+     "text": "Schritt 2: Der Staat behält 35 % als Verrechnungssteuer: 17.50 Fr."
+    },
+    {
+     "t": 14.3,
+     "text": "Schritt 3: Nettozins = 50 − 17.50 = 32.50 Fr. Das wird gutgeschrieben."
+    },
+    {
+     "t": 18.7,
+     "text": "Gutschrift: Geld kommt aufs Konto. Lastschrift: Geld geht weg. Saldo: der Kontostand."
+    },
+    {
+     "t": 22.1,
+     "text": "Merke: Vom Bruttozins gehen 35 % Verrechnungssteuer weg. Es bleibt der Nettozins."
+    }
+   ],
+   "datei": "clips/bruttozins-nettozins.mp4",
+   "poster": "clips/bruttozins-nettozins.jpg",
+   "quelle": "werkstatt/szenen/bruttozins.py",
+   "stand": "2026-11-22",
+   "rev": 1795364112
+  },
+  {
+   "id": "gauss-summe-kredit",
+   "titel": "Die Gauss-Summe 1 + 2 + … + n und Kreditzinsen",
+   "lernziele": [
+    "M3K4-4b-1"
+   ],
+   "kernidee": "Schreibt man 1 + 2 + … + n zweimal, einmal rückwärts, ergibt jedes Paar n + 1. Darum ist die Summe n · (n + 1) : 2. Bei einem Kredit, der in gleichen Raten abbezahlt wird, sinkt der Zins jeden Monat gleich – die Zinskosten sind eine solche Summe.",
+   "merksatz": "1 + 2 + … + n = n · (n + 1) : 2",
+   "uebungen": [
+    "m3-4b-gauss",
+    "m3-4b-1"
+   ],
+   "dauer": 26.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wie gross ist 1 + 2 + 3 + … + 100? Zusammenzählen dauert lange."
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Die Summe nochmals rückwärts darunterschreiben."
+    },
+    {
+     "t": 8.4,
+     "text": "Schritt 2: Jedes Paar übereinander gibt 101. Es sind 100 Paare."
+    },
+    {
+     "t": 12.3,
+     "text": "Schritt 3: 100 mal 101 ist die doppelte Summe. Also durch 2: 5050."
+    },
+    {
+     "t": 15.7,
+     "text": "Kredit: 12 000 Fr. in 12 Raten, 1 % Zins pro Monat auf die Restschuld: 120 + 110 + … + 10."
+    },
+    {
+     "t": 20.6,
+     "text": "Merke: Die Summe von 1 bis n ist n mal (n + 1) durch 2."
+    }
+   ],
+   "datei": "clips/gauss-summe-kredit.mp4",
+   "poster": "clips/gauss-summe-kredit.jpg",
+   "quelle": "werkstatt/szenen/gauss_summe.py",
+   "stand": "2026-11-22",
+   "rev": 1795364121
+  },
+  {
+   "id": "autokosten-km",
+   "titel": "Was kostet ein Auto pro Kilometer?",
+   "lernziele": [
+    "M3K4-4b-4"
+   ],
+   "kernidee": "Ein Auto hat feste Kosten (Versicherung, Steuer, Wertverlust) und Kosten pro km (Benzin, Service). Gesamtkosten = feste Kosten + km · Kosten pro km. Durch die gefahrenen km geteilt gibt das die Kilometerkosten. Wer mehr fährt, zahlt pro km weniger.",
+   "merksatz": "Kilometerkosten = (feste Kosten + km · Kosten pro km) : km",
+   "uebungen": [
+    "m3-4b-autokosten"
+   ],
+   "dauer": 25.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Auto kostet pro Jahr 6000 Fr. fest und dazu 20 Rappen pro km."
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Familie A fährt 15 000 km. Gesamtkosten: 6000 + 3000 = 9000 Fr."
+    },
+    {
+     "t": 8.4,
+     "text": "Schritt 2: Durch die km teilen: 9000 : 15 000 = 0.60 Fr. pro km."
+    },
+    {
+     "t": 12.3,
+     "text": "Schritt 3: Familie B fährt nur 10 000 km: 8000 Fr., also 0.80 Fr. pro km."
+    },
+    {
+     "t": 16.7,
+     "text": "Wer weniger fährt, zahlt pro km mehr, weil die festen Kosten gleich bleiben."
+    },
+    {
+     "t": 19.6,
+     "text": "Merke: Alle Kosten zusammenzählen und durch die km teilen."
+    }
+   ],
+   "datei": "clips/autokosten-km.mp4",
+   "poster": "clips/autokosten-km.jpg",
+   "quelle": "werkstatt/szenen/autokosten.py",
+   "stand": "2026-11-22",
+   "rev": 1795364129
+  },
+  {
+   "id": "kegel-sektorwinkel",
+   "titel": "Kegel aus einem Kreissektor – Winkel und Höhe",
+   "lernziele": [
+    "M3K5-5a-1"
+   ],
+   "kernidee": "Rollt man einen Kreissektor mit Radius s auf, wird der Bogen zum Grundkreis. Darum gilt r = s · α : 360°. Kleiner Winkel → schmaler, hoher Kegel. Grosser Winkel → breiter, flacher Kegel. Die Höhe findet man mit Pythagoras: h² = s² − r².",
+   "merksatz": "r = s · α : 360°, dann h mit Pythagoras.",
+   "uebungen": [
+    "m3-5a-kegel"
+   ],
+   "dauer": 24.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Aus einem Kreissektor mit s = 10 cm und α = 216° rollt man einen Kegel."
+    },
+    {
+     "t": 5.0,
+     "text": "Schritt 1: Der Bogen wird zum Grundkreis. 216° von 360° sind 60 %."
+    },
+    {
+     "t": 7.9,
+     "text": "Schritt 2: Also ist der Radius 60 % von s: r = 0,6 · 10 = 6 cm."
+    },
+    {
+     "t": 10.8,
+     "text": "Schritt 3: Höhe mit Pythagoras: h² = 10² − 6² = 64, also h = 8 cm."
+    },
+    {
+     "t": 14.2,
+     "text": "Kleinerer Winkel heisst schmaler und höher. Grösserer Winkel heisst breit und flach."
+    },
+    {
+     "t": 18.6,
+     "text": "Merke: Radius = s mal α durch 360°. Die Höhe mit Pythagoras."
+    }
+   ],
+   "datei": "clips/kegel-sektorwinkel.mp4",
+   "poster": "clips/kegel-sektorwinkel.jpg",
+   "quelle": "werkstatt/szenen/kegel_sektor.py",
+   "stand": "2026-11-22",
+   "rev": 1795364137
+  },
+  {
+   "id": "zusammengesetzte-koerper-fassregel",
+   "titel": "Zusammengesetzte Körper und die keplersche Fassregel",
+   "lernziele": [
+    "M3K5-5a-4",
+    "M3K5-5d-4"
+   ],
+   "kernidee": "Zusammengesetzte Körper zerlegt man in bekannte Teile und addiert die Volumen. Für bauchige Körper wie Fässer hilft die keplersche Fassregel: V ≈ h : 6 · (G + 4 · M + D), mit Boden G, Mittelfläche M und Deckel D.",
+   "merksatz": "Zerlegen und addieren. Fass: V ≈ h/6 · (G + 4M + D).",
+   "uebungen": [
+    "m3-5d-formel",
+    "m3-5a-kegel"
+   ],
+   "dauer": 25.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Silo: unten ein Zylinder (r = 2 m, h = 5 m), oben ein Kegel (h = 3 m)."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Zerlegen und jedes Teil einzeln berechnen."
+    },
+    {
+     "t": 7.4,
+     "text": "Schritt 2: Addieren: 24 mal Pi, etwa 75,4 m³."
+    },
+    {
+     "t": 10.8,
+     "text": "Schritt 3: Ein Fass ist bauchig. Kepler: V ≈ h : 6 · (Boden + 4 · Mitte + Deckel)."
+    },
+    {
+     "t": 15.2,
+     "text": "Beispiel: h = 9 dm, G = D = 12 dm², M = 16 dm². V ≈ 1,5 · 88 = 132 Liter."
+    },
+    {
+     "t": 19.6,
+     "text": "Merke: Zusammengesetzte Körper zerlegen und addieren. Für Fässer: Fassregel."
+    }
+   ],
+   "datei": "clips/zusammengesetzte-koerper-fassregel.mp4",
+   "poster": "clips/zusammengesetzte-koerper-fassregel.jpg",
+   "quelle": "werkstatt/szenen/fassregel.py",
+   "stand": "2026-11-22",
+   "rev": 1795364145
+  },
+  {
+   "id": "oktaeder-volumen",
+   "titel": "Volumen platonischer Körper – das Oktaeder als Doppelpyramide",
+   "lernziele": [
+    "M3K5-5b-3"
+   ],
+   "kernidee": "Ein Oktaeder besteht aus zwei quadratischen Pyramiden. Die Höhe einer Pyramide ist die halbe Diagonale des Quadrats: a : √2. Volumen = 2 · a² · h : 3. Für a = 6 cm sind das etwa 101,8 cm³.",
+   "merksatz": "Oktaeder = 2 Pyramiden. V = 2 · ⅓ · a² · h.",
+   "uebungen": [
+    "m3-5b-faces",
+    "m3-5d-formel"
+   ],
+   "dauer": 20.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Oktaeder hat 8 gleichseitige Dreiecke. Kantenlänge a = 6 cm."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Es sind zwei quadratische Pyramiden, Boden an Boden."
+    },
+    {
+     "t": 7.4,
+     "text": "Schritt 2: Höhe einer Pyramide = halbe Diagonale des Quadrats: 6 : √2 ≈ 4,24 cm."
+    },
+    {
+     "t": 10.8,
+     "text": "Schritt 3: Eine Pyramide: 36 · 4,24 : 3 ≈ 50,9 cm³. Mal 2 ≈ 101,8 cm³."
+    },
+    {
+     "t": 15.2,
+     "text": "Merke: Platonische Körper in Pyramiden zerlegen. Das Oktaeder sind zwei."
+    }
+   ],
+   "datei": "clips/oktaeder-volumen.mp4",
+   "poster": "clips/oktaeder-volumen.jpg",
+   "quelle": "werkstatt/szenen/oktaeder_volumen.py",
+   "stand": "2026-11-22",
+   "rev": 1795364151
+  },
+  {
+   "id": "eckenwinkel-fussball",
+   "titel": "Warum der Fussball rund wird – die Eckenwinkelsumme",
+   "lernziele": [
+    "M3K5-5c-1",
+    "M3K5-5c-2"
+   ],
+   "kernidee": "An jeder Ecke des klassischen Fussballs treffen 2 Sechsecke (je 120°) und 1 Fünfeck (108°) zusammen: 348°. Weil das weniger als 360° ist, wölbt sich die Fläche – ein Körper entsteht. Je näher die Summe an 360° liegt, desto runder ist der Ball. Genau 360° gibt eine flache Fläche.",
+   "merksatz": "Eckenwinkelsumme unter 360° → Körper. Knapp unter 360° → fast rund.",
+   "uebungen": [
+    "m3-5c-eckenwinkel",
+    "m3-5c-1"
+   ],
+   "dauer": 22.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Drei Sechsecke an einer Ecke: 3 · 120° = 360°. Das liegt flach – kein Ball."
+    },
+    {
+     "t": 5.0,
+     "text": "Schritt 1: Beim Fussball ersetzt ein Fünfeck ein Sechseck: 120° + 120° + 108° = 348°."
+    },
+    {
+     "t": 10.4,
+     "text": "Schritt 2: Es fehlen 12°. Darum muss sich die Fläche nach oben wölben."
+    },
+    {
+     "t": 13.8,
+     "text": "Schritt 3: 348° liegt nahe bei 360°, darum wird der Ball schön rund."
+    },
+    {
+     "t": 17.2,
+     "text": "Merke: Eckenwinkelsumme unter 360° gibt einen Körper, knapp darunter einen runden."
+    }
+   ],
+   "datei": "clips/eckenwinkel-fussball.mp4",
+   "poster": "clips/eckenwinkel-fussball.jpg",
+   "quelle": "werkstatt/szenen/eckenwinkel_fussball.py",
+   "stand": "2026-11-22",
+   "rev": 1795364158
+  },
+  {
+   "id": "ungleichung-sachverhalt",
+   "titel": "Sachverhalte als Ungleichung: höchstens, mindestens",
+   "lernziele": [
+    "M3K7-7a-4"
+   ],
+   "kernidee": "«Höchstens» heisst ≤, «mindestens» heisst ≥, «weniger als» heisst <, «mehr als» heisst >. Man notiert den Sachverhalt als Ungleichung, löst sie wie eine Gleichung und prüft, welche Zahlen passen.",
+   "merksatz": "höchstens ≤ · mindestens ≥ · weniger als < · mehr als >",
+   "uebungen": [
+    "m3-7a-ungl"
+   ],
+   "dauer": 22.0,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Mia hat 50 Fr. Ein Kinoticket kostet 12 Fr. Wie viele Tickets kann sie höchstens kaufen?"
+    },
+    {
+     "t": 2.5,
+     "text": "Schritt 1: x Tickets kosten 12 · x. Das darf höchstens 50 sein: ≤."
+    },
+    {
+     "t": 5.4,
+     "text": "Schritt 2: Wie eine Gleichung lösen: durch 12 teilen. x ≤ 4,17."
+    },
+    {
+     "t": 8.3,
+     "text": "Schritt 3: Nur ganze Tickets: 0, 1, 2, 3 oder 4. Höchstens 4 Tickets."
+    },
+    {
+     "t": 13.0,
+     "text": "Die vier Zeichen: höchstens, mindestens, weniger als, mehr als."
+    },
+    {
+     "t": 17.3,
+     "text": "Merke: Das Wort im Text bestimmt das Zeichen der Ungleichung."
+    }
+   ],
+   "datei": "clips/ungleichung-sachverhalt.mp4",
+   "poster": "clips/ungleichung-sachverhalt.jpg",
+   "quelle": "werkstatt/szenen/ungleichung_text.py",
+   "stand": "2026-11-22",
+   "rev": 1795364170
+  },
+  {
+   "id": "diophantische-gleichung",
+   "titel": "Diophantische Gleichungen – nur ganze Lösungen",
+   "lernziele": [
+    "M3K7-7a-7"
+   ],
+   "kernidee": "Bei diophantischen Gleichungen sind nur ganze Zahlen als Lösung erlaubt, z. B. Anzahlen von Münzen. Man probiert systematisch: eine Variable Schritt für Schritt erhöhen und prüfen, ob die andere ganz wird.",
+   "merksatz": "Nur ganze Zahlen: eine Variable durchprobieren, die andere prüfen.",
+   "uebungen": [
+    "m3-7a-ganzzahl"
+   ],
+   "dauer": 19.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Mit 2-Fr.- und 5-Fr.-Stücken sollen genau 23 Fr. bezahlt werden. Wie?"
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Nur ganze Münzen sind möglich. Wir probieren y = 0, 1, 2, … durch."
+    },
+    {
+     "t": 4.9,
+     "text": "Schritt 2: Für jedes y rechnen: Ist x eine ganze Zahl?"
+    },
+    {
+     "t": 9.3,
+     "text": "Schritt 3: Zwei Lösungen: 9 Zweier und 1 Fünfer, oder 4 Zweier und 3 Fünfer."
+    },
+    {
+     "t": 13.7,
+     "text": "Merke: Systematisch probieren – nur ganze Zahlen zählen als Lösung."
+    }
+   ],
+   "datei": "clips/diophantische-gleichung.mp4",
+   "poster": "clips/diophantische-gleichung.jpg",
+   "quelle": "werkstatt/szenen/diophantisch.py",
+   "stand": "2026-11-22",
+   "rev": 1795364181
+  },
+  {
+   "id": "ungleichungssystem-grafisch",
+   "titel": "Ungleichungssysteme grafisch lösen",
+   "lernziele": [
+    "M3K7-7b-5"
+   ],
+   "kernidee": "Jede Ungleichung erlaubt eine Halbebene auf einer Seite ihrer Randgeraden. Wo sich alle erlaubten Bereiche überlappen, liegen die Lösungen. Bei Anzahlen zählen nur die Gitterpunkte darin.",
+   "merksatz": "Jede Ungleichung: Randgerade + Seite. Lösung = Überlappung aller Bereiche.",
+   "uebungen": [
+    "m3-7b-1",
+    "m3-7b-text"
+   ],
+   "dauer": 22.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Fest: höchstens 6 Kuchen, mindestens 1 Apfelkuchen (x) und 2 Schokokuchen (y)."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Für jede Ungleichung die Randgerade zeichnen."
+    },
+    {
+     "t": 8.4,
+     "text": "Schritt 2: Die richtige Seite wählen: unter der blauen, rechts der roten, über der violetten."
+    },
+    {
+     "t": 11.8,
+     "text": "Schritt 3: Nur ganze Kuchen: Die Gitterpunkte im grünen Dreieck sind die Lösungen."
+    },
+    {
+     "t": 17.1,
+     "text": "Merke: Die Lösungen liegen dort, wo alle erlaubten Bereiche überlappen."
+    }
+   ],
+   "datei": "clips/ungleichungssystem-grafisch.mp4",
+   "poster": "clips/ungleichungssystem-grafisch.jpg",
+   "quelle": "werkstatt/szenen/ungleichungssystem.py",
+   "stand": "2026-11-22",
+   "rev": 1795364191
+  },
+  {
+   "id": "lotto-binomialkoeffizient",
+   "titel": "Lotto-Chancen mit dem Binomialkoeffizienten",
+   "lernziele": [
+    "M3K9-9b-3"
+   ],
+   "kernidee": "Wählt man k aus n Dingen ohne Reihenfolge, gibt es (n über k) Möglichkeiten: zuerst mit Reihenfolge zählen, dann durch die Anzahl Anordnungen k! teilen. Bei 6 aus 42 sind das 5 245 786 Tipps – die Chance auf 6 Richtige ist 1 : 5 245 786.",
+   "merksatz": "Ohne Reihenfolge: mit Reihenfolge zählen, dann durch k! teilen.",
+   "uebungen": [
+    "m3-9b-binom",
+    "m3-9b-1"
+   ],
+   "dauer": 24.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Klein anfangen: 2 Kugeln aus 5 ziehen. Wie viele Möglichkeiten gibt es?"
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Mit Reihenfolge: 5 für die erste, 4 für die zweite: 5 · 4 = 20."
+    },
+    {
+     "t": 6.4,
+     "text": "Schritt 2: Beim Lotto zählt die Reihenfolge nicht: 1-3 ist gleich wie 3-1. Durch 2 teilen."
+    },
+    {
+     "t": 9.8,
+     "text": "Schritt 3: Lotto 6 aus 42: oben 42 · 41 · … · 37, unten 6 · 5 · … · 1."
+    },
+    {
+     "t": 15.2,
+     "text": "Die Chance auf 6 Richtige ist also 1 zu 5 245 786 – fast null."
+    },
+    {
+     "t": 18.6,
+     "text": "Merke: Ohne Reihenfolge zuerst mit Reihenfolge zählen, dann durch k! teilen."
+    }
+   ],
+   "datei": "clips/lotto-binomialkoeffizient.mp4",
+   "poster": "clips/lotto-binomialkoeffizient.jpg",
+   "quelle": "werkstatt/szenen/lotto.py",
+   "stand": "2026-11-22",
+   "rev": 1795364199
   }
  ]
 }
