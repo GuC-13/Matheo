@@ -4,6 +4,7 @@
     python3 werkstatt/bauen.py werkstatt/szenen/<datei>.py            # fertig rendern + eintragen
     python3 werkstatt/bauen.py werkstatt/szenen/<datei>.py --entwurf  # schnell, klein, NICHT eintragen
     python3 werkstatt/bauen.py --pruefen                              # Katalog auf Lücken prüfen
+    python3 werkstatt/bauen.py --meta                                 # Titel/Texte/Übungen aus META übernehmen, ohne neu zu rendern
 
 Jede Szenendatei hat oben ein Dictionary META (siehe szenen/_vorlage.py) und genau
 eine Klasse «Clip(MatheoSzene)». Ergebnis: clips/<id>.mp4, clips/<id>.jpg und
@@ -46,6 +47,13 @@ def pruefen():
             if z not in lz:
                 print(f"Clip {c['id']}: unbekanntes Lernziel {z}"); fehler += 1
             belegt.add(z)
+    md = os.path.join(APP, '..', 'mathe-duell-app', 'index.html')
+    if os.path.exists(md):
+        ex = set(re.findall(r'\bex\(\s*"([^"]+)"', open(md, encoding='utf-8').read()))
+        for c in kat['clips']:
+            for u in c.get('uebungen', []):
+                if u not in ex:
+                    print(f"Clip {c['id']}: Mathe-Duell-Übung «{u}» gibt es nicht"); fehler += 1
     print(f"{len(kat['clips'])} Clips · {len(belegt)} von {len(lz)} Lernzielen haben einen Clip · {fehler} Fehler")
     for th in kat['themen']:
         n = sum(len(t['lernziele']) for t in th['teile'])
@@ -54,9 +62,30 @@ def pruefen():
     sys.exit(1 if fehler else 0)
 
 
+def meta_uebernehmen():
+    """Textfelder und Mathe-Duell-Übungen aus allen Szenen in den Katalog übernehmen (kein Rendern)."""
+    kat = lade_katalog()
+    nach_id = {c['id']: c for c in kat['clips']}
+    ordner = os.path.join(HIER, 'szenen')
+    for f in sorted(os.listdir(ordner)):
+        if not f.endswith('.py') or f.startswith('_'):
+            continue
+        meta = lies_meta(os.path.join(ordner, f))
+        c = nach_id.get(meta['id'])
+        if not c:
+            print('noch nicht gebaut:', f); continue
+        for feld in ('titel', 'kernidee', 'merksatz', 'uebungen'):
+            c[feld] = meta.get(feld, [] if feld == 'uebungen' else '')
+    json.dump(kat, open(KATALOG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    ohne = [c['id'] for c in kat['clips'] if not c.get('uebungen')]
+    print(f"{len(kat['clips'])} Clips aktualisiert · ohne Mathe-Duell-Übung: {', '.join(ohne) or 'keiner'}")
+
+
 def main():
     if '--pruefen' in sys.argv:
         pruefen()
+    if '--meta' in sys.argv:
+        return meta_uebernehmen()
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     if len(args) != 1:
         sys.exit(__doc__)
@@ -115,7 +144,7 @@ def main():
     subprocess.run([ff, '-v', 'error', '-y', '-ss', str(t_poster), '-i', roh, '-frames:v', '1', '-vf', 'scale=640:-2',
                     '-q:v', '4', os.path.join(APP, jpg)], check=True)
     eintrag = {'id': meta['id'], 'titel': meta['titel'], 'lernziele': meta['lernziele'], 'kernidee': meta['kernidee'],
-               'merksatz': meta.get('merksatz', ''), 'dauer': info['dauer'], 'schritte': info['schritte'],
+               'merksatz': meta.get('merksatz', ''), 'uebungen': meta.get('uebungen', []), 'dauer': info['dauer'], 'schritte': info['schritte'],
                'datei': mp4, 'poster': jpg, 'quelle': 'werkstatt/szenen/' + os.path.basename(szene),
                'stand': datetime.date.today().isoformat(), 'rev': int(time.time())}
     kat['clips'] = [c for c in kat['clips'] if c['id'] != meta['id']] + [eintrag]

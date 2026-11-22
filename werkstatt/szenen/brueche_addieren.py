@@ -4,6 +4,7 @@ META = {
     "id": "brueche-addieren-subtrahieren",
     "titel": "Brüche addieren und subtrahieren – zuerst gleichnamig machen",
     "lernziele": ["M2K1-1b-1"],
+    "uebungen": ["m2-1b-add", "m2-1b-sub"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Halbe und Drittel sind verschieden grosse Stücke. Erst wenn beide Brüche in gleich grosse Stücke "
                 "(gleicher Nenner) zerlegt sind, kann man die Stücke zählen.",
     "merksatz": "Brüche gleichnamig machen, dann die Zähler addieren oder subtrahieren. Der Nenner bleibt.",

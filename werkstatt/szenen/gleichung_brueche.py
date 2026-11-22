@@ -4,6 +4,7 @@ META = {
     "id": "gleichung-mit-bruechen",
     "titel": "Gleichungen mit Brüchen – die Nenner loswerden",
     "lernziele": ["M2K1-1c-1"],
+    "uebungen": ["m2-1c-fraceq"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Multipliziert man beide Seiten mit einem gemeinsamen Nenner, verschwinden alle Brüche. "
                 "Übrig bleibt eine gewöhnliche Gleichung.",
     "merksatz": "Gleichung mit Brüchen: beide Seiten mit dem gemeinsamen Nenner multiplizieren – jeden Summanden!",

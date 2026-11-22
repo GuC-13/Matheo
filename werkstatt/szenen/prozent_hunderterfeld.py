@@ -4,6 +4,7 @@ META = {
     "id": "prozent-hunderterfeld",
     "titel": "Prozent heisst «von hundert»",
     "lernziele": ["M1K3-3b-3"],
+    "uebungen": ["3b-wert", "3b-b2p", "3b-p2b"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Im Hunderterfeld ist 1 % ein Feld. 25 % sind 25 von 100 Feldern und zugleich ein Viertel. "
                 "Prozentanteile einer Grösse findet man über 10 % oder 1 %.",
     "merksatz": "1 % = 1/100. Prozentanteil: zuerst 1 % (: 100) oder 10 % (: 10) bestimmen, dann vervielfachen.",

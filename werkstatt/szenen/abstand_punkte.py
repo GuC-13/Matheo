@@ -4,6 +4,7 @@ META = {
     "id": "pythagoras-abstand-koordinaten",
     "titel": "Abstand zweier Punkte im Koordinatensystem",
     "lernziele": ["M2K2-2a-6"],
+    "uebungen": ["m2-2a-distanz"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Der waagrechte und der senkrechte Unterschied zweier Punkte sind die Katheten eines "
                 "rechtwinkligen Dreiecks. Die Verbindungsstrecke ist die Hypotenuse.",
     "merksatz": "Abstand = √(Unterschied der x-Werte² + Unterschied der y-Werte²).",

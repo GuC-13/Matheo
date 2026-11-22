@@ -4,6 +4,7 @@ META = {
     "id": "gleichung-waage",
     "titel": "Gleichungen lösen – die Waage im Gleichgewicht",
     "lernziele": ["M1K8-8b-1"],
+    "uebungen": ["8b-1"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Eine Gleichung ist eine Waage im Gleichgewicht. Wer auf beiden Seiten dasselbe wegnimmt oder beide "
                 "Seiten gleich teilt, erhält das Gleichgewicht – bis x allein dasteht.",
     "merksatz": "Äquivalenzumformung: auf beiden Seiten dasselbe tun. Am Schluss die Probe machen.",

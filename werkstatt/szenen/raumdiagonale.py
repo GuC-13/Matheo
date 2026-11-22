@@ -4,6 +4,7 @@ META = {
     "id": "pythagoras-raumdiagonale",
     "titel": "Raumdiagonale im Quader – zweimal Pythagoras",
     "lernziele": ["M2K2-2d-1"],
+    "uebungen": ["m2-2d-raum"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Die Flächendiagonale e der Grundfläche und die Höhe h stehen senkrecht aufeinander. "
                 "Sie bilden mit der Raumdiagonale d ein zweites rechtwinkliges Dreieck.",
     "merksatz": "Quader: d = √(l² + b² + h²). Würfel: d = a · √3.",

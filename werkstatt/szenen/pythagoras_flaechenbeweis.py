@@ -4,6 +4,7 @@ META = {
     "id": "pythagoras-flaechenbeweis",
     "titel": "Satz des Pythagoras – warum er stimmt",
     "lernziele": ["M2K2-2a-2"],
+    "uebungen": ["m2-2a-1"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Vier gleiche rechtwinklige Dreiecke in einem Quadrat: einmal bleibt c² frei, "
                 "nach dem Verschieben bleiben a² und b² frei. Die freie Fläche ist beide Male gleich gross.",
     "merksatz": "Im rechtwinkligen Dreieck gilt: a² + b² = c² (c ist die Hypotenuse).",

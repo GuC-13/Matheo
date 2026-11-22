@@ -4,6 +4,7 @@ META = {
     "id": "thales-halbkreis",
     "titel": "Satz des Thales – der rechte Winkel im Halbkreis",
     "lernziele": ["M2K2-2a-1"],
+    "uebungen": ["m2-2a-thales", "m2-2a-thales-tf"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Der Radius MC teilt das Dreieck ABC in zwei gleichschenklige Dreiecke. "
                 "Bei C liegen darum α und β nebeneinander, und die Winkelsumme erzwingt α + β = 90°.",
     "merksatz": "Liegt C auf dem Halbkreis über AB, so hat das Dreieck ABC bei C einen rechten Winkel.",

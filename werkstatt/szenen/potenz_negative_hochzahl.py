@@ -4,6 +4,7 @@ META = {
     "id": "potenz-negative-hochzahl",
     "titel": "Negative Hochzahlen – das Muster geht weiter",
     "lernziele": ["M3K3-3a-5"],
+    "uebungen": ["m3-3a-negexp", "m3-3a-negexp-mc"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Wird die Hochzahl um 1 kleiner, wird der Wert durch die Basis geteilt. Setzt man dieses Muster fort, "
                 "folgen 10⁰ = 1 und 10⁻¹ = 1/10: Die negative Hochzahl bedeutet «eins durch».",
     "merksatz": "a⁻ⁿ = 1 / aⁿ und a⁰ = 1.",

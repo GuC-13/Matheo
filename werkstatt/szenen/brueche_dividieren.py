@@ -4,6 +4,7 @@ META = {
     "id": "brueche-dividieren",
     "titel": "Brüche dividieren – wie oft passt es hinein?",
     "lernziele": ["M2K1-1b-5"],
+    "uebungen": ["m2-1b-div"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Dividieren fragt: Wie oft passt der Teiler hinein? In jedes Ganze passen 4 Viertel, darum ist "
                 "«durch 1/4» dasselbe wie «mal 4». Allgemein multipliziert man mit dem Kehrwert.",
     "merksatz": "Durch einen Bruch dividieren heisst mit seinem Kehrwert multiplizieren.",

@@ -4,6 +4,7 @@ META = {
     "id": "brueche-erweitern-kuerzen",
     "titel": "Erweitern und Kürzen – gleicher Wert, andere Stücke",
     "lernziele": ["M2K1-1a-2"],
+    "uebungen": ["bw-erw", "bw-kuerz"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Wird jedes Stück feiner geteilt, verdoppeln sich Zähler und Nenner gleichzeitig – der gefärbte Anteil "
                 "bleibt gleich. Erweitern und Kürzen ändern nur die Schreibweise, nicht den Wert.",
     "merksatz": "Erweitern: Zähler und Nenner mit derselben Zahl multiplizieren. Kürzen: beide durch dieselbe Zahl dividieren.",

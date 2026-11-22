@@ -7,6 +7,7 @@ META = {
     "id": "thema-kernidee",                 # klein, mit Bindestrich; wird Dateiname des Clips
     "titel": "Titel, wie er in der App steht",
     "lernziele": ["M1K7-7c-4"],             # IDs aus daten/katalog.json (ein Clip darf mehrere abdecken)
+    "uebungen": ["7c-flaeche"],             # Mathe-Duell-Übungen (IDs aus mathe-duell-app/index.html), für «Selbst üben»
     "kernidee": "Ein bis zwei Sätze: Welche Einsicht soll nach dem Clip da sein?",
     "merksatz": "Der Satz/die Formel fürs Heft.",
     # "poster_t": 12.0,                     # optional: Sekunde für das Vorschaubild (Standard: Schlussbild)

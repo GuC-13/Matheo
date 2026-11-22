@@ -4,6 +4,7 @@ META = {
     "id": "flaechenmasse-mal-hundert",
     "titel": "Flächenmasse – warum der Schritt ×100 ist",
     "lernziele": ["M1K3-3c-1"],
+    "uebungen": ["3c-area-units"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Ein Quadratdezimeter ist 10 cm lang und 10 cm breit, enthält also 10 · 10 = 100 Quadratzentimeter. "
                 "Weil eine Fläche zwei Richtungen hat, ist jeder Schritt ×100.",
     "merksatz": "Flächenmasse: benachbarte Einheiten unterscheiden sich um den Faktor 100 (Komma um zwei Stellen).",

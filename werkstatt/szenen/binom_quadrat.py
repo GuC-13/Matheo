@@ -4,6 +4,7 @@ META = {
     "id": "binom-flaechenbild",
     "titel": "(a + b)² als Fläche – die erste binomische Formel",
     "lernziele": ["M3K3-3b-1", "M3K3-3b-2"],
+    "uebungen": ["m3-3b-3", "m3-3b-2"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Ein Quadrat mit der Seite a + b zerfällt in a², zweimal a·b und b². "
                 "Produkt (a + b)² und Summe a² + 2ab + b² beschreiben dieselbe Fläche.",
     "merksatz": "(a + b)² = a² + 2ab + b² – das «2ab» sind die zwei Rechtecke.",

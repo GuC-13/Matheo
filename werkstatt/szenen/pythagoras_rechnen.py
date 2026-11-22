@@ -4,6 +4,7 @@ META = {
     "id": "pythagoras-rechnen",
     "titel": "Mit Pythagoras rechnen – Hypotenuse und Kathete",
     "lernziele": ["M2K2-2a-3", "M2K2-2a-4"],
+    "uebungen": ["m2-2a-1", "m2-2b-1", "m2-2b-mix"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Die Quadrate über den Seiten zeigen die Rechnung: Für die Hypotenuse werden die Kathetenquadrate "
                 "addiert, für eine Kathete wird vom Hypotenusenquadrat subtrahiert. Am Schluss die Wurzel ziehen.",
     "merksatz": "Hypotenuse: c = √(a² + b²).  Kathete: a = √(c² − b²).",

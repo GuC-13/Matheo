@@ -4,6 +4,7 @@ META = {
     "id": "potenz-grundidee",
     "titel": "Was ist eine Potenz?",
     "lernziele": ["M1K2-2a-1"],
+    "uebungen": ["2a-berechnen", "2a-als-potenz"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Eine Potenz ist die Kurzschreibweise für eine Multiplikation mit lauter gleichen Faktoren. "
                 "Die Hochzahl zählt die Faktoren – sie wird nicht mit der Basis multipliziert.",
     "merksatz": "aⁿ = a · a · … · a (n gleiche Faktoren). a ist die Basis, n die Hochzahl.",

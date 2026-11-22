@@ -4,6 +4,7 @@ META = {
     "id": "raummasse-mal-tausend",
     "titel": "Raummasse – warum der Schritt ×1000 ist",
     "lernziele": ["M1K3-3c-2"],
+    "uebungen": ["3c-vol-units"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Ein Kubikdezimeter besteht aus 10 Schichten zu je 10 · 10 Zentimeterwürfeln, also aus 1000 cm³. "
                 "Er fasst genau einen Liter.",
     "merksatz": "Raummasse: Faktor 1000 zwischen benachbarten Einheiten. 1 dm³ = 1 l, 1 cm³ = 1 ml.",

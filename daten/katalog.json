@@ -1603,7 +1603,10 @@
    "poster": "clips/pythagoras-flaechenbeweis.jpg",
    "quelle": "werkstatt/szenen/pythagoras_flaechenbeweis.py",
    "stand": "2026-11-14",
-   "rev": 1794644838
+   "rev": 1794644838,
+   "uebungen": [
+    "m2-2a-1"
+   ]
   },
   {
    "id": "dreieck-flaeche-halbes-rechteck",
@@ -1644,7 +1647,10 @@
    "poster": "clips/dreieck-flaeche-halbes-rechteck.jpg",
    "quelle": "werkstatt/szenen/dreieck_flaeche.py",
    "stand": "2026-11-14",
-   "rev": 1794644838
+   "rev": 1794644838,
+   "uebungen": [
+    "7c-flaeche"
+   ]
   },
   {
    "id": "binom-flaechenbild",
@@ -1686,7 +1692,11 @@
    "poster": "clips/binom-flaechenbild.jpg",
    "quelle": "werkstatt/szenen/binom_quadrat.py",
    "stand": "2026-11-14",
-   "rev": 1794644838
+   "rev": 1794644838,
+   "uebungen": [
+    "m3-3b-3",
+    "m3-3b-2"
+   ]
   },
   {
    "id": "thales-halbkreis",
@@ -1727,7 +1737,11 @@
    "poster": "clips/thales-halbkreis.jpg",
    "quelle": "werkstatt/szenen/thales_kreis.py",
    "stand": "2026-11-14",
-   "rev": 1794661691
+   "rev": 1794661691,
+   "uebungen": [
+    "m2-2a-thales",
+    "m2-2a-thales-tf"
+   ]
   },
   {
    "id": "pythagoras-rechnen",
@@ -1769,7 +1783,12 @@
    "poster": "clips/pythagoras-rechnen.jpg",
    "quelle": "werkstatt/szenen/pythagoras_rechnen.py",
    "stand": "2026-11-14",
-   "rev": 1794661707
+   "rev": 1794661707,
+   "uebungen": [
+    "m2-2a-1",
+    "m2-2b-1",
+    "m2-2b-mix"
+   ]
   },
   {
    "id": "pythagoras-versteckte-dreiecke",
@@ -1810,7 +1829,11 @@
    "poster": "clips/pythagoras-versteckte-dreiecke.jpg",
    "quelle": "werkstatt/szenen/versteckte_dreiecke.py",
    "stand": "2026-11-14",
-   "rev": 1794661719
+   "rev": 1794661719,
+   "uebungen": [
+    "m2-2a-spezial",
+    "m2-2d-1"
+   ]
   },
   {
    "id": "pythagoras-abstand-koordinaten",
@@ -1847,7 +1870,10 @@
    "poster": "clips/pythagoras-abstand-koordinaten.jpg",
    "quelle": "werkstatt/szenen/abstand_punkte.py",
    "stand": "2026-11-14",
-   "rev": 1794661733
+   "rev": 1794661733,
+   "uebungen": [
+    "m2-2a-distanz"
+   ]
   },
   {
    "id": "pythagoras-umkehrung",
@@ -1888,7 +1914,10 @@
    "poster": "clips/pythagoras-umkehrung.jpg",
    "quelle": "werkstatt/szenen/pythagoras_umkehrung.py",
    "stand": "2026-11-14",
-   "rev": 1794661753
+   "rev": 1794661753,
+   "uebungen": [
+    "m2-2b-check"
+   ]
   },
   {
    "id": "pythagoras-raumdiagonale",
@@ -1929,7 +1958,10 @@
    "poster": "clips/pythagoras-raumdiagonale.jpg",
    "quelle": "werkstatt/szenen/raumdiagonale.py",
    "stand": "2026-11-14",
-   "rev": 1794661763
+   "rev": 1794661763,
+   "uebungen": [
+    "m2-2d-raum"
+   ]
   },
   {
    "id": "daten-strichliste-saeulendiagramm",
@@ -1970,7 +2002,11 @@
    "poster": "clips/daten-strichliste-saeulendiagramm.jpg",
    "quelle": "werkstatt/szenen/strichliste_saeulen.py",
    "stand": "2026-11-14",
-   "rev": 1794661776
+   "rev": 1794661776,
+   "uebungen": [
+    "3a-chart",
+    "3a-chart-tap"
+   ]
   },
   {
    "id": "groessen-komma-wandert",
@@ -2015,7 +2051,10 @@
    "poster": "clips/groessen-komma-wandert.jpg",
    "quelle": "werkstatt/szenen/einheiten_stellentafel.py",
    "stand": "2026-11-14",
-   "rev": 1794661790
+   "rev": 1794661790,
+   "uebungen": [
+    "bw-mass-1"
+   ]
   },
   {
    "id": "zeit-rechnet-mit-60",
@@ -2056,7 +2095,10 @@
    "poster": "clips/zeit-rechnet-mit-60.jpg",
    "quelle": "werkstatt/szenen/zeit_sechzig.py",
    "stand": "2026-11-14",
-   "rev": 1794661806
+   "rev": 1794661806,
+   "uebungen": [
+    "3b-zeit"
+   ]
   },
   {
    "id": "prozent-hunderterfeld",
@@ -2097,7 +2139,12 @@
    "poster": "clips/prozent-hunderterfeld.jpg",
    "quelle": "werkstatt/szenen/prozent_hunderterfeld.py",
    "stand": "2026-11-14",
-   "rev": 1794661817
+   "rev": 1794661817,
+   "uebungen": [
+    "3b-wert",
+    "3b-b2p",
+    "3b-p2b"
+   ]
   },
   {
    "id": "flaechenmasse-mal-hundert",
@@ -2138,7 +2185,10 @@
    "poster": "clips/flaechenmasse-mal-hundert.jpg",
    "quelle": "werkstatt/szenen/flaechenmasse_hundert.py",
    "stand": "2026-11-14",
-   "rev": 1794661829
+   "rev": 1794661829,
+   "uebungen": [
+    "3c-area-units"
+   ]
   },
   {
    "id": "raummasse-mal-tausend",
@@ -2179,7 +2229,10 @@
    "poster": "clips/raummasse-mal-tausend.jpg",
    "quelle": "werkstatt/szenen/raummasse_tausend.py",
    "stand": "2026-11-14",
-   "rev": 1794661847
+   "rev": 1794661847,
+   "uebungen": [
+    "3c-vol-units"
+   ]
   },
   {
    "id": "potenz-grundidee",
@@ -2220,7 +2273,11 @@
    "poster": "clips/potenz-grundidee.jpg",
    "quelle": "werkstatt/szenen/potenz_grundidee.py",
    "stand": "2026-11-14",
-   "rev": 1794664276
+   "rev": 1794664276,
+   "uebungen": [
+    "2a-berechnen",
+    "2a-als-potenz"
+   ]
   },
   {
    "id": "terme-zusammenfassen",
@@ -2261,7 +2318,11 @@
    "poster": "clips/terme-zusammenfassen.jpg",
    "quelle": "werkstatt/szenen/terme_zusammenfassen.py",
    "stand": "2026-11-14",
-   "rev": 1794664286
+   "rev": 1794664286,
+   "uebungen": [
+    "8a-1",
+    "8a-gleichwertig"
+   ]
   },
   {
    "id": "gleichung-waage",
@@ -2302,7 +2363,10 @@
    "poster": "clips/gleichung-waage.jpg",
    "quelle": "werkstatt/szenen/gleichung_waage.py",
    "stand": "2026-11-14",
-   "rev": 1794664299
+   "rev": 1794664299,
+   "uebungen": [
+    "8b-1"
+   ]
   },
   {
    "id": "brueche-erweitern-kuerzen",
@@ -2343,7 +2407,11 @@
    "poster": "clips/brueche-erweitern-kuerzen.jpg",
    "quelle": "werkstatt/szenen/brueche_erweitern.py",
    "stand": "2026-11-14",
-   "rev": 1794664310
+   "rev": 1794664310,
+   "uebungen": [
+    "bw-erw",
+    "bw-kuerz"
+   ]
   },
   {
    "id": "brueche-addieren-subtrahieren",
@@ -2384,7 +2452,11 @@
    "poster": "clips/brueche-addieren-subtrahieren.jpg",
    "quelle": "werkstatt/szenen/brueche_addieren.py",
    "stand": "2026-11-14",
-   "rev": 1794664323
+   "rev": 1794664323,
+   "uebungen": [
+    "m2-1b-add",
+    "m2-1b-sub"
+   ]
   },
   {
    "id": "brueche-multiplizieren",
@@ -2425,7 +2497,10 @@
    "poster": "clips/brueche-multiplizieren.jpg",
    "quelle": "werkstatt/szenen/brueche_multiplizieren.py",
    "stand": "2026-11-14",
-   "rev": 1794664334
+   "rev": 1794664334,
+   "uebungen": [
+    "m2-1b-mul"
+   ]
   },
   {
    "id": "brueche-dividieren",
@@ -2466,7 +2541,10 @@
    "poster": "clips/brueche-dividieren.jpg",
    "quelle": "werkstatt/szenen/brueche_dividieren.py",
    "stand": "2026-11-14",
-   "rev": 1794664350
+   "rev": 1794664350,
+   "uebungen": [
+    "m2-1b-div"
+   ]
   },
   {
    "id": "gleichung-mit-bruechen",
@@ -2507,7 +2585,10 @@
    "poster": "clips/gleichung-mit-bruechen.jpg",
    "quelle": "werkstatt/szenen/gleichung_brueche.py",
    "stand": "2026-11-14",
-   "rev": 1794664360
+   "rev": 1794664360,
+   "uebungen": [
+    "m2-1c-fraceq"
+   ]
   },
   {
    "id": "potenz-negative-hochzahl",
@@ -2548,7 +2629,11 @@
    "poster": "clips/potenz-negative-hochzahl.jpg",
    "quelle": "werkstatt/szenen/potenz_negative_hochzahl.py",
    "stand": "2026-11-14",
-   "rev": 1794664377
+   "rev": 1794664377,
+   "uebungen": [
+    "m3-3a-negexp",
+    "m3-3a-negexp-mc"
+   ]
   }
  ]
 }

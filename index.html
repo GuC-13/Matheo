@@ -36,6 +36,19 @@
 
   h2 { font-size: 20px; margin: 30px 0 12px; display: flex; align-items: baseline; gap: 10px; }
   h2 small { font-weight: 400; color: var(--leise); font-size: 14px; }
+  h2 .nr { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--tinte); color: #fff; display: inline-grid; place-items: center; font-size: 15px; align-self: center; }
+  #lzTitel, #clipTitel { scroll-margin-top: 12px; }
+
+  .raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+  .kachel { display: flex; gap: 10px; text-align: left; padding: 10px 12px; border: 2px solid var(--linie); border-radius: 14px; background: var(--karte); }
+  .kachel:hover { border-color: var(--blau); }
+  .kachel[aria-pressed="true"] { border-color: var(--tinte); box-shadow: 0 0 0 2px var(--tinte); }
+  .kachel .t { flex: 1; min-width: 0; }
+  .kachel b { display: block; font-size: 16px; line-height: 1.25; }
+  .kachel span.k { display: block; font-size: 13px; color: var(--leise); margin-top: 2px; }
+  .kachel:focus-visible { outline: 3px solid var(--blau); outline-offset: 2px; }
+  .knopf.klein { font-size: 14px; padding: 3px 10px; margin-left: auto; }
+  .gewaehlt { background: var(--karte); border: 2px solid var(--linie); border-radius: 14px; padding: 4px 14px 12px; }
 
   .clips { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
   .clipkarte { text-align: left; padding: 0; border: 2px solid var(--linie); border-radius: 14px; background: var(--karte); overflow: hidden; display: flex; flex-direction: column; }
@@ -69,6 +82,10 @@
   ul.lz button.punkt { border: none; background: var(--blau); color: #fff; font-size: 14px; padding-left: 3px; }
   ul.lz .cliplinks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
   ul.lz .cliplinks button { border: none; background: var(--blau-hell); color: var(--blau); font-size: 14px; font-weight: 600; padding: 3px 10px; border-radius: 8px; }
+  a.ueben { display: inline-block; background: #E5F4EC; color: #1E7A51; font-size: 14px; font-weight: 600; padding: 3px 10px; border-radius: 8px; text-decoration: none; }
+  a.ueben.gross { font-size: 16px; padding: 10px 14px; border-radius: 10px; border: 2px solid var(--gruen); }
+  a.ueben:hover { background: #D2EDDF; }
+  a.ueben:focus-visible { outline: 3px solid var(--blau); outline-offset: 2px; }
   mark { background: #FDE9B5; color: inherit; border-radius: 3px; }
 
   dialog#spieler { width: min(1180px, 100vw - 16px); max-height: calc(100dvh - 16px); border: none; border-radius: 16px; padding: 0; background: var(--papier); color: var(--tinte); }
@@ -97,6 +114,13 @@
   .sp-seite ul { margin: 0; padding-left: 18px; font-size: 14px; color: var(--leise); }
 
   footer { margin-top: 40px; color: var(--leise); font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  @media (max-width: 560px) {
+    .raster { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .kachel .zaehler { white-space: normal; }
+    .kachel { padding: 8px 9px; gap: 7px; }
+    .kachel b { font-size: 14px; hyphens: auto; }
+    .kachel span.k { font-size: 12px; }
+  }
   @media (max-width: 800px) {
     .sp-rumpf { grid-template-columns: 1fr; }
     .filter .name { width: 100%; }
@@ -119,14 +143,17 @@
     <button class="chip" id="nurClips" aria-pressed="false">Nur Lernziele mit Clip</button>
   </div>
 
-  <h2>Clips <small id="clipZahl"></small></h2>
-  <div class="clips" id="clips"></div>
+  <h2><span class="nr">1</span> Thema wählen <small id="themaZahl"></small></h2>
+  <div class="raster" id="themenRaster"></div>
 
-  <h2>Themen und Lernziele <small id="lzZahl"></small></h2>
+  <h2 id="lzTitel"><span class="nr">2</span> <span id="lzName">Lernziel finden</span> <small id="lzZahl"></small></h2>
   <div id="themen"></div>
 
+  <h2 id="clipTitel"><span class="nr">3</span> <span id="clipName">Clips</span> <small id="clipZahl"></small></h2>
+  <div class="clips" id="clips"></div>
+
   <footer>
-    <span>Matheo <span id="appVersionLabel">v2026-11-18.1</span></span>
+    <span>Matheo <span id="appVersionLabel">v2026-11-22.1</span></span>
     <span id="katalogInfo"></span>
     <span>Keine Anmeldung, keine Schülerdaten. Clips brauchen eine Internetverbindung.</span>
   </footer>
@@ -150,6 +177,7 @@
     </div>
     <div class="sp-seite">
       <section><h3>Schritte</h3><ol class="schritte" id="spSchritte"></ol></section>
+      <section id="spUeben"><h3>Selbst üben</h3><a class="ueben gross" id="spUebenLink" target="_blank" rel="noopener">✏️ Genau diese Aufgaben in Mathe-Duell üben</a></section>
       <section><details class="merk" id="spMerk"><summary>Merksatz zeigen</summary><p id="spMerksatz"></p></details></section>
       <section><h3>Kernidee</h3><p id="spKern"></p></section>
       <section><h3>Lernziele</h3><ul id="spLz"></ul></section>
@@ -161,6 +189,9 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// Mathe-Duell öffnet mit ?uebung=<id>[,<id>] genau diese Übungen (siehe uebungAusLink in mathe-duell-app)
+const MATHE_DUELL = "https://guc-13.github.io/Mathe-Duell/";
+const uebenUrl = (c) => (c.uebungen && c.uebungen.length) ? MATHE_DUELL + "?uebung=" + c.uebungen.map(encodeURIComponent).join(",") : "";
 const zeit = (s) => Math.floor(s / 60) + ":" + String(Math.round(s % 60)).padStart(2, "0");
 
 let KAT = null;
@@ -226,16 +257,53 @@ function hervor(text) {
 }
 const themaSichtbar = (th) => (!zustand.klasse || th.klasse === zustand.klasse) && (!zustand.bereich || th.bereich === zustand.bereich);
 
+// Lernziele eines Teilkapitels als Liste (mit Filter «nur mit Clip» und Suche)
+function lzZeilen(t, w, themaTrifft) {
+  let zeilen = "", n = 0, mit = 0;
+  for (const z of t.lernziele) {
+    const cl = clipsZuLz.get(z.id) || [];
+    if (zustand.nurClips && !cl.length) continue;
+    if (w.length && !themaTrifft && !passt(z.text + " " + t.titel + " " + cl.map((c) => c.titel).join(" "), w)) continue;
+    n++; if (cl.length) mit++;
+    zeilen += cl.length
+      ? '<li><button class="punkt" data-clip="' + esc(cl[0].id) + '" aria-label="Clip abspielen">▶</button><div>' + hervor(z.text) +
+        '<div class="cliplinks">' + cl.map((c) => '<button data-clip="' + esc(c.id) + '">▶ ' + esc(c.titel) + " · " + zeit(c.dauer) + "</button>" +
+          (uebenUrl(c) ? '<a class="ueben" target="_blank" rel="noopener" href="' + esc(uebenUrl(c)) + '">✏️ Üben</a>' : "")).join("") + "</div></div></li>"
+      : '<li class="ohne"><span class="punkt" title="Noch kein Clip">–</span><div>' + hervor(z.text) + "</div></li>";
+  }
+  return { html: zeilen ? "<h3>" + esc(t.id) + " · " + hervor(t.titel) + '</h3><ul class="lz">' + zeilen + "</ul>" : "", n, mit };
+}
+const zahlMitClip = (th) => {
+  let n = 0, mit = 0;
+  for (const t of th.teile) for (const z of t.lernziele) { n++; if (clipsZuLz.has(z.id)) mit++; }
+  return [n, mit];
+};
+
 function zeichnen() {
   const w = worte();
+  const gew = KAT.themen.find((th) => th.id === zustand.thema && themaSichtbar(th));
+  if (!gew) zustand.thema = "";
+  const nurThema = gew && !w.length;          // Thema gewählt, keine Suche → alles auf dieses Thema beschränken
 
-  // Clips
+  // 1 · Themen-Kacheln
+  const sichtbar = KAT.themen.filter(themaSichtbar);
+  $("themaZahl").textContent = sichtbar.length + " Themen";
+  $("themenRaster").innerHTML = sichtbar.map((th) => {
+    const [n, mit] = zahlMitClip(th);
+    return '<button class="kachel" data-thema="' + th.id + '" aria-pressed="' + (th.id === zustand.thema) + '"><span class="balken ' + th.bereich + '"></span>' +
+      '<span class="t"><b>' + esc(th.titel) + '</b><span class="k">' + th.klasse + ". Klasse · Kapitel " + th.kapitel + '</span>' +
+      '<span class="k zaehler' + (mit ? " hat" : "") + '">' + mit + " von " + n + " mit Clip</span></span></button>";
+  }).join("");
+
+  // 3 · Clips
   const clips = KAT.clips.filter((c) => {
     const themen = c.lernziele.map((id) => lzInfo.get(id)).filter(Boolean);
+    if (nurThema) return themen.some((i) => i.thema === gew);
     if (!themen.some((i) => themaSichtbar(i.thema))) return false;
     const text = [c.titel, c.kernidee, c.merksatz, ...themen.map((i) => i.text + " " + i.thema.titel)].join(" ");
     return passt(text, w);
   });
+  $("clipName").textContent = nurThema ? "Clips zu «" + gew.titel + "»" : w.length ? "Clips zur Suche" : "Alle Clips";
   $("clipZahl").textContent = clips.length + " von " + KAT.clips.length;
   $("clips").innerHTML = clips.length ? clips.map((c) => {
     const th = lzInfo.get(c.lernziele[0]).thema;
@@ -243,28 +311,30 @@ function zeichnen() {
       '<span class="bild"><img loading="lazy" alt="" src="' + esc(c.poster) + "?r=" + (c.rev || 0) + '"><span class="dauer">' + zeit(c.dauer) + "</span></span>" +
       '<span class="text"><strong>' + hervor(c.titel) + "</strong>" +
       '<span class="marke ' + th.bereich + '">' + esc(th.titel) + '</span><span class="marke neutral">' + th.klasse + ". Klasse</span></span></button>";
-  }).join("") : '<p class="leer">Kein Clip passt zu dieser Auswahl.</p>';
+  }).join("") : '<p class="leer">' + (nurThema ? "Zu diesem Thema gibt es noch keinen Clip." : "Kein Clip passt zu dieser Auswahl.") + "</p>";
 
-  // Themen
+  // 2 · Lernziele: gewähltes Thema direkt, bei einer Suche alle passenden Themen, sonst ein Hinweis
+  if (nurThema) {
+    let innen = "", n = 0, mit = 0;
+    for (const t of gew.teile) { const r = lzZeilen(t, w, false); innen += r.html; n += r.n; mit += r.mit; }
+    $("lzName").textContent = gew.titel;
+    $("lzZahl").textContent = gew.klasse + ". Klasse · " + n + " Lernziele, " + mit + " mit Clip";
+    $("themen").innerHTML = '<div class="gewaehlt">' + (innen || '<p class="leer">Kein Lernziel mit Clip in diesem Thema.</p>') + "</div>" +
+      '<p><button class="knopf" id="themaWeg">✕ Anderes Thema wählen</button></p>';
+    return;
+  }
+  $("lzName").textContent = "Lernziel finden";
+  if (!w.length && !zustand.nurClips) {
+    $("lzZahl").textContent = "";
+    $("themen").innerHTML = '<p class="leer">Tippe oben auf ein Thema – dann siehst du hier seine Lernziele und unten die passenden Clips.</p>';
+    return;
+  }
   let html = "", gezeigt = 0, belegt = 0;
   for (const th of KAT.themen) {
     if (!themaSichtbar(th)) continue;
     const themaTrifft = w.length > 0 && passt(th.titel, w);
     let innen = "", n = 0, mit = 0;
-    for (const t of th.teile) {
-      let zeilen = "";
-      for (const z of t.lernziele) {
-        const cl = clipsZuLz.get(z.id) || [];
-        if (zustand.nurClips && !cl.length) continue;
-        if (w.length && !themaTrifft && !passt(z.text + " " + t.titel + " " + cl.map((c) => c.titel).join(" "), w)) continue;
-        n++; if (cl.length) mit++;
-        zeilen += cl.length
-          ? '<li><button class="punkt" data-clip="' + esc(cl[0].id) + '" aria-label="Clip abspielen">▶</button><div>' + hervor(z.text) +
-            '<div class="cliplinks">' + cl.map((c) => '<button data-clip="' + esc(c.id) + '">▶ ' + esc(c.titel) + " · " + zeit(c.dauer) + "</button>").join("") + "</div></div></li>"
-          : '<li class="ohne"><span class="punkt" title="Noch kein Clip">–</span><div>' + hervor(z.text) + "</div></li>";
-      }
-      if (zeilen) innen += "<h3>" + esc(t.id) + " · " + hervor(t.titel) + '</h3><ul class="lz">' + zeilen + "</ul>";
-    }
+    for (const t of th.teile) { const r = lzZeilen(t, w, themaTrifft); innen += r.html; n += r.n; mit += r.mit; }
     if (!n) continue;
     gezeigt += n; belegt += mit;
     const auf = offen.has(th.id) || w.length > 0 || zustand.nurClips;
@@ -279,7 +349,19 @@ function zeichnen() {
 
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-clip]");
-  if (b) oeffnen(b.dataset.clip);
+  if (b) return oeffnen(b.dataset.clip);
+  const k = e.target.closest(".kachel[data-thema]");
+  if (k) {
+    zustand.thema = zustand.thema === k.dataset.thema ? "" : k.dataset.thema;
+    if (zustand.suche) { zustand.suche = ""; $("suche").value = ""; }
+    zeichnen();
+    if (zustand.thema) $("lzTitel").scrollIntoView({ behavior: "smooth", block: "start" });
+    return;
+  }
+  if (e.target.closest("#themaWeg")) {
+    zustand.thema = ""; zeichnen();
+    $("themenRaster").querySelector(".kachel")?.focus();
+  }
 });
 $("themen").addEventListener("toggle", (e) => {
   const d = e.target.closest("details.thema");
@@ -304,6 +386,8 @@ function oeffnen(id) {
   $("spTitel").textContent = c.titel;
   $("spKern").textContent = c.kernidee;
   $("spMerksatz").textContent = c.merksatz || "";
+  $("spUeben").hidden = !uebenUrl(c);
+  $("spUebenLink").href = uebenUrl(c) || "#";
   $("spMerk").open = false;
   $("spMerk").hidden = !c.merksatz;
   $("spLz").innerHTML = c.lernziele.map((l) => lzInfo.get(l)).filter(Boolean)

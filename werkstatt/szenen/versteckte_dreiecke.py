@@ -4,6 +4,7 @@ META = {
     "id": "pythagoras-versteckte-dreiecke",
     "titel": "Diagonale und Höhe – das versteckte rechtwinklige Dreieck",
     "lernziele": ["M2K2-2a-5"],
+    "uebungen": ["m2-2a-spezial", "m2-2d-1"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "In Rechteck, Quadrat und gleichseitigem Dreieck steckt ein rechtwinkliges Dreieck. "
                 "Wer es findet und die Hypotenuse erkennt, kann Diagonale oder Höhe berechnen.",
     "merksatz": "Zuerst das rechtwinklige Dreieck suchen: Wo ist der rechte Winkel, welche Seite ist die Hypotenuse?",

@@ -4,6 +4,7 @@ META = {
     "id": "pythagoras-umkehrung",
     "titel": "Umkehrung des Pythagoras – ist das Dreieck rechtwinklig?",
     "lernziele": ["M2K2-2c-1"],
+    "uebungen": ["m2-2b-check"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Bei festen Seiten a und b hängt c vom Winkel dazwischen ab. Nur beim rechten Winkel ist c² genau "
                 "a² + b²; ist c² kleiner, ist der Winkel spitz, ist c² grösser, ist er stumpf.",
     "merksatz": "Gilt a² + b² = c² (c ist die längste Seite), dann ist das Dreieck rechtwinklig.",

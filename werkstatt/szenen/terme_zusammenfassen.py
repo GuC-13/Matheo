@@ -4,6 +4,7 @@ META = {
     "id": "terme-zusammenfassen",
     "titel": "Terme zusammenfassen – gleiche Variablen gehören zusammen",
     "lernziele": ["M1K8-8a-2"],
+    "uebungen": ["8a-1", "8a-gleichwertig"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Jede Variable steht für eine eigene Grösse. Gleichartige Summanden darf man umordnen und zählen; "
                 "verschiedene Variablen bleiben getrennt.",
     "merksatz": "Nur gleichartige Summanden zusammenfassen: 3a + 2b + 2a + b = 5a + 3b.",

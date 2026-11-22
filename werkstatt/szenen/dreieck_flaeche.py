@@ -4,6 +4,7 @@ META = {
     "id": "dreieck-flaeche-halbes-rechteck",
     "titel": "Flächeninhalt des Dreiecks – das halbe Rechteck",
     "lernziele": ["M1K7-7c-4"],
+    "uebungen": ["7c-flaeche"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Um jedes Dreieck passt ein Rechteck mit Grundseite g und Höhe h. "
                 "Die Höhe teilt es in zwei Teile, und in jedem Teil füllt das Dreieck genau die Hälfte.",
     "merksatz": "Dreieck: A = g · h : 2 (h steht senkrecht auf g).",

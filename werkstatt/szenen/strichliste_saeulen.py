@@ -4,6 +4,7 @@ META = {
     "id": "daten-strichliste-saeulendiagramm",
     "titel": "Von der Strichliste zum Säulendiagramm",
     "lernziele": ["M1K3-3a-1"],
+    "uebungen": ["3a-chart", "3a-chart-tap"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Daten werden zuerst gezählt (Strichliste), dann als Zahl in die Tabelle geschrieben. "
                 "Im Säulendiagramm wird jede Zahl zu einer Säule mit genau dieser Höhe.",
     "merksatz": "Säulendiagramm: Achsen beschriften, gleichmässige Skala, gleich breite Säulen mit Abstand.",

@@ -4,6 +4,7 @@ META = {
     "id": "brueche-multiplizieren",
     "titel": "Brüche multiplizieren – ein Anteil vom Anteil",
     "lernziele": ["M2K1-1b-4"],
+    "uebungen": ["m2-1b-mul"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "2/3 · 4/5 heisst 2/3 von 4/5. Im Quadrat entstehen 3 · 5 Felder, 2 · 4 davon sind doppelt gefärbt: "
                 "Zähler mal Zähler, Nenner mal Nenner.",
     "merksatz": "Brüche multiplizieren: Zähler mal Zähler, Nenner mal Nenner. Vorher kürzen, wenn möglich.",
