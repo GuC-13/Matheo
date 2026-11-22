@@ -2283,7 +2283,8 @@
    "id": "terme-zusammenfassen",
    "titel": "Terme zusammenfassen – gleiche Variablen gehören zusammen",
    "lernziele": [
-    "M1K8-8a-2"
+    "M1K8-8a-2",
+    "M3K6-6a-4"
    ],
    "kernidee": "Jede Variable steht für eine eigene Grösse. Gleichartige Summanden darf man umordnen und zählen; verschiedene Variablen bleiben getrennt.",
    "merksatz": "Nur gleichartige Summanden zusammenfassen: 3a + 2b + 2a + b = 5a + 3b.",
@@ -3122,7 +3123,8 @@
    "titel": "Ähnliche Figuren – mit dem Faktor rechnen",
    "lernziele": [
     "M3K2-2a-2",
-    "M3K2-2a-4"
+    "M3K2-2a-4",
+    "M3K2-2a-1"
    ],
    "kernidee": "Ähnliche Figuren haben die gleiche Form: gleiche Winkel, und alle Seiten sind mit demselben Faktor vergrössert. Den Faktor findet man an einem Seitenpaar, dann rechnet man jede Seite damit.",
    "merksatz": "Faktor k = neue Seite : alte Seite. Jede Seite mal k. Zurück: durch k.",
@@ -7006,6 +7008,366 @@
    "quelle": "werkstatt/szenen/sehne_pythagoras.py",
    "stand": "2026-11-22",
    "rev": 1795363419
+  },
+  {
+   "id": "wahrscheinlichkeit-laplace",
+   "titel": "Wahrscheinlichkeit: günstige durch mögliche Ergebnisse",
+   "lernziele": [
+    "M2K7-7a-1",
+    "M3K6-6a-10"
+   ],
+   "kernidee": "Sind alle Ergebnisse gleich wahrscheinlich, gilt: Wahrscheinlichkeit = günstige Ergebnisse durch mögliche Ergebnisse. Man kann sie als Bruch, Dezimalzahl oder in Prozent angeben.",
+   "merksatz": "P = günstige : mögliche Ergebnisse. Als Bruch, Dezimalzahl oder Prozent.",
+   "uebungen": [
+    "m2-7a-1",
+    "m2-7c-laplace",
+    "5-dice"
+   ],
+   "dauer": 27.07,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wie gross ist die Chance, mit einem Würfel eine gerade Zahl zu werfen?"
+    },
+    {
+     "t": 4.27,
+     "text": "Schritt 1: Mögliche Ergebnisse zählen: 1 bis 6, also 6."
+    },
+    {
+     "t": 7.17,
+     "text": "Schritt 2: Günstige Ergebnisse zählen: 2, 4 und 6, also 3."
+    },
+    {
+     "t": 11.07,
+     "text": "Schritt 3: Günstige durch mögliche: 3 von 6. Das ist ein Halb, 0,5 oder 50 %."
+    },
+    {
+     "t": 15.47,
+     "text": "Noch ein Beispiel: Ein Glücksrad hat 8 gleiche Felder, 3 davon rot. P(rot) = 3/8 = 37,5 %."
+    },
+    {
+     "t": 21.37,
+     "text": "Merke: Wahrscheinlichkeit = günstige durch mögliche Ergebnisse."
+    }
+   ],
+   "datei": "clips/wahrscheinlichkeit-laplace.mp4",
+   "poster": "clips/wahrscheinlichkeit-laplace.jpg",
+   "quelle": "werkstatt/szenen/laplace.py",
+   "stand": "2026-11-22",
+   "rev": 1795363674
+  },
+  {
+   "id": "baumdiagramm",
+   "titel": "Baumdiagramm – Pfade malnehmen, Pfade addieren",
+   "lernziele": [
+    "M2K7-7a-2",
+    "M2K7-7a-3"
+   ],
+   "kernidee": "Bei mehrstufigen Zufallsversuchen zeichnet man einen Baum. Entlang eines Pfades multipliziert man die Wahrscheinlichkeiten (Produktregel). Gehören mehrere Pfade zum Ereignis, addiert man sie (Summenregel). Ein Spiel ist fair, wenn alle die gleiche Gewinnchance haben.",
+   "merksatz": "Entlang eines Pfades: mal. Mehrere Pfade: plus.",
+   "uebungen": [
+    "m2-7a-mehrstufig",
+    "m2-7c-pfad"
+   ],
+   "dauer": 29.2,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Im Sack: 2 rote, 1 blaue Kugel. Wir ziehen zweimal und legen zurück."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Erster Zug. Rot mit 2/3, blau mit 1/3."
+    },
+    {
+     "t": 6.4,
+     "text": "Schritt 2: Zweiter Zug – an jedem Ast nochmals verzweigen."
+    },
+    {
+     "t": 9.3,
+     "text": "Schritt 3: Entlang eines Pfades malnehmen. Rot-rot: 2/3 mal 2/3 = 4/9."
+    },
+    {
+     "t": 15.7,
+     "text": "Gleiche Farbe heisst: rot-rot oder blau-blau. Pfade addieren: 4/9 + 1/9 = 5/9."
+    },
+    {
+     "t": 20.1,
+     "text": "Gewinnt A bei gleicher Farbe und B sonst, ist das Spiel nicht fair: 5/9 gegen 4/9."
+    },
+    {
+     "t": 23.5,
+     "text": "Merke: Entlang eines Pfades wird malgerechnet, mehrere Pfade werden addiert."
+    }
+   ],
+   "datei": "clips/baumdiagramm.mp4",
+   "poster": "clips/baumdiagramm.jpg",
+   "quelle": "werkstatt/szenen/baumdiagramm.py",
+   "stand": "2026-11-22",
+   "rev": 1795363684
+  },
+  {
+   "id": "boxplot",
+   "titel": "Einen Boxplot zeichnen – und der gleitende Durchschnitt",
+   "lernziele": [
+    "M2K7-7b-3"
+   ],
+   "kernidee": "Für einen Boxplot ordnet man die Daten und sucht fünf Werte: Minimum, unteres Quartil, Median, oberes Quartil, Maximum. Die Box enthält die mittlere Hälfte der Daten. Beim gleitenden Durchschnitt mittelt man immer einige aufeinanderfolgende Werte und rückt dann eins weiter.",
+   "merksatz": "Boxplot: Min – Q1 – Median – Q3 – Max. In der Box liegt die mittlere Hälfte.",
+   "uebungen": [
+    "m2-7b-quartil",
+    "m2-7b-median",
+    "m2-7b-gleitend"
+   ],
+   "dauer": 31.5,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "11 Kinder notieren ihre Lesezeit in Stunden, schon geordnet."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Der Median ist der Wert in der Mitte: 6."
+    },
+    {
+     "t": 6.4,
+     "text": "Schritt 2: Mitte der unteren Hälfte: Q1 = 4. Mitte der oberen: Q3 = 8."
+    },
+    {
+     "t": 10.8,
+     "text": "Schritt 3: Box von 4 bis 8, Strich beim Median, Antennen bis 2 und 10."
+    },
+    {
+     "t": 16.2,
+     "text": "In der Box liegt die mittlere Hälfte der Kinder: zwischen 4 und 8 Stunden."
+    },
+    {
+     "t": 19.1,
+     "text": "Gleitender Durchschnitt: 3 Werte mitteln, dann eins weiterrücken."
+    },
+    {
+     "t": 25.8,
+     "text": "Merke: Ein Boxplot zeigt fünf Werte. Die Box enthält die mittlere Hälfte."
+    }
+   ],
+   "datei": "clips/boxplot.mp4",
+   "poster": "clips/boxplot.jpg",
+   "quelle": "werkstatt/szenen/boxplot.py",
+   "stand": "2026-11-22",
+   "rev": 1795363695
+  },
+  {
+   "id": "zufall-simulieren",
+   "titel": "Zufall simulieren – mit dem Würfel ausprobieren",
+   "lernziele": [
+    "M2K7-7c-1"
+   ],
+   "kernidee": "Ist eine Wahrscheinlichkeit schwer zu berechnen, kann man den Zufall nachspielen: Jede Augenzahl steht für ein Ergebnis. Man wiederholt den Versuch oft und wertet aus – je öfter, desto zuverlässiger.",
+   "merksatz": "Simulieren: Zufallsgerät passend wählen, oft wiederholen, Durchschnitt bilden.",
+   "uebungen": [
+    "m2-7c-1",
+    "5-relfreq-pct"
+   ],
+   "dauer": 25.0,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "In jeder Müslipackung steckt 1 von 6 Bildern. Wie viele Packungen für alle 6?"
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Ein Würfel spielt die Packung: Die Augenzahl ist das Bild darin."
+    },
+    {
+     "t": 9.1,
+     "text": "Nach 9 Würfen sind alle 6 Bilder da. Ein einziger Versuch sagt aber noch wenig."
+    },
+    {
+     "t": 12.0,
+     "text": "Schritt 2: Den Versuch viele Male wiederholen und notieren."
+    },
+    {
+     "t": 15.9,
+     "text": "Schritt 3: Den Durchschnitt bilden: etwa 14 Packungen."
+    },
+    {
+     "t": 19.3,
+     "text": "Merke: Passendes Zufallsgerät wählen, oft wiederholen und dann auswerten."
+    }
+   ],
+   "datei": "clips/zufall-simulieren.mp4",
+   "poster": "clips/zufall-simulieren.jpg",
+   "quelle": "werkstatt/szenen/simulation.py",
+   "stand": "2026-11-22",
+   "rev": 1795363701
+  },
+  {
+   "id": "ms-kmh",
+   "titel": "m/s und km/h umrechnen – mal oder durch 3,6",
+   "lernziele": [
+    "M2K9-9a-2"
+   ],
+   "kernidee": "1 m pro Sekunde sind in einer Stunde (3600 s) 3600 m = 3,6 km. Darum: m/s mal 3,6 gibt km/h, km/h durch 3,6 gibt m/s.",
+   "merksatz": "m/s · 3,6 = km/h.  km/h : 3,6 = m/s.",
+   "uebungen": [
+    "m2-9a-einheit",
+    "m2-9a-v"
+   ],
+   "dauer": 20.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Velo fährt 1 Meter pro Sekunde. Wie viele km/h sind das?"
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: 1 Stunde hat 3600 Sekunden. Das Velo fährt also 3600 m."
+    },
+    {
+     "t": 6.9,
+     "text": "Schritt 2: 3600 m sind 3,6 km. Also: 1 m/s = 3,6 km/h."
+    },
+    {
+     "t": 10.3,
+     "text": "Schritt 3: Sprinter: 10 m/s = 36 km/h. Auto: 72 km/h = 20 m/s."
+    },
+    {
+     "t": 15.2,
+     "text": "Merke: Von m/s zu km/h mal 3,6. Zurück durch 3,6."
+    }
+   ],
+   "datei": "clips/ms-kmh.mp4",
+   "poster": "clips/ms-kmh.jpg",
+   "quelle": "werkstatt/szenen/ms_kmh.py",
+   "stand": "2026-11-22",
+   "rev": 1795363709
+  },
+  {
+   "id": "anhalteweg",
+   "titel": "Reaktionsweg, Bremsweg, Anhalteweg – mit Faustregeln",
+   "lernziele": [
+    "M2K9-9a-4"
+   ],
+   "kernidee": "Faustregeln: Reaktionsweg = (Tempo : 10) · 3. Bremsweg = (Tempo : 10)². Anhalteweg = Reaktionsweg + Bremsweg. Bei 50 km/h: 15 m + 25 m = 40 m. Doppeltes Tempo heisst vierfacher Bremsweg.",
+   "merksatz": "Reaktionsweg = (v : 10) · 3. Bremsweg = (v : 10)². Anhalteweg = beide zusammen.",
+   "uebungen": [
+    "m2-9a-anhalteweg"
+   ],
+   "dauer": 28.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Auto fährt 50 km/h. Plötzlich springt ein Ball auf die Strasse."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Bis der Fuss bremst, fährt es weiter: (50 : 10) · 3 = 15 m."
+    },
+    {
+     "t": 8.9,
+     "text": "Schritt 2: Jetzt bremst es. Bremsweg = (50 : 10)² = 5 · 5 = 25 m."
+    },
+    {
+     "t": 14.3,
+     "text": "Schritt 3: Anhalteweg = Reaktionsweg + Bremsweg = 40 m."
+    },
+    {
+     "t": 18.7,
+     "text": "Bei 100 km/h wird der Bremsweg viermal so lang: 10² = 100 m!"
+    },
+    {
+     "t": 23.1,
+     "text": "Merke: Reaktionsweg = (Tempo : 10) · 3. Bremsweg = (Tempo : 10)²."
+    }
+   ],
+   "datei": "clips/anhalteweg.mp4",
+   "poster": "clips/anhalteweg.jpg",
+   "quelle": "werkstatt/szenen/anhalteweg.py",
+   "stand": "2026-11-22",
+   "rev": 1795363717
+  },
+  {
+   "id": "steigung-prozent",
+   "titel": "Steigung in Prozent – das Steigungsdreieck",
+   "lernziele": [
+    "M2K9-9b-1",
+    "M2K9-9b-2"
+   ],
+   "kernidee": "Steigung = Höhenunterschied : waagrechte Strecke. Mal 100 gibt Prozent. 12 % heisst: auf 100 m waagrecht geht es 12 m hinauf. 100 % entspricht 45°; steilere Strecken haben über 100 %.",
+   "merksatz": "Steigung = Höhe : waagrechte Strecke · 100 %.",
+   "uebungen": [
+    "m2-9b-1",
+    "m2-9b-hoehe"
+   ],
+   "dauer": 22.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Auf dem Verkehrsschild steht 12 %. Was bedeutet das?"
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Steigungsdreieck: 100 m waagrecht, dabei 12 m hinauf."
+    },
+    {
+     "t": 8.9,
+     "text": "Schritt 2: Höhe durch waagrechte Strecke, mal 100: 12 : 100 = 0,12 = 12 %."
+    },
+    {
+     "t": 13.3,
+     "text": "Schritt 3: 100 % heisst 45°. Noch steiler ist über 100 %, z. B. 150 %."
+    },
+    {
+     "t": 16.7,
+     "text": "Merke: Steigung = Höhe durch waagrechte Strecke, mal 100 %."
+    }
+   ],
+   "datei": "clips/steigung-prozent.mp4",
+   "poster": "clips/steigung-prozent.jpg",
+   "quelle": "werkstatt/szenen/steigung.py",
+   "stand": "2026-11-22",
+   "rev": 1795363724
+  },
+  {
+   "id": "steigung-naeherung",
+   "titel": "Kleine Steigungen: Wegstrecke statt waagrechter Strecke",
+   "lernziele": [
+    "M2K9-9b-3"
+   ],
+   "kernidee": "Bei kleinen Steigungen ist die schräge Wegstrecke fast gleich lang wie die waagrechte Strecke. Man darf darum näherungsweise mit der Wegstrecke rechnen. Mit Pythagoras sieht man: Der Fehler ist winzig.",
+   "merksatz": "Kleine Steigung: Wegstrecke ≈ waagrechte Strecke.",
+   "uebungen": [
+    "m2-9b-1",
+    "m2-9b-hoehe"
+   ],
+   "dauer": 24.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Strasse ist 1000 m lang und steigt 30 m. Wie steil ist sie?"
+    },
+    {
+     "t": 6.0,
+     "text": "Schritt 1: Bei kleiner Steigung: waagrecht ist fast gleich lang wie der Weg."
+    },
+    {
+     "t": 9.9,
+     "text": "Schritt 2: Also: 30 : 1000 = 0,03 = 3 %."
+    },
+    {
+     "t": 12.8,
+     "text": "Schritt 3: Kontrolle mit Pythagoras: waagrecht 999,55 m – immer noch 3,0 %."
+    },
+    {
+     "t": 18.7,
+     "text": "Merke: Bei kleinen Steigungen darf man mit der Wegstrecke rechnen."
+    }
+   ],
+   "datei": "clips/steigung-naeherung.mp4",
+   "poster": "clips/steigung-naeherung.jpg",
+   "quelle": "werkstatt/szenen/steigung_naeherung.py",
+   "stand": "2026-11-22",
+   "rev": 1795363732
   }
  ]
 }

@@ -3,7 +3,7 @@ from matheo_stil import *
 META = {
     "id": "terme-zusammenfassen",
     "titel": "Terme zusammenfassen – gleiche Variablen gehören zusammen",
-    "lernziele": ["M1K8-8a-2"],
+    "lernziele": ["M1K8-8a-2", "M3K6-6a-4"],
     "uebungen": ["8a-1", "8a-gleichwertig"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Jede Variable steht für eine eigene Grösse. Gleichartige Summanden darf man umordnen und zählen; "
                 "verschiedene Variablen bleiben getrennt.",

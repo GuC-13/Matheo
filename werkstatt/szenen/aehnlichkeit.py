@@ -3,7 +3,7 @@ from matheo_stil import *
 META = {
     "id": "aehnlichkeit-faktor",
     "titel": "Ähnliche Figuren – mit dem Faktor rechnen",
-    "lernziele": ["M3K2-2a-2", "M3K2-2a-4"],
+    "lernziele": ["M3K2-2a-2", "M3K2-2a-4", "M3K2-2a-1"],
     "uebungen": ["m3-2a-1", "m3-2a-faktor"],
     "kernidee": "Ähnliche Figuren haben die gleiche Form: gleiche Winkel, und alle Seiten sind mit demselben Faktor "
                 "vergrössert. Den Faktor findet man an einem Seitenpaar, dann rechnet man jede Seite damit.",
