@@ -7368,6 +7368,455 @@
    "quelle": "werkstatt/szenen/steigung_naeherung.py",
    "stand": "2026-11-22",
    "rev": 1795363732
+  },
+  {
+   "id": "geradengleichung-sachverhalt",
+   "titel": "Vom Sachverhalt zur Geradengleichung y = a · x",
+   "lernziele": [
+    "M3K1-1a-1"
+   ],
+   "kernidee": "Bei einer proportionalen Zuordnung ist y immer gleich viel mal x. Dieser Faktor a ist der Preis pro Einheit und gleichzeitig die Steigung der Geraden: y = a · x. Die Gerade geht durch den Nullpunkt.",
+   "merksatz": "Proportional: y = a · x. a ist der Wert für 1 Einheit und die Steigung.",
+   "uebungen": [
+    "m3-1a-1",
+    "m3-1a-gleichung",
+    "m3-1a-graph-m"
+   ],
+   "dauer": 24.57,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "1 kg Äpfel kostet 3 Franken. Wie lautet die Gleichung für den Preis?"
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Der Preis ist immer 3-mal die Menge: y = 3 · x."
+    },
+    {
+     "t": 6.4,
+     "text": "Schritt 2: Die Punkte liegen auf einer Geraden durch den Nullpunkt."
+    },
+    {
+     "t": 12.07,
+     "text": "Schritt 3: Die 3 ist auch die Steigung: 1 nach rechts, 3 nach oben."
+    },
+    {
+     "t": 15.47,
+     "text": "Birnen für 4 Fr. pro kg: y = 4 · x. Die Gerade ist steiler."
+    },
+    {
+     "t": 18.87,
+     "text": "Merke: Proportional heisst y = a · x. a ist der Wert für 1 Einheit."
+    }
+   ],
+   "datei": "clips/geradengleichung-sachverhalt.mp4",
+   "poster": "clips/geradengleichung-sachverhalt.jpg",
+   "quelle": "werkstatt/szenen/geradengleichung_sachverhalt.py",
+   "stand": "2026-11-22",
+   "rev": 1795363904
+  },
+  {
+   "id": "linear-exponentiell",
+   "titel": "Linear oder exponentiell? Plus gleich viel oder mal gleich viel",
+   "lernziele": [
+    "M3K1-1b-1"
+   ],
+   "kernidee": "In einer Wertetabelle prüft man die Schritte: Kommt jedes Mal gleich viel dazu, ist das Wachstum linear. Wird jedes Mal mit demselben Faktor multipliziert, ist es exponentiell – es wird bald viel schneller.",
+   "merksatz": "Linear: immer + gleich viel. Exponentiell: immer · gleich viel.",
+   "uebungen": [
+    "m3-1b-wachstum",
+    "m3-1b-tabelle",
+    "m3-1b-1"
+   ],
+   "dauer": 21.0,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Zwei Pflanzen wachsen. Wir messen jede Woche die Höhe in cm."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Bei A kommen jede Woche 2 cm dazu. Immer plus 2: linear."
+    },
+    {
+     "t": 7.7,
+     "text": "Schritt 2: Bei B verdoppelt sich die Höhe. Immer mal 2: exponentiell."
+    },
+    {
+     "t": 11.9,
+     "text": "Schritt 3: Nach 10 Wochen: A ist 22 cm, B schon 2048 cm hoch!"
+    },
+    {
+     "t": 15.3,
+     "text": "Merke: Linear heisst immer plus gleich viel, exponentiell immer mal gleich viel."
+    }
+   ],
+   "datei": "clips/linear-exponentiell.mp4",
+   "poster": "clips/linear-exponentiell.jpg",
+   "quelle": "werkstatt/szenen/linear_exponentiell.py",
+   "stand": "2026-11-22",
+   "rev": 1795363917
+  },
+  {
+   "id": "wachstumsfaktor",
+   "titel": "Wachstumsfaktor und Zuwachs in Prozent",
+   "lernziele": [
+    "M3K1-1b-2",
+    "M3K1-1b-3"
+   ],
+   "kernidee": "Wächst etwas um p %, multipliziert man jedes Jahr mit dem Wachstumsfaktor 1 + p/100. 20 % Zuwachs heisst mal 1,2. Umgekehrt: Faktor 1,05 bedeutet 5 % Zuwachs, Faktor 0,9 bedeutet 10 % Abnahme.",
+   "merksatz": "p % Zuwachs → Faktor 1 + p/100. Faktor 1,2 → 20 % Zuwachs.",
+   "uebungen": [
+    "m3-1b-prozent",
+    "m3-1b-wachstum",
+    "m3-1b-tabelle"
+   ],
+   "dauer": 26.57,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Stadt hat 1000 Kaninchen. Ihre Zahl wächst jedes Jahr um 20 %."
+    },
+    {
+     "t": 2.5,
+     "text": "Schritt 1: 100 % + 20 % = 120 %. Der Wachstumsfaktor ist also 1,2."
+    },
+    {
+     "t": 6.9,
+     "text": "Schritt 2: Jedes Jahr mal 1,2: 1000, 1200, 1440, 1728 …"
+    },
+    {
+     "t": 12.8,
+     "text": "Schritt 3: In der Grafik wird jeder Balken um ein Fünftel grösser."
+    },
+    {
+     "t": 16.47,
+     "text": "Umgekehrt: Faktor 1,05 heisst 5 % Zuwachs. Faktor 0,9 heisst 10 % Abnahme."
+    },
+    {
+     "t": 20.87,
+     "text": "Merke: p % Zuwachs gibt den Faktor 1 + p/100."
+    }
+   ],
+   "datei": "clips/wachstumsfaktor.mp4",
+   "poster": "clips/wachstumsfaktor.jpg",
+   "quelle": "werkstatt/szenen/wachstumsfaktor.py",
+   "stand": "2026-11-22",
+   "rev": 1795363928
+  },
+  {
+   "id": "trendgerade",
+   "titel": "Eine Trendgerade durch eine Punktwolke legen",
+   "lernziele": [
+    "M3K1-1b-4"
+   ],
+   "kernidee": "Liegen Messpunkte ungefähr auf einer Linie, legt man von Auge eine Trendgerade hindurch: etwa gleich viele Punkte darüber wie darunter. Die Gerade geht durch den Mittelpunkt (Durchschnitt aller x, Durchschnitt aller y). Mit ihr kann man Werte schätzen.",
+   "merksatz": "Trendgerade: durch den Mittelpunkt, gleich viele Punkte darüber und darunter.",
+   "uebungen": [
+    "m3-1a-1",
+    "m3-1a-graph-m"
+   ],
+   "dauer": 23.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Sieben Kinder: Lernzeit (x, Stunden) und Punkte im Test (y)."
+    },
+    {
+     "t": 5.4,
+     "text": "Schritt 1: Den Mittelpunkt berechnen: Durchschnitt aller x und aller y."
+    },
+    {
+     "t": 10.3,
+     "text": "Schritt 2: Eine Gerade durch M legen – gleich viele Punkte darüber und darunter."
+    },
+    {
+     "t": 13.7,
+     "text": "Schritt 3: Schätzen: Wer 8 Stunden lernt, erreicht etwa 10 Punkte."
+    },
+    {
+     "t": 18.1,
+     "text": "Merke: Die Trendgerade geht durch den Mittelpunkt der Punktwolke."
+    }
+   ],
+   "datei": "clips/trendgerade.mp4",
+   "poster": "clips/trendgerade.jpg",
+   "quelle": "werkstatt/szenen/trendgerade.py",
+   "stand": "2026-11-22",
+   "rev": 1795363941
+  },
+  {
+   "id": "aehnlichkeit-flaechenfaktor",
+   "titel": "Doppelt so lang, viermal so gross – der Flächenfaktor k²",
+   "lernziele": [
+    "M3K2-2a-5"
+   ],
+   "kernidee": "Wird eine Figur mit dem Faktor k vergrössert, wird ihre Fläche mit k² vergrössert, weil Länge und Breite beide mal k gehen. k = 2 gibt die vierfache Fläche, k = 3 die neunfache. Bei Körpern wird das Volumen mit k³ vergrössert.",
+   "merksatz": "Längen mal k → Fläche mal k², Volumen mal k³.",
+   "uebungen": [
+    "m3-2b-surf",
+    "m3-2b-vol",
+    "m3-2a-faktor"
+   ],
+   "dauer": 27.2,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Quadrat wird doppelt so lang und doppelt so breit. Wie viel grösser ist die Fläche?"
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Seiten mal 2. Das grosse Quadrat ist 2 mal 2 Felder gross."
+    },
+    {
+     "t": 9.5,
+     "text": "Schritt 2: Mit Faktor 3 sind es 3 mal 3 = 9 Felder."
+    },
+    {
+     "t": 14.7,
+     "text": "Schritt 3: Länge und Breite gehen beide mal k. Darum Fläche mal k · k = k²."
+    },
+    {
+     "t": 18.1,
+     "text": "Bei Körpern kommt die Höhe dazu: Volumen mal k³. Mit k = 2 also 8-mal."
+    },
+    {
+     "t": 21.5,
+     "text": "Merke: Längen mal k, Flächen mal k², Volumen mal k³."
+    }
+   ],
+   "datei": "clips/aehnlichkeit-flaechenfaktor.mp4",
+   "poster": "clips/aehnlichkeit-flaechenfaktor.jpg",
+   "quelle": "werkstatt/szenen/flaechenfaktor.py",
+   "stand": "2026-11-22",
+   "rev": 1795363949
+  },
+  {
+   "id": "zentrische-streckung",
+   "titel": "Zentrische Streckung – vom Zentrum aus vergrössern",
+   "lernziele": [
+    "M3K2-2b-1",
+    "M3K2-2b-2",
+    "M3K2-2a-3"
+   ],
+   "kernidee": "Bei der zentrischen Streckung zieht man von einem Zentrum Z Strahlen durch jeden Eckpunkt. Der Bildpunkt liegt k-mal so weit von Z entfernt. k > 1 vergrössert, 0 < k < 1 verkleinert. Bild und Original sind ähnlich, entsprechende Seiten sind parallel.",
+   "merksatz": "Bildpunkt: k-mal so weit vom Zentrum. Bild und Original sind ähnlich.",
+   "uebungen": [
+    "m3-2a-1",
+    "m3-2a-faktor"
+   ],
+   "dauer": 25.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Dreieck soll mit dem Faktor k = 2 vom Zentrum Z aus vergrössert werden."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Von Z aus einen Strahl durch jeden Eckpunkt ziehen."
+    },
+    {
+     "t": 7.0,
+     "text": "Schritt 2: Den Abstand von Z verdoppeln. Dort liegt der Bildpunkt."
+    },
+    {
+     "t": 12.3,
+     "text": "Schritt 3: Bildpunkte verbinden. Das Bild ist ähnlich, die Seiten sind parallel."
+    },
+    {
+     "t": 16.7,
+     "text": "k grösser als 1 vergrössert, k zwischen 0 und 1 verkleinert. k = 0,5 halbiert."
+    },
+    {
+     "t": 20.1,
+     "text": "Merke: Jeder Bildpunkt liegt k-mal so weit vom Zentrum wie der Originalpunkt."
+    }
+   ],
+   "datei": "clips/zentrische-streckung.mp4",
+   "poster": "clips/zentrische-streckung.jpg",
+   "quelle": "werkstatt/szenen/zentrische_streckung.py",
+   "stand": "2026-11-22",
+   "rev": 1795363957
+  },
+  {
+   "id": "dritte-potenz-wurzel",
+   "titel": "Dritte Potenz und dritte Wurzel beim Würfel",
+   "lernziele": [
+    "M3K3-3a-1",
+    "M3K3-3a-2"
+   ],
+   "kernidee": "Das Volumen eines Würfels ist a · a · a = a³. Kennt man das Volumen, findet man die Kante mit der dritten Wurzel: a = ∛V. Die dritte Wurzel macht die dritte Potenz rückgängig.",
+   "merksatz": "V = a³ und a = ∛V. Die dritte Wurzel macht hoch 3 rückgängig.",
+   "uebungen": [
+    "m3-3a-kubik",
+    "m3-5d-formel"
+   ],
+   "dauer": 25.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Würfel hat die Kante 3 cm. Wie gross ist sein Volumen?"
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Länge mal Breite mal Höhe: 3 · 3 · 3 = 3³ = 27 cm³."
+    },
+    {
+     "t": 8.9,
+     "text": "Schritt 2: Rückwärts: Ein Würfel hat 64 cm³. Welche Zahl hoch 3 gibt 64?"
+    },
+    {
+     "t": 11.8,
+     "text": "Schritt 3: Die dritte Wurzel: 4 · 4 · 4 = 64, also a = 4 cm."
+    },
+    {
+     "t": 15.2,
+     "text": "Auch Formeln mit hoch 3 löst man so auf: zuerst a³ allein, dann dritte Wurzel."
+    },
+    {
+     "t": 20.1,
+     "text": "Merke: Die dritte Wurzel macht hoch 3 rückgängig."
+    }
+   ],
+   "datei": "clips/dritte-potenz-wurzel.mp4",
+   "poster": "clips/dritte-potenz-wurzel.jpg",
+   "quelle": "werkstatt/szenen/dritte_potenz.py",
+   "stand": "2026-11-22",
+   "rev": 1795363964
+  },
+  {
+   "id": "wissenschaftliche-schreibweise",
+   "titel": "Wissenschaftliche Schreibweise für riesige und winzige Zahlen",
+   "lernziele": [
+    "M3K3-3a-3",
+    "M3K3-3a-4"
+   ],
+   "kernidee": "Man schreibt eine Zahl als Zahl zwischen 1 und 10 mal eine Zehnerpotenz. Die Hochzahl zählt, um wie viele Stellen das Komma wandert: nach links positiv, nach rechts negativ. Zum Ordnen vergleicht man zuerst die Hochzahlen.",
+   "merksatz": "Zahl zwischen 1 und 10 mal 10 hoch n. Grössere Hochzahl = grössere Zahl.",
+   "uebungen": [
+    "m3-3a-sci",
+    "m3-3a-negexp",
+    "m3-3a-negexp-mc"
+   ],
+   "dauer": 24.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Die Sonne ist 150 000 000 km entfernt. Das sind viele Nullen!"
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Das Komma nach links schieben, bis eine Zahl zwischen 1 und 10 bleibt: 1,5."
+    },
+    {
+     "t": 6.4,
+     "text": "Schritt 2: Das Komma ist 8 Stellen gewandert. Also mal 10 hoch 8."
+    },
+    {
+     "t": 9.8,
+     "text": "Schritt 3: Winzige Zahlen: Komma nach rechts, die Hochzahl wird negativ."
+    },
+    {
+     "t": 14.2,
+     "text": "Ordnen: Zuerst die Hochzahlen vergleichen. 9 · 10³ < 2 · 10⁴ < 1,5 · 10⁸."
+    },
+    {
+     "t": 19.1,
+     "text": "Merke: Zahl zwischen 1 und 10 mal 10 hoch n. Die Hochzahl zählt die Stellen."
+    }
+   ],
+   "datei": "clips/wissenschaftliche-schreibweise.mp4",
+   "poster": "clips/wissenschaftliche-schreibweise.jpg",
+   "quelle": "werkstatt/szenen/wissenschaftlich.py",
+   "stand": "2026-11-22",
+   "rev": 1795363972
+  },
+  {
+   "id": "trinom-faktorisieren",
+   "titel": "Trinome faktorisieren – zwei Zahlen suchen",
+   "lernziele": [
+    "M3K3-3b-3"
+   ],
+   "kernidee": "Bei x² + bx + c sucht man zwei Zahlen, deren Produkt c und deren Summe b ist. Dann gilt x² + bx + c = (x + p)(x + q). Beispiel: x² + 7x + 12 = (x + 3)(x + 4), weil 3 · 4 = 12 und 3 + 4 = 7.",
+   "merksatz": "x² + bx + c: Zwei Zahlen mit Produkt c und Summe b.",
+   "uebungen": [
+    "m3-3b-3",
+    "m3-3b-4",
+    "m3-3b-2"
+   ],
+   "dauer": 22.7,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wir wollen x² + 7x + 12 als Produkt von zwei Klammern schreiben."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Gesucht sind zwei Zahlen: mal gibt 12, plus gibt 7."
+    },
+    {
+     "t": 7.9,
+     "text": "Schritt 2: Teilerpaare von 12 probieren: 1 und 12, 2 und 6, 3 und 4. 3 + 4 = 7!"
+    },
+    {
+     "t": 12.6,
+     "text": "Schritt 3: Die Zahlen kommen in die Klammern: (x + 3)(x + 4)."
+    },
+    {
+     "t": 17.0,
+     "text": "Merke: Zwei Zahlen suchen – ihr Produkt ist c, ihre Summe ist b."
+    }
+   ],
+   "datei": "clips/trinom-faktorisieren.mp4",
+   "poster": "clips/trinom-faktorisieren.jpg",
+   "quelle": "werkstatt/szenen/trinom_faktorisieren.py",
+   "stand": "2026-11-22",
+   "rev": 1795363981
+  },
+  {
+   "id": "bruchterm-kuerzen",
+   "titel": "Bruchterme kürzen – erst faktorisieren",
+   "lernziele": [
+    "M3K3-3b-4"
+   ],
+   "kernidee": "Kürzen darf man nur Faktoren, nie einzelne Summanden. Darum zerlegt man Zähler und Nenner zuerst in Produkte (ausklammern, binomische Formel). Dann streicht man gleiche Faktoren oben und unten.",
+   "merksatz": "Aus Summen kürzen nur die Dummen: zuerst faktorisieren, dann kürzen.",
+   "uebungen": [
+    "m3-3b-3",
+    "m3-3b-4"
+   ],
+   "dauer": 24.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wie kann man diesen Bruch vereinfachen?"
+    },
+    {
+     "t": 3.5,
+     "text": "Achtung: x oder 9 einfach wegstreichen ist falsch! Das sind Summanden."
+    },
+    {
+     "t": 6.9,
+     "text": "Schritt 1: Zähler mit der 3. binomischen Formel zerlegen: (x + 3)(x − 3)."
+    },
+    {
+     "t": 10.8,
+     "text": "Schritt 2: Im Nenner 2 ausklammern: 2(x + 3)."
+    },
+    {
+     "t": 14.7,
+     "text": "Schritt 3: Jetzt ist (x + 3) oben und unten ein Faktor. Wegkürzen!"
+    },
+    {
+     "t": 19.1,
+     "text": "Merke: Zuerst Zähler und Nenner faktorisieren, dann gleiche Faktoren kürzen."
+    }
+   ],
+   "datei": "clips/bruchterm-kuerzen.mp4",
+   "poster": "clips/bruchterm-kuerzen.jpg",
+   "quelle": "werkstatt/szenen/bruchterm_kuerzen.py",
+   "stand": "2026-11-22",
+   "rev": 1795363989
   }
  ]
 }
