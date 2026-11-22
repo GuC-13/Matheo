@@ -3,7 +3,7 @@ from matheo_stil import *
 META = {
     "id": "formel-umstellen",
     "titel": "Formel umstellen – die gesuchte Grösse allein",
-    "lernziele": ["M3K6-6a-6"],
+    "lernziele": ["M3K6-6a-6", "M1K8-8b-3", "M3K7-7a-1"],
     "uebungen": ["m3-7a-formel", "8b-formel"],
     "kernidee": "Eine Formel stellt man um wie eine Gleichung: Was mit der gesuchten Grösse gemacht wird, "
                 "macht man auf beiden Seiten rückgängig (mal → durch).",

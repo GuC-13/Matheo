@@ -5760,6 +5760,220 @@
    "quelle": "werkstatt/szenen/fahrenheit.py",
    "stand": "2026-11-22",
    "rev": 1795362807
+  },
+  {
+   "id": "rechteck-umfang-flaeche",
+   "titel": "Rechteck: Umfang und Fläche – und andere Figuren mit gleicher Fläche",
+   "lernziele": [
+    "M1K7-7a-1",
+    "M1K7-7a-4"
+   ],
+   "kernidee": "Der Umfang ist der Weg rundherum: 2 · (Länge + Breite). Die Fläche zählt die Häuschen: Länge · Breite. Andere Figuren mit gleich vielen Häuschen haben dieselbe Fläche.",
+   "merksatz": "Umfang u = 2 · (a + b). Fläche A = a · b.",
+   "uebungen": [
+    "7a-umfang",
+    "7a-flaeche",
+    "3c-rect"
+   ],
+   "dauer": 25.77,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Rechteck ist 5 cm lang und 3 cm breit."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Umfang = einmal ganz rundherum: 5 + 3 + 5 + 3."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Fläche = Anzahl Häuschen. 3 Reihen mit je 5 Häuschen von 1 cm²."
+    },
+    {
+     "t": 14.3,
+     "text": "Schritt 3: Auch eine andere Figur kann 15 cm² haben – wenn sie 15 Häuschen hat."
+    },
+    {
+     "t": 20.07,
+     "text": "Merke: Umfang = 2 mal (Länge plus Breite). Fläche = Länge mal Breite."
+    }
+   ],
+   "datei": "clips/rechteck-umfang-flaeche.mp4",
+   "poster": "clips/rechteck-umfang-flaeche.jpg",
+   "quelle": "werkstatt/szenen/rechteck.py",
+   "stand": "2026-11-22",
+   "rev": 1795362868
+  },
+  {
+   "id": "parallelogramm-konstruieren",
+   "titel": "Ein Parallelogramm konstruieren – aus a, b und α",
+   "lernziele": [
+    "M1K7-7b-1"
+   ],
+   "kernidee": "Seite a zeichnen, in A den Winkel α antragen und darauf b abmessen. Den vierten Punkt C findet man mit zwei Zirkelbögen: um B mit Radius b und um D mit Radius a.",
+   "merksatz": "a zeichnen, α antragen, b abmessen, C mit zwei Zirkelbögen finden.",
+   "uebungen": [
+    "7b-1",
+    "7b-parallelo-tap"
+   ],
+   "dauer": 27.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Gegeben sind die Seiten a und b und der Winkel α."
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Die Seite a = AB zeichnen."
+    },
+    {
+     "t": 7.9,
+     "text": "Schritt 2: In A den Winkel 60° antragen und darauf b = 2,5 cm abmessen. So entsteht D."
+    },
+    {
+     "t": 12.8,
+     "text": "Schritt 3: Zirkelbogen um B mit Radius b und um D mit Radius a. Wo sie sich kreuzen, liegt C."
+    },
+    {
+     "t": 17.7,
+     "text": "Jetzt B mit C und D mit C verbinden. Gegenüberliegende Seiten sind parallel und gleich lang."
+    },
+    {
+     "t": 22.1,
+     "text": "Merke: a zeichnen, α antragen, b abmessen, dann C mit zwei Zirkelbögen finden."
+    }
+   ],
+   "datei": "clips/parallelogramm-konstruieren.mp4",
+   "poster": "clips/parallelogramm-konstruieren.jpg",
+   "quelle": "werkstatt/szenen/parallelogramm_konstruieren.py",
+   "stand": "2026-11-22",
+   "rev": 1795362878
+  },
+  {
+   "id": "dreieckstypen",
+   "titel": "Die sieben Dreiecktypen – nach Seiten und nach Winkeln",
+   "lernziele": [
+    "M1K7-7c-2"
+   ],
+   "kernidee": "Nach den Seiten: ungleichseitig, gleichschenklig, gleichseitig. Nach dem grössten Winkel: spitz-, recht- oder stumpfwinklig. Kombiniert gibt es 7 Typen – ein gleichseitiges Dreieck ist immer spitzwinklig.",
+   "merksatz": "Jedes Dreieck hat zwei Namen: einen für die Seiten, einen für den grössten Winkel.",
+   "uebungen": [
+    "7c-art"
+   ],
+   "dauer": 24.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Dreiecke bekommen zwei Namen. Oben stehen die Namen für die Seiten."
+    },
+    {
+     "t": 4.0,
+     "text": "Links stehen die Namen für den grössten Winkel: spitz, recht oder stumpf."
+    },
+    {
+     "t": 7.4,
+     "text": "Schritt 1: Ungleichseitige Dreiecke gibt es in allen drei Winkel-Arten."
+    },
+    {
+     "t": 11.1,
+     "text": "Schritt 2: Gleichschenklige auch – zwei Seiten sind gleich lang."
+    },
+    {
+     "t": 14.8,
+     "text": "Schritt 3: Gleichseitige haben drei 60°-Winkel. Sie sind immer spitzwinklig."
+    },
+    {
+     "t": 19.2,
+     "text": "Merke: Jedes Dreieck hat zwei Namen. So gibt es genau 7 Dreiecktypen."
+    }
+   ],
+   "datei": "clips/dreieckstypen.mp4",
+   "poster": "clips/dreieckstypen.jpg",
+   "quelle": "werkstatt/szenen/dreieckstypen.py",
+   "stand": "2026-11-22",
+   "rev": 1795362884
+  },
+  {
+   "id": "hoehen-dreieck",
+   "titel": "Die Höhen eines Dreiecks – senkrecht zur Gegenseite",
+   "lernziele": [
+    "M1K7-7c-3"
+   ],
+   "kernidee": "Eine Höhe geht von einer Ecke senkrecht auf die gegenüberliegende Seite. Jedes Dreieck hat drei Höhen; sie schneiden sich im Höhenschnittpunkt H. Bei stumpfwinkligen Dreiecken liegt H aussen.",
+   "merksatz": "Höhe = von der Ecke senkrecht auf die Gegenseite. Drei Höhen treffen sich in H.",
+   "uebungen": [
+    "7c-hoehe"
+   ],
+   "dauer": 26.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Höhe startet in einer Ecke und geht senkrecht auf die gegenüberliegende Seite."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Von C senkrecht hinunter auf die Seite c. Das Geodreieck hilft!"
+    },
+    {
+     "t": 7.9,
+     "text": "Schritt 2: Genauso von A auf die Seite a und von B auf die Seite b."
+    },
+    {
+     "t": 12.3,
+     "text": "Schritt 3: Alle drei Höhen treffen sich in einem Punkt: dem Höhenschnittpunkt H."
+    },
+    {
+     "t": 16.7,
+     "text": "Bei stumpfwinkligen Dreiecken liegt H ausserhalb – dann die Seiten verlängern."
+    },
+    {
+     "t": 20.6,
+     "text": "Merke: Eine Höhe geht von der Ecke senkrecht auf die Gegenseite. Alle drei treffen sich in H."
+    }
+   ],
+   "datei": "clips/hoehen-dreieck.mp4",
+   "poster": "clips/hoehen-dreieck.jpg",
+   "quelle": "werkstatt/szenen/hoehen_dreieck.py",
+   "stand": "2026-11-22",
+   "rev": 1795362892
+  },
+  {
+   "id": "schwerpunkt-dreieck",
+   "titel": "Der Schwerpunkt eines Dreiecks – Schwerlinien und 2 : 1",
+   "lernziele": [
+    "M1K7-7c-5"
+   ],
+   "kernidee": "Eine Schwerlinie verbindet eine Ecke mit der Mitte der Gegenseite. Die drei Schwerlinien schneiden sich im Schwerpunkt S. S teilt jede Schwerlinie im Verhältnis 2 : 1 – das längere Stück liegt bei der Ecke.",
+   "merksatz": "Schwerlinie: Ecke → Mitte der Gegenseite. S teilt sie 2 : 1.",
+   "uebungen": [],
+   "dauer": 24.6,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Auf welchem Punkt könnte man das Dreieck auf einer Bleistiftspitze balancieren?"
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Die Mitte jeder Seite bestimmen."
+    },
+    {
+     "t": 6.9,
+     "text": "Schritt 2: Jede Ecke mit der Mitte der Gegenseite verbinden. Das sind die Schwerlinien."
+    },
+    {
+     "t": 13.0,
+     "text": "Schritt 3: S teilt jede Schwerlinie im Verhältnis 2 : 1. Das lange Stück liegt bei der Ecke."
+    },
+    {
+     "t": 18.9,
+     "text": "Merke: Schwerlinien gehen von der Ecke zur Seitenmitte. Der Schwerpunkt S teilt sie 2 : 1."
+    }
+   ],
+   "datei": "clips/schwerpunkt-dreieck.mp4",
+   "poster": "clips/schwerpunkt-dreieck.jpg",
+   "quelle": "werkstatt/szenen/schwerpunkt.py",
+   "stand": "2026-11-22",
+   "rev": 1795362901
   }
  ]
 }
