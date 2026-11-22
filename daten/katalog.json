@@ -3482,6 +3482,949 @@
    "quelle": "werkstatt/szenen/koerper_euler.py",
    "stand": "2026-11-22",
    "rev": 1795360243
+  },
+  {
+   "id": "mittelsenkrechte-konstruieren",
+   "titel": "Mittelsenkrechte – mit Zirkel und Lineal",
+   "lernziele": [
+    "M1K1-1c-2"
+   ],
+   "kernidee": "Um A und B je zwei gleich grosse Bögen schlagen (Zirkel mehr als halb so weit offen wie AB). Die Gerade durch die beiden Schnittpunkte ist die Mittelsenkrechte. Jeder Punkt darauf ist von A und B gleich weit weg.",
+   "merksatz": "Zwei gleich grosse Bögen um A und um B schlagen, die Schnittpunkte verbinden.",
+   "uebungen": [
+    "1c-konstruktion"
+   ],
+   "dauer": 35.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wir suchen die Linie, die die Strecke AB genau in der Mitte senkrecht schneidet."
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Zirkel in A einstechen, mehr als halb so weit wie AB öffnen. Bogen oben und unten."
+    },
+    {
+     "t": 10.4,
+     "text": "Schritt 2: Zirkel gleich weit offen lassen. In B einstechen und auch zwei Bögen zeichnen."
+    },
+    {
+     "t": 17.3,
+     "text": "Schritt 3: Die zwei Kreuzungspunkte mit dem Lineal verbinden. Das ist die Mittelsenkrechte."
+    },
+    {
+     "t": 23.2,
+     "text": "Jeder Punkt auf dieser Linie ist von A und von B gleich weit weg."
+    },
+    {
+     "t": 30.6,
+     "text": "Merke: Zwei gleich grosse Bögen um A und um B schlagen, die Kreuzungspunkte verbinden."
+    }
+   ],
+   "datei": "clips/mittelsenkrechte-konstruieren.mp4",
+   "poster": "clips/mittelsenkrechte-konstruieren.jpg",
+   "quelle": "werkstatt/szenen/mittelsenkrechte.py",
+   "stand": "2026-11-22",
+   "rev": 1795361356
+  },
+  {
+   "id": "winkelhalbierende-konstruieren",
+   "titel": "Winkelhalbierende – mit Zirkel und Lineal",
+   "lernziele": [
+    "M1K1-1c-3"
+   ],
+   "kernidee": "Bogen um den Scheitel schneidet beide Schenkel. Um diese zwei Punkte gleich grosse Bögen schlagen. Die Gerade vom Scheitel durch den Kreuzungspunkt teilt den Winkel in zwei gleiche Hälften.",
+   "merksatz": "Bogen um S, dann zwei gleiche Bögen um die Schnittpunkte. Scheitel mit dem Kreuzungspunkt verbinden.",
+   "uebungen": [
+    "1c-konstruktion"
+   ],
+   "dauer": 30.6,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Dieser Winkel hat 64°. Wir wollen ihn genau in zwei gleiche Hälften teilen."
+    },
+    {
+     "t": 5.5,
+     "text": "Schritt 1: Zirkel im Scheitel S einstechen. Ein Bogen schneidet beide Schenkel."
+    },
+    {
+     "t": 11.2,
+     "text": "Schritt 2: In beiden Schnittpunkten einstechen. Zwei gleich grosse Bögen, die sich kreuzen."
+    },
+    {
+     "t": 16.6,
+     "text": "Schritt 3: Den Scheitel S mit dem Kreuzungspunkt verbinden. Fertig!"
+    },
+    {
+     "t": 20.0,
+     "text": "Jetzt sind beide Hälften gleich gross: 64° : 2 = 32°."
+    },
+    {
+     "t": 25.9,
+     "text": "Merke: Bogen um S, dann zwei gleiche Bögen. S mit dem Kreuzungspunkt verbinden."
+    }
+   ],
+   "datei": "clips/winkelhalbierende-konstruieren.mp4",
+   "poster": "clips/winkelhalbierende-konstruieren.jpg",
+   "quelle": "werkstatt/szenen/winkelhalbierende.py",
+   "stand": "2026-11-22",
+   "rev": 1795361364
+  },
+  {
+   "id": "punktspiegelung",
+   "titel": "Punktspiegelung – durch das Zentrum auf die andere Seite",
+   "lernziele": [
+    "M1K1-1d-1"
+   ],
+   "kernidee": "Jeden Punkt mit dem Zentrum Z verbinden und die Strecke hinter Z gleich lang verlängern. Die Bildfigur ist um 180° um Z gedreht.",
+   "merksatz": "Jeder Punkt geht durch Z hindurch gleich weit auf die andere Seite. AZ = ZA'.",
+   "uebungen": [
+    "1d-1",
+    "1d-spiegelzentrum"
+   ],
+   "dauer": 33.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Wir spiegeln das Dreieck am Punkt Z. Z heisst Spiegelzentrum."
+    },
+    {
+     "t": 5.5,
+     "text": "Schritt 1: Von A eine gerade Linie durch Z ziehen – und hinter Z weiter."
+    },
+    {
+     "t": 8.7,
+     "text": "Schritt 2: Hinter Z gleich weit abmessen wie von A bis Z. Dort liegt A'."
+    },
+    {
+     "t": 15.1,
+     "text": "Schritt 3: Genauso mit B und mit C. So entstehen B' und C'."
+    },
+    {
+     "t": 19.8,
+     "text": "Bildpunkte verbinden. Das Bild steht auf dem Kopf: eine halbe Drehung um Z."
+    },
+    {
+     "t": 27.7,
+     "text": "Merke: Jeder Punkt geht durch Z hindurch gleich weit auf die andere Seite."
+    }
+   ],
+   "datei": "clips/punktspiegelung.mp4",
+   "poster": "clips/punktspiegelung.jpg",
+   "quelle": "werkstatt/szenen/punktspiegelung.py",
+   "stand": "2026-11-22",
+   "rev": 1795361375
+  },
+  {
+   "id": "kugel-oberflaeche-vier-kreise",
+   "titel": "Oberfläche der Kugel – vier Kreise Schale",
+   "lernziele": [
+    "M3K5-5a-5"
+   ],
+   "kernidee": "Die Schale einer Kugel reicht genau für vier Kreise mit dem gleichen Radius. Darum ist die Oberfläche 4 · r · r · π.",
+   "merksatz": "O Kugel = 4 · r · r · π = 4πr²",
+   "uebungen": [
+    "m3-5a-kugel-ober",
+    "m2-8-kugel-surf"
+   ],
+   "dauer": 33.0,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Orange ist eine Kugel. Ihre Schale ist die Oberfläche der Kugel."
+    },
+    {
+     "t": 5.5,
+     "text": "Ein Kreis mit dem gleichen Radius r hat die Fläche r · r · Pi."
+    },
+    {
+     "t": 10.4,
+     "text": "Wir schälen die Orange. Mit der Schale füllen wir genau 4 solche Kreise."
+    },
+    {
+     "t": 18.0,
+     "text": "Also ist die Oberfläche 4-mal so gross wie ein Kreis: 4 · r · r · Pi."
+    },
+    {
+     "t": 21.9,
+     "text": "Beispiel: r = 5 cm. Dann ist O = 4 · 5 · 5 · Pi, also etwa 314 cm²."
+    },
+    {
+     "t": 28.3,
+     "text": "Merke: Die Kugelschale reicht für 4 Kreise mit dem gleichen Radius."
+    }
+   ],
+   "datei": "clips/kugel-oberflaeche-vier-kreise.mp4",
+   "poster": "clips/kugel-oberflaeche-vier-kreise.jpg",
+   "quelle": "werkstatt/szenen/kugel_oberflaeche.py",
+   "stand": "2026-11-22",
+   "rev": 1795361384
+  },
+  {
+   "id": "dichte-masse-volumen",
+   "titel": "Dichte – wie schwer ist 1 cm³?",
+   "lernziele": [
+    "M3K5-5d-3"
+   ],
+   "kernidee": "Die Dichte sagt, wie viele Gramm 1 cm³ eines Stoffes wiegt. Masse = Dichte · Volumen; rückwärts Volumen = Masse : Dichte und Dichte = Masse : Volumen.",
+   "merksatz": "Masse = Dichte · Volumen (m = ρ · V)",
+   "uebungen": [
+    "m3-5d-dichte"
+   ],
+   "dauer": 31.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Zwei gleich grosse Würfel: einer aus Holz, einer aus Eisen. Welcher ist schwerer?"
+    },
+    {
+     "t": 4.5,
+     "text": "Je 1 cm³: Holz wiegt etwa 0.5 g, Eisen 7.9 g. Das ist die Dichte."
+    },
+    {
+     "t": 10.4,
+     "text": "Schritt 1: Ein Eisenstück hat 10 cm³. Jeder cm³ wiegt 7.9 g."
+    },
+    {
+     "t": 15.3,
+     "text": "Schritt 2: Masse = Dichte · Volumen. 7.9 · 10 = 79 g."
+    },
+    {
+     "t": 20.2,
+     "text": "Rückwärts: Ein Eisenstück wiegt 158 g. Volumen = 158 : 7.9 = 20 cm³."
+    },
+    {
+     "t": 25.6,
+     "text": "Merke: Masse = Dichte mal Volumen. Rückwärts rechnet man mit «durch»."
+    }
+   ],
+   "datei": "clips/dichte-masse-volumen.mp4",
+   "poster": "clips/dichte-masse-volumen.jpg",
+   "quelle": "werkstatt/szenen/dichte.py",
+   "stand": "2026-11-22",
+   "rev": 1795361394
+  },
+  {
+   "id": "flaeche-zerlegen-ergaenzen",
+   "titel": "Zusammengesetzte Figuren – zerlegen oder ergänzen",
+   "lernziele": [
+    "M1K7-7a-2",
+    "M1K7-7a-3"
+   ],
+   "kernidee": "Eine zusammengesetzte Figur in Rechtecke zerlegen und die Flächen addieren – oder zu einem grossen Rechteck ergänzen und das zu viele Stück abziehen. Beide Wege geben dasselbe.",
+   "merksatz": "Zerlegen: Teilflächen zusammenzählen. Ergänzen: grosses Rechteck minus Ergänzung.",
+   "uebungen": [
+    "7a-zusammen",
+    "7a-flaeche"
+   ],
+   "dauer": 30.7,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Diese Figur ist kein Rechteck. Wie gross ist ihre Fläche?"
+    },
+    {
+     "t": 5.5,
+     "text": "Weg 1 – Zerlegen: Wir schneiden die Figur in zwei Rechtecke."
+    },
+    {
+     "t": 9.8,
+     "text": "Beide Rechtecke ausrechnen und zusammenzählen: 12 + 6 = 18 cm²."
+    },
+    {
+     "t": 15.7,
+     "text": "Weg 2 – Ergänzen: Wir machen aus der Figur ein grosses Rechteck."
+    },
+    {
+     "t": 20.1,
+     "text": "Grosses Rechteck 6 · 4 = 24. Das rote Stück ist zu viel: 24 − 6 = 18 cm²."
+    },
+    {
+     "t": 26.0,
+     "text": "Merke: Zerlegen und zusammenzählen – oder ergänzen und abziehen. Beides gibt 18 cm²."
+    }
+   ],
+   "datei": "clips/flaeche-zerlegen-ergaenzen.mp4",
+   "poster": "clips/flaeche-zerlegen-ergaenzen.jpg",
+   "quelle": "werkstatt/szenen/zerlegen_ergaenzen.py",
+   "stand": "2026-11-22",
+   "rev": 1795361405
+  },
+  {
+   "id": "winkelsumme-dreieck",
+   "titel": "Winkelsumme im Dreieck – immer 180°",
+   "lernziele": [
+    "M1K7-7c-1"
+   ],
+   "kernidee": "Schneidet man die drei Ecken eines Dreiecks ab und legt sie an einem Punkt nebeneinander, ergeben sie eine gerade Linie – einen gestreckten Winkel von 180°.",
+   "merksatz": "α + β + γ = 180°",
+   "uebungen": [
+    "7c-1",
+    "bw-winkel-2"
+   ],
+   "dauer": 30.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Jedes Dreieck hat drei Winkel: einen bei A, einen bei B und einen bei C."
+    },
+    {
+     "t": 5.5,
+     "text": "Schritt 1: Wir schneiden die drei Ecken ab – wie bei einem Papierdreieck."
+    },
+    {
+     "t": 8.4,
+     "text": "Schritt 2: Wir legen die drei Ecken an einem Punkt nebeneinander."
+    },
+    {
+     "t": 14.8,
+     "text": "Zusammen bilden sie eine gerade Linie. Das ist ein gestreckter Winkel: 180°."
+    },
+    {
+     "t": 19.7,
+     "text": "Hier: 60° + 50° + 70° = 180°. Das klappt bei jedem Dreieck."
+    },
+    {
+     "t": 24.6,
+     "text": "Merke: Die drei Winkel im Dreieck geben zusammen immer 180°."
+    }
+   ],
+   "datei": "clips/winkelsumme-dreieck.mp4",
+   "poster": "clips/winkelsumme-dreieck.jpg",
+   "quelle": "werkstatt/szenen/winkelsumme_dreieck.py",
+   "stand": "2026-11-22",
+   "rev": 1795361416
+  },
+  {
+   "id": "parallelogramm-flaeche",
+   "titel": "Fläche des Parallelogramms – Grundseite mal Höhe",
+   "lernziele": [
+    "M1K7-7b-2"
+   ],
+   "kernidee": "Schneidet man beim Parallelogramm ein Dreieck ab und setzt es auf der anderen Seite an, entsteht ein Rechteck mit gleicher Grundseite und gleicher Höhe.",
+   "merksatz": "A = g · h (Grundseite mal Höhe, die Höhe steht senkrecht auf g)",
+   "uebungen": [],
+   "dauer": 26.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Parallelogramm: Die Grundseite g ist 5 cm lang. Es ist schief."
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Die Höhe h einzeichnen. Sie steht senkrecht auf der Grundseite: 3 cm."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Das Dreieck links abschneiden und nach rechts schieben."
+    },
+    {
+     "t": 13.3,
+     "text": "Jetzt ist es ein Rechteck – gleich gross wie vorher, mit gleichem g und h."
+    },
+    {
+     "t": 17.2,
+     "text": "Fläche = Grundseite mal Höhe: 5 · 3 = 15 cm²."
+    },
+    {
+     "t": 22.1,
+     "text": "Merke: Beim Parallelogramm rechnest du g · h – mit der senkrechten Höhe, nicht der schiefen Seite."
+    }
+   ],
+   "datei": "clips/parallelogramm-flaeche.mp4",
+   "poster": "clips/parallelogramm-flaeche.jpg",
+   "quelle": "werkstatt/szenen/parallelogramm_flaeche.py",
+   "stand": "2026-11-22",
+   "rev": 1795361424
+  },
+  {
+   "id": "prisma-oberflaeche-netz",
+   "titel": "Oberfläche des Prismas – mit dem Netz",
+   "lernziele": [
+    "M2K4-4b-2",
+    "M2K4-4b-3"
+   ],
+   "kernidee": "Im Netz sieht man: Der Mantel ist ein Rechteck aus Umfang der Grundfläche mal Höhe. Dazu kommen Grund- und Deckfläche.",
+   "merksatz": "M = Umfang · h, O = 2 · G + M",
+   "uebungen": [
+    "m2-4b-1",
+    "m2-4b-dreieck"
+   ],
+   "dauer": 28.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Prisma mit einem Dreieck als Grundfläche. Wir klappen es auf: das Netz."
+    },
+    {
+     "t": 6.0,
+     "text": "Schritt 1: Die 3 Rechtecke liegen nebeneinander. Zusammen sind sie der Mantel."
+    },
+    {
+     "t": 9.9,
+     "text": "Der Mantel ist so lang wie der Umfang des Dreiecks: (3 + 4 + 5) · 5 = 60 cm²."
+    },
+    {
+     "t": 13.8,
+     "text": "Schritt 2: Oben und unten je ein Dreieck. Jedes hat 3 · 4 : 2 = 6 cm²."
+    },
+    {
+     "t": 18.7,
+     "text": "Schritt 3: Alles zusammenzählen: 60 + 6 + 6 = 72 cm². Das ist die Oberfläche."
+    },
+    {
+     "t": 22.6,
+     "text": "Merke: Oberfläche = 2 · Grundfläche + Mantel. Mantel = Umfang · Höhe."
+    }
+   ],
+   "datei": "clips/prisma-oberflaeche-netz.mp4",
+   "poster": "clips/prisma-oberflaeche-netz.jpg",
+   "quelle": "werkstatt/szenen/prisma_oberflaeche.py",
+   "stand": "2026-11-22",
+   "rev": 1795361434
+  },
+  {
+   "id": "pyramide-volumen-drittel",
+   "titel": "Volumen der Pyramide – ein Drittel vom Prisma",
+   "lernziele": [
+    "M2K4-4c-3"
+   ],
+   "kernidee": "Eine Pyramide passt genau 3-mal in das Prisma mit gleicher Grundfläche und gleicher Höhe. Darum ist ihr Volumen G · h : 3.",
+   "merksatz": "V Pyramide = G · h : 3",
+   "uebungen": [
+    "m2-4c-1",
+    "m2-4c-fehlend"
+   ],
+   "dauer": 32.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Pyramide und ein Prisma: gleiche Grundfläche, gleich hoch."
+    },
+    {
+     "t": 5.5,
+     "text": "Wir füllen die Pyramide mit Sand und schütten ihn ins Prisma."
+    },
+    {
+     "t": 9.9,
+     "text": "Noch einmal … und noch einmal. Jetzt ist das Prisma genau voll."
+    },
+    {
+     "t": 16.3,
+     "text": "Die Pyramide passt 3-mal ins Prisma. Sie ist also ein Drittel davon."
+    },
+    {
+     "t": 21.2,
+     "text": "Prisma: Grundfläche mal Höhe. Für die Pyramide am Schluss noch durch 3 teilen."
+    },
+    {
+     "t": 25.1,
+     "text": "Beispiel: Quadrat 6 cm mal 6 cm, Höhe 5 cm. V = 36 · 5 : 3 = 60 cm³."
+    }
+   ],
+   "datei": "clips/pyramide-volumen-drittel.mp4",
+   "poster": "clips/pyramide-volumen-drittel.jpg",
+   "quelle": "werkstatt/szenen/pyramide_volumen.py",
+   "stand": "2026-11-22",
+   "rev": 1795361445
+  },
+  {
+   "id": "pyramide-oberflaeche-netz",
+   "titel": "Oberfläche der Pyramide – Quadrat und vier Dreiecke",
+   "lernziele": [
+    "M2K4-4c-4"
+   ],
+   "kernidee": "Das Netz einer quadratischen Pyramide besteht aus der Grundfläche und vier gleichen Dreiecken (Mantel). Für die Dreiecke braucht man ihre eigene Höhe, nicht die Körperhöhe.",
+   "merksatz": "O = G + M, M = 4 · (a · h_s : 2)",
+   "uebungen": [
+    "m2-4c-ober"
+   ],
+   "dauer": 31.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Pyramide mit einem Quadrat als Boden. Wir klappen sie auf: das Netz."
+    },
+    {
+     "t": 6.5,
+     "text": "Schritt 1: Der Boden ist ein Quadrat mit 6 cm Seite: 6 · 6 = 36 cm²."
+    },
+    {
+     "t": 11.4,
+     "text": "Schritt 2: Ein Dreieck hat Grundseite 6 cm und Höhe 5 cm: 6 · 5 : 2 = 15 cm²."
+    },
+    {
+     "t": 17.3,
+     "text": "Es sind 4 gleiche Dreiecke: 4 · 15 = 60 cm². Das ist der Mantel."
+    },
+    {
+     "t": 22.8,
+     "text": "Schritt 3: Boden + Mantel = 36 + 60 = 96 cm². Das ist die Oberfläche."
+    },
+    {
+     "t": 26.7,
+     "text": "Merke: Oberfläche = Grundfläche + 4 Dreiecke. Nimm die Höhe des Dreiecks!"
+    }
+   ],
+   "datei": "clips/pyramide-oberflaeche-netz.mp4",
+   "poster": "clips/pyramide-oberflaeche-netz.jpg",
+   "quelle": "werkstatt/szenen/pyramide_oberflaeche.py",
+   "stand": "2026-11-22",
+   "rev": 1795361454
+  },
+  {
+   "id": "umgekehrt-proportional",
+   "titel": "Umgekehrt proportional – mehr Pumpen, weniger Zeit",
+   "lernziele": [
+    "M2K3-3c-1",
+    "M2K3-3c-2"
+   ],
+   "kernidee": "Doppelt so viele Pumpen brauchen halb so lange. Beim umgekehrten Dreisatz rechnet man rechts das Gegenteil von links: links mal, rechts durch. Das Produkt der beiden Grössen bleibt gleich.",
+   "merksatz": "Umgekehrt proportional: links mal → rechts durch, links durch → rechts mal.",
+   "uebungen": [
+    "m2-3c-1",
+    "m2-3c-sach",
+    "m2-3a-typ"
+   ],
+   "dauer": 36.2,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "2 Pumpen füllen ein Becken in 6 Stunden. Wie lange brauchen 3 Pumpen?"
+    },
+    {
+     "t": 6.5,
+     "text": "Mehr Pumpen brauchen weniger Zeit. Das heisst umgekehrt proportional."
+    },
+    {
+     "t": 10.4,
+     "text": "Schritt 1: Zuerst für 1 Pumpe. Von 2 auf 1 heisst: durch 2."
+    },
+    {
+     "t": 15.8,
+     "text": "1 Pumpe allein braucht doppelt so lange: rechts mal 2. 6 · 2 = 12 Stunden."
+    },
+    {
+     "t": 20.7,
+     "text": "Schritt 2: Von 1 auf 3 Pumpen: mal 3. Die Zeit dafür durch 3: 12 : 3 = 4 Stunden."
+    },
+    {
+     "t": 26.6,
+     "text": "Probe: Pumpen mal Stunden gibt immer 12. Das bleibt gleich."
+    },
+    {
+     "t": 31.5,
+     "text": "Merke: Links mal – rechts durch. Links durch – rechts mal."
+    }
+   ],
+   "datei": "clips/umgekehrt-proportional.mp4",
+   "poster": "clips/umgekehrt-proportional.jpg",
+   "quelle": "werkstatt/szenen/umgekehrt_proportional.py",
+   "stand": "2026-11-22",
+   "rev": 1795361467
+  },
+  {
+   "id": "proportional-graph",
+   "titel": "Proportional – eine Gerade durch den Nullpunkt",
+   "lernziele": [
+    "M2K3-3c-3"
+   ],
+   "kernidee": "Die Wertepaare einer proportionalen Zuordnung liegen im Koordinatensystem auf einer Geraden durch den Nullpunkt. Zwischenwerte kann man am Graphen ablesen.",
+   "merksatz": "Proportional: Die Punkte liegen auf einer Geraden durch den Nullpunkt (0 | 0).",
+   "uebungen": [
+    "m2-3a-1",
+    "m2-3b-1"
+   ],
+   "dauer": 30.7,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "1 kg Äpfel kostet 3 Fr. Wir zeichnen das in ein Koordinatensystem."
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Wertepaare in eine Tabelle: 1 kg → 3 Fr., 2 kg → 6 Fr., 3 kg → 9 Fr."
+    },
+    {
+     "t": 9.0,
+     "text": "Schritt 2: Jedes Paar ist ein Punkt: nach rechts die kg, nach oben die Franken."
+    },
+    {
+     "t": 14.2,
+     "text": "Schritt 3: Die Punkte liegen auf einer Geraden. Sie geht durch 0, denn 0 kg kosten 0 Fr."
+    },
+    {
+     "t": 19.1,
+     "text": "Ablesen: 2.5 kg? Hinauf bis zur Geraden, dann nach links: 7.5 Fr."
+    },
+    {
+     "t": 25.0,
+     "text": "Merke: Proportional heisst: eine Gerade, die durch den Nullpunkt geht."
+    }
+   ],
+   "datei": "clips/proportional-graph.mp4",
+   "poster": "clips/proportional-graph.jpg",
+   "quelle": "werkstatt/szenen/proportional_graph.py",
+   "stand": "2026-11-22",
+   "rev": 1795361478
+  },
+  {
+   "id": "marchzins-tage",
+   "titel": "Marchzins – Zins für einen Teil des Jahres",
+   "lernziele": [
+    "M3K4-4a-4",
+    "M3K4-4a-5"
+   ],
+   "kernidee": "Liegt das Geld weniger als ein Jahr auf der Bank, gibt es nur einen Teil des Jahreszinses. Die Bank rechnet mit 360 Tagen pro Jahr und 30 Tagen pro Monat.",
+   "merksatz": "Marchzins = Jahreszins : 360 · Anzahl Tage",
+   "uebungen": [
+    "m3-4a-mz"
+   ],
+   "dauer": 34.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Du legst 3600 Fr. zu 2 % an – aber nur für 5 Monate. Wie viel Zins gibt es?"
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Zuerst der Zins für ein ganzes Jahr: 3600 : 100 · 2 = 72 Fr."
+    },
+    {
+     "t": 10.4,
+     "text": "Für die Bank hat jeder Monat 30 Tage, ein Jahr 360 Tage. 5 Monate = 150 Tage."
+    },
+    {
+     "t": 17.9,
+     "text": "Schritt 2: Zins für 1 Tag: 72 : 360 = 0.20 Fr."
+    },
+    {
+     "t": 22.8,
+     "text": "Schritt 3: Für 150 Tage: 0.20 · 150 = 30 Fr. Das ist der Marchzins."
+    },
+    {
+     "t": 27.7,
+     "text": "Merke: Jahreszins durch 360 gibt den Zins für 1 Tag. Dann mal die Anzahl Tage."
+    }
+   ],
+   "datei": "clips/marchzins-tage.mp4",
+   "poster": "clips/marchzins-tage.jpg",
+   "quelle": "werkstatt/szenen/marchzins.py",
+   "stand": "2026-11-22",
+   "rev": 1795361489
+  },
+  {
+   "id": "zinseszins-wachstum",
+   "titel": "Zinseszins – auch der Zins bringt Zins",
+   "lernziele": [
+    "M3K4-4a-7"
+   ],
+   "kernidee": "Bleibt der Zins auf dem Konto, bekommt man im nächsten Jahr auch Zins auf den Zins. Jedes Jahr wird das Kapital mit demselben Faktor multipliziert (5 % → mal 1.05).",
+   "merksatz": "Kapital nach n Jahren = Startkapital · 1.05ⁿ (bei 5 %)",
+   "uebungen": [
+    "m3-4a-zinseszins",
+    "m3-6a-faktor"
+   ],
+   "dauer": 36.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "1000 Fr. liegen 3 Jahre auf der Bank. Zinssatz 5 %. Der Zins bleibt auf dem Konto."
+    },
+    {
+     "t": 5.5,
+     "text": "Jahr 1: 5 % von 1000 Fr. sind 50 Fr. Neues Kapital: 1050 Fr."
+    },
+    {
+     "t": 11.4,
+     "text": "Jahr 2: Jetzt gibt es Zins auf 1050 Fr.: 52.50 Fr. Der Zins bringt selbst Zins!"
+    },
+    {
+     "t": 18.3,
+     "text": "Jahr 3: 5 % von 1102.50 Fr. sind 55.13 Fr. Neues Kapital: 1157.63 Fr."
+    },
+    {
+     "t": 25.2,
+     "text": "Schneller: Jedes Jahr mal 1.05. Also 1000 · 1.05 · 1.05 · 1.05 ≈ 1157.63 Fr."
+    },
+    {
+     "t": 30.6,
+     "text": "Merke: Mit Zinseszins wird das Kapital jedes Jahr mit dem gleichen Faktor vervielfacht."
+    }
+   ],
+   "datei": "clips/zinseszins-wachstum.mp4",
+   "poster": "clips/zinseszins-wachstum.jpg",
+   "quelle": "werkstatt/szenen/zinseszins.py",
+   "stand": "2026-11-22",
+   "rev": 1795361502
+  },
+  {
+   "id": "platonische-koerper-fuenf",
+   "titel": "Warum gibt es nur fünf platonische Körper?",
+   "lernziele": [
+    "M3K5-5b-1"
+   ],
+   "kernidee": "An jeder Ecke treffen mindestens 3 gleiche regelmässige Vielecke zusammen, und ihre Winkel müssen zusammen weniger als 360° ergeben – sonst liegt alles flach. Das klappt nur fünfmal.",
+   "merksatz": "Winkel an einer Ecke zusammen < 360°: 3, 4, 5 Dreiecke · 3 Quadrate · 3 Fünfecke → 5 Körper.",
+   "uebungen": [
+    "m3-5c-eckenwinkel",
+    "m3-5b-faces"
+   ],
+   "dauer": 32.7,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Platonische Körper: alle Flächen gleich und regelmässig, an jeder Ecke gleich viele."
+    },
+    {
+     "t": 4.5,
+     "text": "An einer Ecke treffen mindestens 3 Flächen zusammen. Es muss eine Lücke bleiben."
+    },
+    {
+     "t": 9.4,
+     "text": "Dreiecke haben 60°. 3, 4 oder 5 an einer Ecke gehen. Bei 6 ist es 360° – flach."
+    },
+    {
+     "t": 14.8,
+     "text": "Quadrate haben 90°. 3 Quadrate geben 270° – das ist der Würfel. 4 sind schon flach."
+    },
+    {
+     "t": 20.5,
+     "text": "Fünfecke haben 108°: 3 davon geben 324° – geht. Sechsecke: 3 · 120° = 360° – flach."
+    },
+    {
+     "t": 25.2,
+     "text": "Merke: Zusammen weniger als 360° – das klappt nur 5-mal. Darum gibt es 5 platonische Körper."
+    }
+   ],
+   "datei": "clips/platonische-koerper-fuenf.mp4",
+   "poster": "clips/platonische-koerper-fuenf.jpg",
+   "quelle": "werkstatt/szenen/platonische_koerper.py",
+   "stand": "2026-11-22",
+   "rev": 1795361514
+  },
+  {
+   "id": "kugel-radius-rueckwaerts",
+   "titel": "Kugel: Radius aus dem Volumen – rückwärts rechnen",
+   "lernziele": [
+    "M3K5-5a-3"
+   ],
+   "kernidee": "Die Volumenformel ist eine Kette von Rechnungen (hoch 3, mal 4, mal π, durch 3). Rückwärts kehrt man jede Rechnung um und beginnt hinten: mal 3, durch 4, durch π, dritte Wurzel.",
+   "merksatz": "V = 4 · r³ · π : 3 → rückwärts: V · 3 : 4 : π, dann die 3. Wurzel ziehen.",
+   "uebungen": [
+    "m3-5a-radius",
+    "m3-5a-kugel"
+   ],
+   "dauer": 32.6,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Ball hat ein Volumen von 113 cm³. Wie gross ist sein Radius r?"
+    },
+    {
+     "t": 5.5,
+     "text": "So rechnet man das Volumen: r hoch 3, mal 4, mal Pi, durch 3."
+    },
+    {
+     "t": 12.7,
+     "text": "Schritt 1: Rückwärts rechnen. Hinten anfangen und jede Rechnung umkehren."
+    },
+    {
+     "t": 17.1,
+     "text": "Schritt 2: 113 · 3 = 339. Dann 339 : 4 = 84.75. Dann 84.75 : Pi ≈ 27."
+    },
+    {
+     "t": 23.0,
+     "text": "Schritt 3: Welche Zahl gibt dreimal mit sich selbst mal 27? 3 · 3 · 3 = 27. Also r = 3 cm."
+    },
+    {
+     "t": 27.9,
+     "text": "Merke: Rückwärts rechnen heisst: hinten beginnen und jede Rechnung umkehren."
+    }
+   ],
+   "datei": "clips/kugel-radius-rueckwaerts.mp4",
+   "poster": "clips/kugel-radius-rueckwaerts.jpg",
+   "quelle": "werkstatt/szenen/kugel_radius.py",
+   "stand": "2026-11-22",
+   "rev": 1795361533
+  },
+  {
+   "id": "rueckwaerts-arbeiten",
+   "titel": "Rückwärts arbeiten – vom Ende zum Anfang",
+   "lernziele": [
+    "M3K6-6b-2",
+    "M3K6-6b-3"
+   ],
+   "kernidee": "Kennt man das Ende einer Geschichte und alle Schritte, rechnet man vom Ende her rückwärts: jeden Schritt in umgekehrter Reihenfolge umkehren (minus → plus, durch → mal). Am Schluss vorwärts prüfen.",
+   "merksatz": "Hinten beginnen, jeden Schritt umkehren, am Schluss vorwärts prüfen.",
+   "uebungen": [],
+   "dauer": 31.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Du hast Geld im Sparschwein. Wie viel war es am Anfang?"
+    },
+    {
+     "t": 4.0,
+     "text": "Zuerst gibst du die Hälfte aus. Dann zahlst du 4 Fr. für eine Glace. Jetzt hast du 6 Fr."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 1: Hinten anfangen. Zuletzt kam «minus 4». Umgekehrt: plus 4. 6 + 4 = 10."
+    },
+    {
+     "t": 15.3,
+     "text": "Schritt 2: Davor kam «durch 2». Umgekehrt: mal 2. 10 · 2 = 20 Fr."
+    },
+    {
+     "t": 20.2,
+     "text": "Probe vorwärts: 20 : 2 = 10 und 10 − 4 = 6. Es stimmt! Am Anfang waren es 20 Fr."
+    },
+    {
+     "t": 27.1,
+     "text": "Merke: Hinten beginnen, jeden Schritt umkehren – und am Schluss vorwärts prüfen."
+    }
+   ],
+   "datei": "clips/rueckwaerts-arbeiten.mp4",
+   "poster": "clips/rueckwaerts-arbeiten.jpg",
+   "quelle": "werkstatt/szenen/rueckwaerts_arbeiten.py",
+   "stand": "2026-11-22",
+   "rev": 1795361546
+  },
+  {
+   "id": "formel-umstellen",
+   "titel": "Formel umstellen – die gesuchte Grösse allein",
+   "lernziele": [
+    "M3K6-6a-6"
+   ],
+   "kernidee": "Eine Formel stellt man um wie eine Gleichung: Was mit der gesuchten Grösse gemacht wird, macht man auf beiden Seiten rückgängig (mal → durch).",
+   "merksatz": "A = l · b → b = A : l (auf beiden Seiten durch l teilen)",
+   "uebungen": [
+    "m3-7a-formel",
+    "8b-formel"
+   ],
+   "dauer": 28.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Fläche vom Rechteck: A = l · b. Wir suchen aber die Breite b."
+    },
+    {
+     "t": 5.5,
+     "text": "Schritt 1: Was passiert mit b? Es wird mit l malgenommen."
+    },
+    {
+     "t": 8.9,
+     "text": "Schritt 2: Das Gegenteil von «mal l» ist «durch l». Auf beiden Seiten durch l teilen."
+    },
+    {
+     "t": 13.8,
+     "text": "Rechts heben sich «mal l» und «durch l» auf. Es bleibt: b = A : l."
+    },
+    {
+     "t": 18.7,
+     "text": "Beispiel: A = 24 cm² und l = 6 cm. Dann ist b = 24 : 6 = 4 cm."
+    },
+    {
+     "t": 23.6,
+     "text": "Merke: Was mit der gesuchten Grösse passiert, machst du auf beiden Seiten rückgängig."
+    }
+   ],
+   "datei": "clips/formel-umstellen.mp4",
+   "poster": "clips/formel-umstellen.jpg",
+   "quelle": "werkstatt/szenen/formel_umstellen.py",
+   "stand": "2026-11-22",
+   "rev": 1795361557
+  },
+  {
+   "id": "pascalsches-dreieck",
+   "titel": "Das pascalsche Dreieck – jede Zahl aus zwei Zahlen",
+   "lernziele": [
+    "M3K9-9b-4"
+   ],
+   "kernidee": "Jede Zeile beginnt und endet mit 1. Jede andere Zahl ist die Summe der zwei Zahlen schräg darüber. So entsteht Zeile für Zeile das pascalsche Dreieck.",
+   "merksatz": "Rand: immer 1. Innen: Summe der zwei Zahlen schräg darüber.",
+   "uebungen": [
+    "m3-9b-binom"
+   ],
+   "dauer": 39.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Oben steht eine 1. Jede Zeile beginnt und endet mit 1."
+    },
+    {
+     "t": 6.0,
+     "text": "Schritt 1: Jede Zahl innen ist die Summe der zwei Zahlen schräg darüber: 1 + 1 = 2."
+    },
+    {
+     "t": 12.4,
+     "text": "Schritt 2: Nächste Zeile. Rand 1, innen 1 + 2 = 3 und 2 + 1 = 3."
+    },
+    {
+     "t": 18.4,
+     "text": "Und so weiter: 1 + 3 = 4, 3 + 3 = 6. Zeile für Zeile."
+    },
+    {
+     "t": 28.9,
+     "text": "Das Dreieck ist symmetrisch: Links und rechts stehen die gleichen Zahlen."
+    },
+    {
+     "t": 34.2,
+     "text": "Merke: Am Rand steht immer 1. Innen addierst du die zwei Zahlen schräg darüber."
+    }
+   ],
+   "datei": "clips/pascalsches-dreieck.mp4",
+   "poster": "clips/pascalsches-dreieck.jpg",
+   "quelle": "werkstatt/szenen/pascal_dreieck.py",
+   "stand": "2026-11-22",
+   "rev": 1795361574
+  },
+  {
+   "id": "auswahl-ohne-reihenfolge",
+   "titel": "Auswählen ohne Reihenfolge – 5 über 2",
+   "lernziele": [
+    "M3K9-9b-2"
+   ],
+   "kernidee": "Wählt man 2 aus 5 aus und die Reihenfolge spielt keine Rolle, zählt man zuerst mit Reihenfolge (5 · 4) und teilt dann durch die Anzahl Reihenfolgen jedes Paars (2). Das ist der Binomialkoeffizient «5 über 2».",
+   "merksatz": "5 über 2 = 5 · 4 : (2 · 1) = 10",
+   "uebungen": [
+    "m3-9b-binom",
+    "m2-7a-1"
+   ],
+   "dauer": 31.4,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Aus 5 Kindern A, B, C, D, E werden 2 gewählt. Wie viele Möglichkeiten gibt es?"
+    },
+    {
+     "t": 5.1,
+     "text": "Schritt 1: Für das erste Kind gibt es 5 Möglichkeiten, für das zweite noch 4: 5 · 4 = 20."
+    },
+    {
+     "t": 11.5,
+     "text": "Aber AB und BA sind dieselben 2 Kinder! Jedes Paar ist doppelt gezählt."
+    },
+    {
+     "t": 16.4,
+     "text": "Schritt 2: Darum durch 2 teilen: 20 : 2 = 10 verschiedene Paare."
+    },
+    {
+     "t": 21.3,
+     "text": "Man schreibt das so und sagt «5 über 2». Der Taschenrechner kennt es als nCr."
+    },
+    {
+     "t": 26.7,
+     "text": "Merke: Zuerst mit Reihenfolge zählen, dann durch die Anzahl Reihenfolgen teilen."
+    }
+   ],
+   "datei": "clips/auswahl-ohne-reihenfolge.mp4",
+   "poster": "clips/auswahl-ohne-reihenfolge.jpg",
+   "quelle": "werkstatt/szenen/auswahl_binom.py",
+   "stand": "2026-11-22",
+   "rev": 1795361587
   }
  ]
 }
