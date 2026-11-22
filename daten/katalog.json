@@ -6451,6 +6451,267 @@
    "quelle": "werkstatt/szenen/wurzel_abschaetzen.py",
    "stand": "2026-11-22",
    "rev": 1795363190
+  },
+  {
+   "id": "wertetabelle-graph",
+   "titel": "Von der Wertetabelle zum Graphen",
+   "lernziele": [
+    "M2K3-3a-1",
+    "M3K6-6a-8"
+   ],
+   "kernidee": "Jede Spalte der Tabelle ist ein Wertepaar und wird ein Punkt im Koordinatensystem: x nach rechts, y nach oben. Verbindet man die Punkte, sieht man, wie sich die Grösse verändert.",
+   "merksatz": "Jedes Wertepaar wird ein Punkt: x nach rechts, y nach oben.",
+   "uebungen": [
+    "m2-3a-1",
+    "m3-1b-tabelle"
+   ],
+   "dauer": 24.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Am Morgen wird jede Stunde die Temperatur gemessen und in eine Tabelle geschrieben."
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Ein Koordinatensystem zeichnen: Zeit nach rechts, Temperatur nach oben."
+    },
+    {
+     "t": 7.9,
+     "text": "Schritt 2: Jede Spalte wird ein Punkt. Zum Beispiel: nach 2 Stunden 12 Grad."
+    },
+    {
+     "t": 14.2,
+     "text": "Schritt 3: Die Punkte verbinden. Jetzt sieht man: Erst wird es wärmer, dann wieder kühler."
+    },
+    {
+     "t": 18.6,
+     "text": "Merke: Jedes Wertepaar wird ein Punkt. Zuerst nach rechts, dann nach oben."
+    }
+   ],
+   "datei": "clips/wertetabelle-graph.mp4",
+   "poster": "clips/wertetabelle-graph.jpg",
+   "quelle": "werkstatt/szenen/tabelle_graph.py",
+   "stand": "2026-11-22",
+   "rev": 1795363254
+  },
+  {
+   "id": "weg-zeit-graph",
+   "titel": "Weg-Zeit-Graphen lesen – steigen, waagrecht, fallen",
+   "lernziele": [
+    "M2K3-3a-3",
+    "M2K3-3a-4",
+    "M3K1-1a-5"
+   ],
+   "kernidee": "Im Weg-Zeit-Graphen zeigt die Höhe, wie weit man von zu Hause weg ist. Steigt der Graph, entfernt man sich; je steiler, desto schneller. Waagrecht heisst Pause. Fällt er, kommt man zurück.",
+   "merksatz": "Steil = schnell. Waagrecht = Pause. Fallend = zurück.",
+   "uebungen": [
+    "m2-3a-1",
+    "m2-9a-v"
+   ],
+   "dauer": 25.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Eine Velotour. Nach oben steht, wie weit man von zu Hause weg ist."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: Der Graph steigt. In 20 Minuten fährt man 4 km weit weg."
+    },
+    {
+     "t": 7.4,
+     "text": "Schritt 2: Waagrecht heisst: Der Weg ändert sich nicht. 10 Minuten Pause."
+    },
+    {
+     "t": 11.3,
+     "text": "Dann geht es weiter – noch steiler. Steil heisst: schneller unterwegs."
+    },
+    {
+     "t": 15.2,
+     "text": "Schritt 3: Der Graph fällt bis auf 0. Man fährt zurück nach Hause."
+    },
+    {
+     "t": 19.6,
+     "text": "Merke: Steil heisst schnell, waagrecht heisst Pause, fallend heisst zurück."
+    }
+   ],
+   "datei": "clips/weg-zeit-graph.mp4",
+   "poster": "clips/weg-zeit-graph.jpg",
+   "quelle": "werkstatt/szenen/weg_zeit.py",
+   "stand": "2026-11-22",
+   "rev": 1795363265
+  },
+  {
+   "id": "verhaeltnisgleichung",
+   "titel": "Verhältnisgleichung – proportionale Sachaufgaben",
+   "lernziele": [
+    "M2K3-3b-3",
+    "M3K6-6a-9"
+   ],
+   "kernidee": "Bei proportionalen Grössen bleibt das Verhältnis gleich. Man schreibt zwei gleiche Brüche auf und löst nach x auf: 3/12 = 5/x. Über Kreuz malnehmen hilft.",
+   "merksatz": "Proportional: Verhältnis bleibt gleich → zwei gleiche Brüche.",
+   "uebungen": [
+    "m2-3b-1",
+    "m2-3b-sach"
+   ],
+   "dauer": 24.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "3 kg Äpfel kosten 12 Franken. Was kosten 5 kg?"
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Doppelt so viele Kilo kosten doppelt so viel. Das Verhältnis bleibt gleich."
+    },
+    {
+     "t": 7.4,
+     "text": "Schritt 2: Über Kreuz malnehmen: 3 mal x ist gleich 12 mal 5."
+    },
+    {
+     "t": 11.8,
+     "text": "Schritt 3: Durch 3 teilen. 5 kg kosten 20 Franken."
+    },
+    {
+     "t": 15.2,
+     "text": "Kontrolle: Ein Kilo kostet 4 Franken. 5 mal 4 ist 20. Stimmt!"
+    },
+    {
+     "t": 18.6,
+     "text": "Merke: Bei proportionalen Grössen bleibt das Verhältnis gleich. Zwei gleiche Brüche aufschreiben."
+    }
+   ],
+   "datei": "clips/verhaeltnisgleichung.mp4",
+   "poster": "clips/verhaeltnisgleichung.jpg",
+   "quelle": "werkstatt/szenen/verhaeltnisgleichung.py",
+   "stand": "2026-11-22",
+   "rev": 1795363273
+  },
+  {
+   "id": "fuellgraph",
+   "titel": "Füllgraphen – wie schnell steigt das Wasser?",
+   "lernziele": [
+    "M2K3-3a-2"
+   ],
+   "kernidee": "Fliesst gleichmässig Wasser in ein Gefäss, steigt der Pegel in schmalen Teilen schnell (steiler Graph) und in breiten Teilen langsam (flacher Graph). Ein gerades Gefäss gibt eine Gerade.",
+   "merksatz": "Schmal → steil. Breit → flach. Gerades Gefäss → gerade Linie.",
+   "uebungen": [
+    "m2-3a-typ",
+    "m2-3a-1"
+   ],
+   "dauer": 23.6,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "In zwei Gefässe fliesst gleichmässig Wasser. Der Graph zeigt, wie hoch das Wasser steht."
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Ein gerades Gefäss. Das Wasser steigt immer gleich schnell: Der Graph ist eine Gerade."
+    },
+    {
+     "t": 8.9,
+     "text": "Schritt 2: Unten ist das Gefäss breit. Das Wasser steigt langsam – der Graph ist flach."
+    },
+    {
+     "t": 13.3,
+     "text": "Schritt 3: Oben ist es schmal. Das Wasser steigt schnell – der Graph wird steil."
+    },
+    {
+     "t": 17.9,
+     "text": "Merke: Schmaler Teil heisst steiler Graph, breiter Teil heisst flacher Graph."
+    }
+   ],
+   "datei": "clips/fuellgraph.mp4",
+   "poster": "clips/fuellgraph.jpg",
+   "quelle": "werkstatt/szenen/fuellgraph.py",
+   "stand": "2026-11-22",
+   "rev": 1795363278
+  },
+  {
+   "id": "produktgleichung",
+   "titel": "Produktgleichung – umgekehrt proportionale Sachaufgaben",
+   "lernziele": [
+    "M2K3-3c-4"
+   ],
+   "kernidee": "Bei umgekehrt proportionalen Grössen bleibt das Produkt gleich: 6 Personen · 10 Tage = 4 Personen · x Tage. Danach prüfen, ob das Ergebnis Sinn ergibt: Weniger Personen brauchen länger.",
+   "merksatz": "Umgekehrt proportional: Produkt bleibt gleich. Ergebnis auf Sinn prüfen!",
+   "uebungen": [
+    "m2-3c-sach",
+    "m2-3c-1"
+   ],
+   "dauer": 25.5,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "6 Personen streichen einen Zaun in 10 Tagen. Wie lange brauchen 4 Personen?"
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Die ganze Arbeit bleibt gleich: 6 · 10 = 60 Personentage."
+    },
+    {
+     "t": 9.1,
+     "text": "Schritt 2: Das Produkt bleibt gleich. Also: 4 · x = 60."
+    },
+    {
+     "t": 13.0,
+     "text": "Schritt 3: Durch 4 teilen. 4 Personen brauchen 15 Tage."
+    },
+    {
+     "t": 16.4,
+     "text": "Ergibt das Sinn? Weniger Personen brauchen länger. 15 Tage sind mehr als 10 – passt!"
+    },
+    {
+     "t": 19.8,
+     "text": "Merke: Bei umgekehrt proportionalen Grössen bleibt das Produkt gleich. Ergebnis prüfen!"
+    }
+   ],
+   "datei": "clips/produktgleichung.mp4",
+   "poster": "clips/produktgleichung.jpg",
+   "quelle": "werkstatt/szenen/produktgleichung.py",
+   "stand": "2026-11-22",
+   "rev": 1795363286
+  },
+  {
+   "id": "uhrwinkel",
+   "titel": "Winkel der Uhrzeiger – 6° pro Minute",
+   "lernziele": [
+    "M2K3-3c-5"
+   ],
+   "kernidee": "Der Minutenzeiger dreht in 60 Minuten einmal ganz herum: 360° : 60 = 6° pro Minute. Der Stundenzeiger braucht dafür 12 Stunden: 30° pro Stunde, also 0,5° pro Minute.",
+   "merksatz": "Minutenzeiger: 6° pro Minute. Stundenzeiger: 30° pro Stunde.",
+   "uebungen": [
+    "m2-3c-uhr"
+   ],
+   "dauer": 25.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Der Minutenzeiger dreht in 60 Minuten einmal ganz herum: 360°."
+    },
+    {
+     "t": 3.5,
+     "text": "Schritt 1: 360° geteilt durch 60 Minuten gibt 6° pro Minute."
+    },
+    {
+     "t": 7.9,
+     "text": "Schritt 2: In 20 Minuten dreht er 20 · 6° = 120°."
+    },
+    {
+     "t": 13.3,
+     "text": "Schritt 3: Der Stundenzeiger ist langsamer: 360° in 12 Stunden, also 30° pro Stunde."
+    },
+    {
+     "t": 20.2,
+     "text": "Merke: Der Minutenzeiger dreht 6° pro Minute, der Stundenzeiger 30° pro Stunde."
+    }
+   ],
+   "datei": "clips/uhrwinkel.mp4",
+   "poster": "clips/uhrwinkel.jpg",
+   "quelle": "werkstatt/szenen/uhrwinkel.py",
+   "stand": "2026-11-22",
+   "rev": 1795363293
   }
  ]
 }
