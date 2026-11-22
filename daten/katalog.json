@@ -5976,6 +5976,227 @@
    "quelle": "werkstatt/szenen/schwerpunkt.py",
    "stand": "2026-11-22",
    "rev": 1795362901
+  },
+  {
+   "id": "text-zu-term",
+   "titel": "Vom Text zum Term – Wörter in Rechenzeichen übersetzen",
+   "lernziele": [
+    "M1K8-8a-1"
+   ],
+   "kernidee": "Für eine unbekannte Zahl schreibt man eine Variable, z. B. x. Dann übersetzt man die Wörter: «mehr» heisst plus, «weniger» minus, «doppelt so viel» mal 2.",
+   "merksatz": "Unbekannt → x. «mehr» = +, «weniger» = −, «doppelt» = · 2.",
+   "uebungen": [
+    "8a-1",
+    "2b-sachterm"
+   ],
+   "dauer": 23.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Heft kostet x Franken. Den Preis kennen wir nicht – darum schreiben wir x."
+    },
+    {
+     "t": 5.0,
+     "text": "Schritt 1: Ein Buch kostet 3 Franken mehr. «Mehr» heisst plus."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Der Rucksack kostet doppelt so viel wie das Buch: mal 2, mit Klammer!"
+    },
+    {
+     "t": 14.3,
+     "text": "Schritt 3: Ist das Heft 4 Fr. teuer, setzen wir x = 4 ein: Der Rucksack kostet 14 Fr."
+    },
+    {
+     "t": 18.2,
+     "text": "Merke: Unbekanntes heisst x. «Mehr» ist plus, «weniger» ist minus, «doppelt» ist mal 2."
+    }
+   ],
+   "datei": "clips/text-zu-term.mp4",
+   "poster": "clips/text-zu-term.jpg",
+   "quelle": "werkstatt/szenen/text_zu_term.py",
+   "stand": "2026-11-22",
+   "rev": 1795362984
+  },
+  {
+   "id": "umfang-flaeche-variablen",
+   "titel": "Umfang und Fläche mit Variablen",
+   "lernziele": [
+    "M1K8-8a-3"
+   ],
+   "kernidee": "Auch wenn eine Länge x heisst, rechnet man den Umfang wie immer: alle Seiten addieren. Gleiche Terme fasst man zusammen. Die Fläche ist Länge mal Breite.",
+   "merksatz": "Umfang: alle Seiten addieren und zusammenfassen. Fläche: Länge · Breite.",
+   "uebungen": [
+    "8a-gleichwertig",
+    "8a-klammer"
+   ],
+   "dauer": 26.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Das Rechteck ist x breit und 4 länger, also x + 4 lang."
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Umfang = alle vier Seiten zusammenzählen."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Zusammenfassen: vier x und zweimal 4."
+    },
+    {
+     "t": 12.8,
+     "text": "Schritt 3: Fläche = Länge mal Breite."
+    },
+    {
+     "t": 17.2,
+     "text": "Probe mit x = 3: Umfang 4 · 3 + 8 = 20, Fläche 7 · 3 = 21."
+    },
+    {
+     "t": 21.1,
+     "text": "Merke: Für den Umfang alle Seiten addieren und zusammenfassen. Fläche: Länge mal Breite."
+    }
+   ],
+   "datei": "clips/umfang-flaeche-variablen.mp4",
+   "poster": "clips/umfang-flaeche-variablen.jpg",
+   "quelle": "werkstatt/szenen/umfang_variablen.py",
+   "stand": "2026-11-22",
+   "rev": 1795362993
+  },
+  {
+   "id": "textgleichung",
+   "titel": "Textaufgaben mit Gleichungen lösen",
+   "lernziele": [
+    "M1K8-8b-2",
+    "M3K7-7a-2",
+    "M3K6-6a-7"
+   ],
+   "kernidee": "Die gesuchte Zahl heisst x. Den Text Satz für Satz in einen Term übersetzen und mit dem Ergebnis gleichsetzen. Dann die Gleichung Schritt für Schritt lösen und die Probe machen.",
+   "merksatz": "Gesucht = x. Text übersetzen, Gleichung lösen, Probe machen.",
+   "uebungen": [
+    "8b-text",
+    "8b-1",
+    "m3-7b-text"
+   ],
+   "dauer": 24.9,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Zahlenrätsel. Welche Zahl ist gemeint?"
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Die gesuchte Zahl heisst x. Satz für Satz übersetzen."
+    },
+    {
+     "t": 10.9,
+     "text": "Schritt 2: Lösen. Zuerst auf beiden Seiten minus 7, dann durch 3."
+    },
+    {
+     "t": 15.3,
+     "text": "Schritt 3: Probe im Text: 6 mal 3 ist 18, plus 7 ist 25. Stimmt!"
+    },
+    {
+     "t": 19.2,
+     "text": "Merke: Das Gesuchte heisst x. Text übersetzen, Gleichung lösen, Probe machen."
+    }
+   ],
+   "datei": "clips/textgleichung.mp4",
+   "poster": "clips/textgleichung.jpg",
+   "quelle": "werkstatt/szenen/textgleichung.py",
+   "stand": "2026-11-22",
+   "rev": 1795363002
+  },
+  {
+   "id": "raummass-hohlmass",
+   "titel": "Raummass und Hohlmass – 1 dm³ = 1 Liter",
+   "lernziele": [
+    "M1K9-9b-1"
+   ],
+   "kernidee": "Ein Würfel mit 1 dm Kante fasst genau 1 Liter. Darum gilt 1 dm³ = 1 l und 1 cm³ = 1 ml. 1 m³ sind 1000 Liter.",
+   "merksatz": "1 dm³ = 1 l · 1 cm³ = 1 ml · 1 m³ = 1000 l",
+   "uebungen": [
+    "9b-hohlmass",
+    "3c-vol-units"
+   ],
+   "dauer": 25.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Würfel hat 1 dm Kantenlänge, also 10 cm. Sein Volumen ist 1 dm³."
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Wir füllen ihn mit Wasser. Es passt genau 1 Liter hinein."
+    },
+    {
+     "t": 9.9,
+     "text": "Schritt 2: Ein kleiner Würfel mit 1 cm Kante fasst 1 Milliliter."
+    },
+    {
+     "t": 13.3,
+     "text": "Schritt 3: In einen Würfel mit 1 m Kante passen 10 · 10 · 10 = 1000 Liter."
+    },
+    {
+     "t": 16.7,
+     "text": "Beispiel: Ein Aquarium mit 60 dm³ fasst 60 Liter."
+    },
+    {
+     "t": 20.1,
+     "text": "Merke: 1 dm³ ist 1 Liter, 1 cm³ ist 1 Milliliter."
+    }
+   ],
+   "datei": "clips/raummass-hohlmass.mp4",
+   "poster": "clips/raummass-hohlmass.jpg",
+   "quelle": "werkstatt/szenen/raum_hohlmass.py",
+   "stand": "2026-11-22",
+   "rev": 1795363009
+  },
+  {
+   "id": "quader-oberflaeche",
+   "titel": "Oberfläche eines Quaders – sechs Rechtecke im Netz",
+   "lernziele": [
+    "M1K9-9b-4",
+    "M3K5-5d-2"
+   ],
+   "kernidee": "Faltet man einen Quader auf, sieht man 6 Rechtecke, je zwei gleiche. Die Oberfläche ist die Summe: O = 2·(a·b + a·c + b·c). Beim Würfel sind alle 6 Flächen gleich: O = 6·a².",
+   "merksatz": "Quader: O = 2 · (ab + ac + bc). Würfel: O = 6 · a².",
+   "uebungen": [
+    "9b-surf",
+    "9b-quader"
+   ],
+   "dauer": 27.07,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Quader ist 5 cm lang, 3 cm breit und 2 cm hoch. Wir falten ihn auf."
+    },
+    {
+     "t": 6.27,
+     "text": "Schritt 1: Es sind 6 Rechtecke. Je zwei sind gleich – sie haben die gleiche Farbe."
+    },
+    {
+     "t": 9.17,
+     "text": "Schritt 2: Jedes Paar ausrechnen: 2 · 15, 2 · 10 und 2 · 6."
+    },
+    {
+     "t": 13.57,
+     "text": "Schritt 3: Alles zusammenzählen. Die Oberfläche ist 62 cm²."
+    },
+    {
+     "t": 17.97,
+     "text": "Beim Würfel sind alle 6 Flächen gleich gross: O = 6 · a²."
+    },
+    {
+     "t": 21.37,
+     "text": "Merke: Oberfläche Quader = 2 mal (ab + ac + bc)."
+    }
+   ],
+   "datei": "clips/quader-oberflaeche.mp4",
+   "poster": "clips/quader-oberflaeche.jpg",
+   "quelle": "werkstatt/szenen/quader_oberflaeche.py",
+   "stand": "2026-11-22",
+   "rev": 1795363019
   }
  ]
 }
