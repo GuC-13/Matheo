@@ -4872,6 +4872,233 @@
    "quelle": "werkstatt/szenen/umkreis.py",
    "stand": "2026-11-22",
    "rev": 1795362041
+  },
+  {
+   "id": "zylinder-mantel-oberflaeche",
+   "titel": "Zylinder – Netz, Mantel und Oberfläche",
+   "lernziele": [
+    "M2K8-8-2",
+    "M2K8-8-3"
+   ],
+   "kernidee": "Rollt man den Mantel eines Zylinders ab, entsteht ein Rechteck: so lang wie der Kreisumfang, so hoch wie der Zylinder. Oberfläche = 2 Kreise + Mantel.",
+   "merksatz": "M = 2 · r · π · h, O = 2 · G + M",
+   "uebungen": [
+    "m2-8-surf",
+    "m2-8-fehlend"
+   ],
+   "dauer": 31.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Ein Zylinder: unten und oben ein Kreis, rundherum der Mantel."
+    },
+    {
+     "t": 4.0,
+     "text": "Schritt 1: Den Mantel aufschneiden und abrollen. Er wird ein Rechteck."
+    },
+    {
+     "t": 10.4,
+     "text": "Das Rechteck ist so lang wie der Kreisumfang (2 · r · Pi) und so hoch wie der Zylinder."
+    },
+    {
+     "t": 14.3,
+     "text": "Mantel = Umfang mal Höhe. Mit r = 2 cm, h = 5 cm: 2 · 2 · Pi · 5, etwa 62.8 cm²."
+    },
+    {
+     "t": 18.2,
+     "text": "Schritt 2: Dazu die 2 Kreise: je 2 · 2 · Pi. Zusammen etwa 87.9 cm²."
+    },
+    {
+     "t": 25.6,
+     "text": "Merke: Oberfläche = 2 Kreise + Mantel. Mantel = Umfang mal Höhe."
+    }
+   ],
+   "datei": "clips/zylinder-mantel-oberflaeche.mp4",
+   "poster": "clips/zylinder-mantel-oberflaeche.jpg",
+   "quelle": "werkstatt/szenen/zylinder_oberflaeche.py",
+   "stand": "2026-11-22",
+   "rev": 1795362124
+  },
+  {
+   "id": "gleichungssystem-grafisch",
+   "titel": "Gleichungssystem grafisch – der Schnittpunkt",
+   "lernziele": [
+    "M3K7-7b-2",
+    "M3K7-7b-1"
+   ],
+   "kernidee": "Jede Gleichung mit x und y ist eine Gerade: Alle ihre Punkte sind Lösungen. Der Schnittpunkt liegt auf beiden Geraden – er löst beide Gleichungen gleichzeitig.",
+   "merksatz": "Lösung des Gleichungssystems = Schnittpunkt der beiden Geraden.",
+   "uebungen": [
+    "m3-7b-1",
+    "m3-1b-tabelle"
+   ],
+   "dauer": 29.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Zwei Gleichungen mit x und y. Welches Zahlenpaar passt zu beiden?"
+    },
+    {
+     "t": 5.5,
+     "text": "Schritt 1: y = x + 1 als Gerade zeichnen. Punkte: (0 | 1), (1 | 2), (4 | 5) …"
+    },
+    {
+     "t": 9.9,
+     "text": "Schritt 2: y = −x + 5 auch zeichnen. Punkte: (0 | 5), (1 | 4), (5 | 0) …"
+    },
+    {
+     "t": 14.3,
+     "text": "Schritt 3: Die Geraden kreuzen sich im Punkt (2 | 3). Er liegt auf beiden Geraden."
+    },
+    {
+     "t": 19.2,
+     "text": "Probe: x = 2 und y = 3 einsetzen. Beide Gleichungen stimmen!"
+    },
+    {
+     "t": 24.1,
+     "text": "Merke: Die Lösung von zwei Gleichungen ist der Schnittpunkt der beiden Geraden."
+    }
+   ],
+   "datei": "clips/gleichungssystem-grafisch.mp4",
+   "poster": "clips/gleichungssystem-grafisch.jpg",
+   "quelle": "werkstatt/szenen/gleichungssystem_grafisch.py",
+   "stand": "2026-11-22",
+   "rev": 1795362138
+  },
+  {
+   "id": "gleichsetzungsverfahren",
+   "titel": "Gleichsetzungsverfahren – zwei Mal y",
+   "lernziele": [
+    "M3K7-7b-3"
+   ],
+   "kernidee": "Stehen beide Gleichungen nach y aufgelöst da, setzt man die rechten Seiten gleich. So entsteht eine Gleichung nur mit x. Danach x einsetzen und y ausrechnen.",
+   "merksatz": "y = … und y = … → die beiden rechten Seiten gleichsetzen.",
+   "uebungen": [
+    "m3-7b-1",
+    "m3-7b-text"
+   ],
+   "dauer": 28.8,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Zwei Velos zum Mieten. Wann kosten beide gleich viel? x = Stunden, y = Preis."
+    },
+    {
+     "t": 5.5,
+     "text": "Schritt 1: Beide Male steht y = … Also müssen die rechten Seiten gleich sein."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Diese Gleichung hat nur noch x. Lösen: minus x, dann minus 1. x = 3."
+    },
+    {
+     "t": 15.3,
+     "text": "Schritt 3: x = 3 in eine Gleichung einsetzen: y = 3 + 4 = 7."
+    },
+    {
+     "t": 19.2,
+     "text": "Probe mit Velo A: 2 · 3 + 1 = 7. Nach 3 Stunden kosten beide 7 Fr."
+    },
+    {
+     "t": 24.1,
+     "text": "Merke: Wenn zweimal y = … dasteht, die rechten Seiten gleichsetzen."
+    }
+   ],
+   "datei": "clips/gleichsetzungsverfahren.mp4",
+   "poster": "clips/gleichsetzungsverfahren.jpg",
+   "quelle": "werkstatt/szenen/gleichsetzungsverfahren.py",
+   "stand": "2026-11-22",
+   "rev": 1795362149
+  },
+  {
+   "id": "additionsverfahren",
+   "titel": "Additionsverfahren – eine Variable fällt weg",
+   "lernziele": [
+    "M3K7-7b-4"
+   ],
+   "kernidee": "Zählt man zwei Gleichungen zusammen (links plus links, rechts plus rechts), kann eine Variable wegfallen. Dann bleibt eine Gleichung mit nur einer Variablen.",
+   "merksatz": "Gleichungen addieren, sodass eine Variable wegfällt.",
+   "uebungen": [
+    "m3-7b-1",
+    "m3-7b-text"
+   ],
+   "dauer": 29.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Zwei Zahlen: zusammen 10, ihr Unterschied ist 4. Welche Zahlen sind es?"
+    },
+    {
+     "t": 6.5,
+     "text": "Schritt 1: Die Gleichungen zusammenzählen: links plus links, rechts plus rechts."
+    },
+    {
+     "t": 9.9,
+     "text": "+y und −y heben sich auf. Es bleibt: 2x = 14."
+    },
+    {
+     "t": 15.8,
+     "text": "Schritt 2: Durch 2 teilen: x = 7."
+    },
+    {
+     "t": 19.2,
+     "text": "Schritt 3: x = 7 einsetzen: 7 + y = 10, also y = 3. Probe: 7 − 3 = 4."
+    },
+    {
+     "t": 24.6,
+     "text": "Merke: Gleichungen so addieren, dass eine Variable wegfällt."
+    }
+   ],
+   "datei": "clips/additionsverfahren.mp4",
+   "poster": "clips/additionsverfahren.jpg",
+   "quelle": "werkstatt/szenen/additionsverfahren.py",
+   "stand": "2026-11-22",
+   "rev": 1795362159
+  },
+  {
+   "id": "quadratische-gleichung-faktorisieren",
+   "titel": "Quadratische Gleichung – faktorisieren und Nullprodukt",
+   "lernziele": [
+    "M3K7-7a-3"
+   ],
+   "kernidee": "x² − 5x + 6 = 0 lässt sich als (x − 2)(x − 3) = 0 schreiben. Ein Produkt ist nur dann 0, wenn ein Faktor 0 ist. Darum gibt es zwei Lösungen: x = 2 oder x = 3.",
+   "merksatz": "Produkt = 0 → ein Faktor = 0. Zwei Lösungen möglich.",
+   "uebungen": [
+    "m3-7a-quad",
+    "m3-3b-2"
+   ],
+   "dauer": 27.3,
+   "schritte": [
+    {
+     "t": 0.6,
+     "text": "Diese Gleichung hat ein x². Wir lösen sie, indem wir sie als Produkt schreiben."
+    },
+    {
+     "t": 4.5,
+     "text": "Schritt 1: Zwei Zahlen suchen: mal gerechnet 6, zusammengezählt 5. Das sind 2 und 3."
+    },
+    {
+     "t": 9.4,
+     "text": "Schritt 2: Die Gleichung als Produkt schreiben: (x − 2) · (x − 3) = 0."
+    },
+    {
+     "t": 13.3,
+     "text": "Ein Produkt ist nur 0, wenn einer der Faktoren 0 ist. Zum Beispiel 0 · 7 = 0."
+    },
+    {
+     "t": 17.2,
+     "text": "Schritt 3: Also ist x − 2 = 0 oder x − 3 = 0. Die Lösungen: x = 2 oder x = 3."
+    },
+    {
+     "t": 22.6,
+     "text": "Merke: Als Produkt schreiben. Jeder Faktor kann 0 sein – das gibt die Lösungen."
+    }
+   ],
+   "datei": "clips/quadratische-gleichung-faktorisieren.mp4",
+   "poster": "clips/quadratische-gleichung-faktorisieren.jpg",
+   "quelle": "werkstatt/szenen/quadratische_faktorisieren.py",
+   "stand": "2026-11-22",
+   "rev": 1795362169
   }
  ]
 }
