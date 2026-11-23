@@ -2934,9 +2934,7 @@
    "uebungen": [
     "m2-7b-median",
     "m2-7b-mean",
-    "m2-7b-range",
-    "3a-mean",
-    "3a-median"
+    "m2-7b-range"
    ],
    "dauer": 36.3,
    "schritte": [

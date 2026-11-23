@@ -4,7 +4,7 @@ META = {
     "id": "median-mittelwert",
     "titel": "Median, Spannweite und Mittelwert",
     "lernziele": ["M2K7-7b-1", "M2K7-7b-2"],
-    "uebungen": ["m2-7b-median", "m2-7b-mean", "m2-7b-range", "3a-mean", "3a-median"],
+    "uebungen": ["m2-7b-median", "m2-7b-mean", "m2-7b-range"],
     "kernidee": "Median: Werte ordnen und den mittleren nehmen. Spannweite: grösster minus kleinster Wert. "
                 "Mittelwert: alles zusammenzählen und gerecht verteilen (durch die Anzahl teilen).",
     "merksatz": "Median = Wert in der Mitte der geordneten Liste. Mittelwert = Summe : Anzahl. Spannweite = Max − Min.",
