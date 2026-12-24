@@ -3462,15 +3462,15 @@
     },
     {
      "t": 4.5,
-     "text": "Schritt 1: Zirkel in A einstechen, mehr als halb so weit wie AB öffnen. Bogen oben und unten."
+     "text": "Schritt 1: Zirkel weiter als halb AB öffnen. In A einstechen, Bogen oben und unten."
     },
     {
      "t": 10.4,
-     "text": "Schritt 2: Zirkel gleich weit offen lassen. In B einstechen und auch zwei Bögen zeichnen."
+     "text": "Schritt 2: Zirkel gleich weit offen lassen. In B einstechen, wieder zwei Bögen."
     },
     {
      "t": 17.3,
-     "text": "Schritt 3: Die zwei Kreuzungspunkte mit dem Lineal verbinden. Das ist die Mittelsenkrechte."
+     "text": "Schritt 3: Die zwei Kreuzungspunkte verbinden. Das ist die Mittelsenkrechte."
     },
     {
      "t": 23.2,
@@ -3478,14 +3478,14 @@
     },
     {
      "t": 30.6,
-     "text": "Merke: Zwei gleich grosse Bögen um A und um B schlagen, die Kreuzungspunkte verbinden."
+     "text": "Merke: Gleich grosse Bögen um A und um B, dann die Kreuzungspunkte verbinden."
     }
    ],
    "datei": "clips/mittelsenkrechte-konstruieren.mp4",
    "poster": "clips/mittelsenkrechte-konstruieren.jpg",
    "quelle": "werkstatt/szenen/mittelsenkrechte.py",
-   "stand": "2026-11-22",
-   "rev": 1795361356
+   "stand": "2026-12-24",
+   "rev": 1798126520
   },
   {
    "id": "winkelhalbierende-konstruieren",
@@ -3510,7 +3510,7 @@
     },
     {
      "t": 11.2,
-     "text": "Schritt 2: In beiden Schnittpunkten einstechen. Zwei gleich grosse Bögen, die sich kreuzen."
+     "text": "Schritt 2: In beiden Schnittpunkten einstechen. Zwei gleiche Bögen kreuzen sich."
     },
     {
      "t": 16.6,
@@ -3528,8 +3528,8 @@
    "datei": "clips/winkelhalbierende-konstruieren.mp4",
    "poster": "clips/winkelhalbierende-konstruieren.jpg",
    "quelle": "werkstatt/szenen/winkelhalbierende.py",
-   "stand": "2026-11-22",
-   "rev": 1795361364
+   "stand": "2026-12-24",
+   "rev": 1798126517
   },
   {
    "id": "punktspiegelung",
@@ -3789,14 +3789,14 @@
     },
     {
      "t": 22.1,
-     "text": "Merke: Beim Parallelogramm rechnest du g · h – mit der senkrechten Höhe, nicht der schiefen Seite."
+     "text": "Merke: Fläche = g · h. Nimm die senkrechte Höhe, nicht die schiefe Seite."
     }
    ],
    "datei": "clips/parallelogramm-flaeche.mp4",
    "poster": "clips/parallelogramm-flaeche.jpg",
    "quelle": "werkstatt/szenen/parallelogramm_flaeche.py",
-   "stand": "2026-11-22",
-   "rev": 1795361424
+   "stand": "2026-12-24",
+   "rev": 1798126516
   },
   {
    "id": "prisma-oberflaeche-netz",
@@ -4155,14 +4155,14 @@
     },
     {
      "t": 25.2,
-     "text": "Merke: Zusammen weniger als 360° – das klappt nur 5-mal. Darum gibt es 5 platonische Körper."
+     "text": "Merke: Weniger als 360° klappt nur 5-mal. Darum gibt es 5 platonische Körper."
     }
    ],
    "datei": "clips/platonische-koerper-fuenf.mp4",
    "poster": "clips/platonische-koerper-fuenf.jpg",
    "quelle": "werkstatt/szenen/platonische_koerper.py",
-   "stand": "2026-11-22",
-   "rev": 1795361514
+   "stand": "2026-12-24",
+   "rev": 1798126524
   },
   {
    "id": "kugel-radius-rueckwaerts",
@@ -4636,7 +4636,7 @@
     },
     {
      "t": 5.5,
-     "text": "Schritt 1: Zirkel so weit öffnen wie r. Oben einstechen und einen Bogen auf den Kreis machen."
+     "text": "Schritt 1: Zirkel so weit öffnen wie r. Oben einstechen, Bogen auf den Kreis."
     },
     {
      "t": 10.9,
@@ -4652,14 +4652,14 @@
     },
     {
      "t": 25.93,
-     "text": "Der Kreis ist aussen herum etwas länger als das Sechseck. Darum ist Pi etwas mehr als 3."
+     "text": "Der Kreis ist etwas länger als das Sechseck. Darum ist Pi etwas mehr als 3."
     }
    ],
    "datei": "clips/sechseck-im-kreis.mp4",
    "poster": "clips/sechseck-im-kreis.jpg",
    "quelle": "werkstatt/szenen/sechseck_kreis.py",
-   "stand": "2026-11-22",
-   "rev": 1795362003
+   "stand": "2026-12-24",
+   "rev": 1798126519
   },
   {
    "id": "kreisflaeche-pizza",
@@ -4822,7 +4822,7 @@
     },
     {
      "t": 19.2,
-     "text": "Schritt 3: Zirkel in U einstechen, bis A öffnen und den Kreis zeichnen. Er trifft alle Ecken."
+     "text": "Schritt 3: In U einstechen, bis A öffnen. Der Kreis trifft alle Ecken."
     },
     {
      "t": 24.1,
@@ -4833,7 +4833,7 @@
    "poster": "clips/umkreis-dreieck.jpg",
    "quelle": "werkstatt/szenen/umkreis.py",
    "stand": "2026-12-24",
-   "rev": 1798125158
+   "rev": 1798126530
   },
   {
    "id": "zylinder-mantel-oberflaeche",
@@ -5080,11 +5080,11 @@
    "schritte": [
     {
      "t": 0.6,
-     "text": "Achsensymmetrisch: Man kann die Figur so falten, dass beide Hälften aufeinander liegen."
+     "text": "Achsensymmetrisch heisst: Beim Falten liegen beide Hälften genau aufeinander."
     },
     {
      "t": 10.4,
-     "text": "Schritt 1: Rechteck. Senkrecht und waagrecht in der Mitte falten geht. Die Diagonale passt nicht!"
+     "text": "Schritt 1: Rechteck. Senkrecht und waagrecht falten geht. Die Diagonale nicht!"
     },
     {
      "t": 18.3,
@@ -5103,7 +5103,7 @@
    "poster": "clips/achsensymmetrie.jpg",
    "quelle": "werkstatt/szenen/achsensymmetrie.py",
    "stand": "2026-12-24",
-   "rev": 1798124980
+   "rev": 1798126527
   },
   {
    "id": "drehsymmetrie",
@@ -5174,7 +5174,7 @@
     },
     {
      "t": 9.4,
-     "text": "Schritt 2: Von zwei Nachbarpunkten aus gleich grosse Bögen. Linie durch S und den Kreuzpunkt."
+     "text": "Schritt 2: Zwei gleiche Bögen von Nachbarpunkten. Linie durch S und Kreuzpunkt."
     },
     {
      "t": 14.8,
@@ -5193,7 +5193,7 @@
    "poster": "clips/winkelhalbierende-zwei-geraden.jpg",
    "quelle": "werkstatt/szenen/winkelhalbierende_geraden.py",
    "stand": "2026-12-24",
-   "rev": 1798125189
+   "rev": 1798126532
   },
   {
    "id": "mittelparallele",
@@ -5267,18 +5267,18 @@
     },
     {
      "t": 13.3,
-     "text": "Schritt 3: Kontrolle mit B und B'. Auch ihre Verbindung wird von der Achse senkrecht halbiert."
+     "text": "Schritt 3: Kontrolle: Die Achse halbiert auch die Strecke von B zu B' senkrecht."
     },
     {
      "t": 18.2,
-     "text": "Merke: Die Spiegelachse ist die Mittelsenkrechte von einem Punkt und seinem Bildpunkt."
+     "text": "Merke: Die Spiegelachse ist die Mittelsenkrechte von Punkt und Bildpunkt."
     }
    ],
    "datei": "clips/spiegelachse-finden.mp4",
    "poster": "clips/spiegelachse-finden.jpg",
    "quelle": "werkstatt/szenen/spiegelachse_finden.py",
    "stand": "2026-12-24",
-   "rev": 1798125117
+   "rev": 1798126534
   },
   {
    "id": "spiegelzentrum-finden",
@@ -5296,7 +5296,7 @@
    "schritte": [
     {
      "t": 0.6,
-     "text": "Das grüne Dreieck ist am Punkt gespiegelt – es steht auf dem Kopf. Wo ist das Zentrum Z?"
+     "text": "Das grüne Dreieck ist an einem Punkt gespiegelt. Wo ist das Zentrum Z?"
     },
     {
      "t": 4.5,
@@ -5308,11 +5308,11 @@
     },
     {
      "t": 11.5,
-     "text": "Schritt 3: Kontrolle. Z liegt genau in der Mitte: A bis Z ist gleich lang wie Z bis A'."
+     "text": "Schritt 3: Kontrolle. Z ist in der Mitte: A bis Z ist so lang wie Z bis A'."
     },
     {
      "t": 17.4,
-     "text": "Übrigens: Zwei Spiegelungen an senkrechten Achsen durch Z ergeben dieselbe Punktspiegelung."
+     "text": "Übrigens: An zwei senkrechten Achsen durch Z spiegeln ergibt dasselbe Bild."
     },
     {
      "t": 22.8,
@@ -5323,7 +5323,7 @@
    "poster": "clips/spiegelzentrum-finden.jpg",
    "quelle": "werkstatt/szenen/spiegelzentrum_finden.py",
    "stand": "2026-12-24",
-   "rev": 1798125293
+   "rev": 1798126542
   },
   {
    "id": "grosse-zahlen-stellenwert",
@@ -5349,15 +5349,15 @@
     },
     {
      "t": 6.9,
-     "text": "Schritt 2: In die Stellenwerttafel eintragen. Rot: Millionen, Blau: Tausender, Grün: Einer."
+     "text": "Schritt 2: In die Tafel eintragen. Rot: Millionen, Blau: Tausender, Grün: Einer."
     },
     {
      "t": 11.7,
-     "text": "Schritt 3: Gruppe für Gruppe lesen: vier Millionen dreihundertsiebentausend zweiundfünfzig."
+     "text": "Schritt 3: Lesen: vier Millionen dreihundertsiebentausend zweiundfünfzig."
     },
     {
      "t": 16.6,
-     "text": "Auf dem Zahlenstrahl liegt sie zwischen 4 Millionen und 5 Millionen, nahe bei 4.3 Millionen."
+     "text": "Auf dem Zahlenstrahl: zwischen 4 und 5 Millionen, nahe bei 4.3 Millionen."
     },
     {
      "t": 22.5,
@@ -5368,7 +5368,7 @@
    "poster": "clips/grosse-zahlen-stellenwert.jpg",
    "quelle": "werkstatt/szenen/stellenwert.py",
    "stand": "2026-12-24",
-   "rev": 1798125128
+   "rev": 1798126538
   },
   {
    "id": "wuerfelnetz",
@@ -5394,15 +5394,15 @@
     },
     {
      "t": 8.67,
-     "text": "Schritt 2: Gegenüberliegende Flächen haben hier die gleiche Farbe. Sie berühren sich nie."
+     "text": "Schritt 2: Gleiche Farbe heisst: Die Flächen liegen gegenüber. Sie berühren sich nie."
     },
     {
      "t": 13.57,
-     "text": "Schritt 3: Dieses Netz geht nicht. Es hat einen 2×2-Block – dort würden Flächen übereinander liegen."
+     "text": "Schritt 3: Dieses Netz geht nicht. Beim 2×2-Block liegen Flächen übereinander."
     },
     {
      "t": 19.47,
-     "text": "So korrigieren wir: Das Quadrat oben links wandert nach unten. Jetzt ist es ein Würfelnetz."
+     "text": "Das Quadrat oben links wandert nach unten. Jetzt ist es ein Würfelnetz."
     },
     {
      "t": 24.37,
@@ -5413,7 +5413,7 @@
    "poster": "clips/wuerfelnetz.jpg",
    "quelle": "werkstatt/szenen/wuerfelnetz.py",
    "stand": "2026-12-24",
-   "rev": 1798125192
+   "rev": 1798126542
   },
   {
    "id": "prisma-pyramide-erkennen",
@@ -5790,15 +5790,15 @@
     },
     {
      "t": 7.9,
-     "text": "Schritt 2: In A den Winkel 60° antragen und darauf b = 2.5 cm abmessen. So entsteht D."
+     "text": "Schritt 2: In A den Winkel 60° antragen, darauf b = 2.5 cm abmessen: Punkt D."
     },
     {
      "t": 12.8,
-     "text": "Schritt 3: Zirkelbogen um B mit Radius b und um D mit Radius a. Wo sie sich kreuzen, liegt C."
+     "text": "Schritt 3: Bogen um B mit Radius b, um D mit Radius a. Sie kreuzen sich in C."
     },
     {
      "t": 17.7,
-     "text": "Jetzt B mit C und D mit C verbinden. Gegenüberliegende Seiten sind parallel und gleich lang."
+     "text": "B und D mit C verbinden. Gegenüberliegende Seiten sind parallel und gleich lang."
     },
     {
      "t": 22.1,
@@ -5809,7 +5809,7 @@
    "poster": "clips/parallelogramm-konstruieren.jpg",
    "quelle": "werkstatt/szenen/parallelogramm_konstruieren.py",
    "stand": "2026-12-24",
-   "rev": 1798125077
+   "rev": 1798126551
   },
   {
    "id": "dreieckstypen",
@@ -5890,14 +5890,14 @@
     },
     {
      "t": 20.6,
-     "text": "Merke: Eine Höhe geht von der Ecke senkrecht auf die Gegenseite. Alle drei treffen sich in H."
+     "text": "Merke: Höhen gehen von der Ecke senkrecht auf die Gegenseite. Sie treffen sich in H."
     }
    ],
    "datei": "clips/hoehen-dreieck.mp4",
    "poster": "clips/hoehen-dreieck.jpg",
    "quelle": "werkstatt/szenen/hoehen_dreieck.py",
    "stand": "2026-12-24",
-   "rev": 1798125045
+   "rev": 1798126549
   },
   {
    "id": "schwerpunkt-dreieck",
@@ -5920,22 +5920,22 @@
     },
     {
      "t": 6.9,
-     "text": "Schritt 2: Jede Ecke mit der Mitte der Gegenseite verbinden. Das sind die Schwerlinien."
+     "text": "Schritt 2: Ecken mit der Mitte der Gegenseite verbinden: Das sind die Schwerlinien."
     },
     {
      "t": 13.0,
-     "text": "Schritt 3: S teilt jede Schwerlinie im Verhältnis 2 : 1. Das lange Stück liegt bei der Ecke."
+     "text": "Schritt 3: S teilt jede Schwerlinie 2 : 1. Das lange Stück liegt bei der Ecke."
     },
     {
      "t": 18.9,
-     "text": "Merke: Schwerlinien gehen von der Ecke zur Seitenmitte. Der Schwerpunkt S teilt sie 2 : 1."
+     "text": "Merke: Schwerlinien gehen von der Ecke zur Seitenmitte. S teilt sie 2 : 1."
     }
    ],
    "datei": "clips/schwerpunkt-dreieck.mp4",
    "poster": "clips/schwerpunkt-dreieck.jpg",
    "quelle": "werkstatt/szenen/schwerpunkt.py",
    "stand": "2026-12-24",
-   "rev": 1798125106
+   "rev": 1798126554
   },
   {
    "id": "text-zu-term",
@@ -6313,18 +6313,18 @@
     },
     {
      "t": 11.3,
-     "text": "Schritt 3: Mit Variablen geht es genauso. x halbe plus x drittel gibt fünf Sechstel x."
+     "text": "Schritt 3: Mit Variablen genauso: x halbe plus x drittel gibt fünf Sechstel x."
     },
     {
      "t": 17.2,
-     "text": "Merke: Klammer zuerst. Bei plus gleichnamig machen. Bei mal oben mal oben, unten mal unten."
+     "text": "Merke: Klammer zuerst. Plus: gleichnamig machen. Mal: oben mal oben, unten mal unten."
     }
    ],
    "datei": "clips/terme-mit-bruechen.mp4",
    "poster": "clips/terme-mit-bruechen.jpg",
    "quelle": "werkstatt/szenen/terme_brueche.py",
    "stand": "2026-12-24",
-   "rev": 1798125136
+   "rev": 1798126559
   },
   {
    "id": "anteil-vom-ganzen",
@@ -6566,7 +6566,7 @@
     },
     {
      "t": 4.0,
-     "text": "Schritt 1: Doppelt so viele Kilo kosten doppelt so viel. Das Verhältnis bleibt gleich."
+     "text": "Schritt 1: Doppelt so viele Kilo kosten doppelt so viel. Gleiches Verhältnis!"
     },
     {
      "t": 7.4,
@@ -6582,14 +6582,14 @@
     },
     {
      "t": 18.6,
-     "text": "Merke: Bei proportionalen Grössen bleibt das Verhältnis gleich. Zwei gleiche Brüche aufschreiben."
+     "text": "Merke: Proportional heisst gleiches Verhältnis. Schreibe zwei gleiche Brüche auf."
     }
    ],
    "datei": "clips/verhaeltnisgleichung.mp4",
    "poster": "clips/verhaeltnisgleichung.jpg",
    "quelle": "werkstatt/szenen/verhaeltnisgleichung.py",
    "stand": "2026-12-24",
-   "rev": 1798125160
+   "rev": 1798126556
   },
   {
    "id": "fuellgraph",
@@ -6606,15 +6606,15 @@
    "schritte": [
     {
      "t": 0.6,
-     "text": "In zwei Gefässe fliesst gleichmässig Wasser. Der Graph zeigt, wie hoch das Wasser steht."
+     "text": "In zwei Gefässe fliesst gleichmässig Wasser. Der Graph zeigt die Wasserhöhe."
     },
     {
      "t": 4.0,
-     "text": "Schritt 1: Ein gerades Gefäss. Das Wasser steigt immer gleich schnell: Der Graph ist eine Gerade."
+     "text": "Schritt 1: Gerades Gefäss. Das Wasser steigt immer gleich schnell: eine Gerade."
     },
     {
      "t": 8.9,
-     "text": "Schritt 2: Unten ist das Gefäss breit. Das Wasser steigt langsam – der Graph ist flach."
+     "text": "Schritt 2: Unten ist es breit. Das Wasser steigt langsam – der Graph ist flach."
     },
     {
      "t": 13.3,
@@ -6629,7 +6629,7 @@
    "poster": "clips/fuellgraph.jpg",
    "quelle": "werkstatt/szenen/fuellgraph.py",
    "stand": "2026-12-24",
-   "rev": 1798125031
+   "rev": 1798126559
   },
   {
    "id": "produktgleichung",
@@ -6736,7 +6736,7 @@
     },
     {
      "t": 3.5,
-     "text": "Schritt 1: Für jede Seite gibt es ein Rechteck. Es ist so breit wie die Seite und so hoch wie das Prisma."
+     "text": "Schritt 1: Ein Rechteck pro Seite: so breit wie die Seite, so hoch wie das Prisma."
     },
     {
      "t": 8.7,
@@ -6748,14 +6748,14 @@
     },
     {
      "t": 15.5,
-     "text": "Merke: Ein Prismennetz hat 2 Grundflächen und ein Rechteck für jede Seite der Grundfläche."
+     "text": "Merke: Ein Prismennetz hat 2 Grundflächen und zu jeder Seite ein Rechteck."
     }
    ],
    "datei": "clips/prisma-netz.mp4",
    "poster": "clips/prisma-netz.jpg",
    "quelle": "werkstatt/szenen/prisma_netz.py",
    "stand": "2026-12-24",
-   "rev": 1798125081
+   "rev": 1798126562
   },
   {
    "id": "pyramide-netz",
@@ -6777,26 +6777,26 @@
     },
     {
      "t": 3.5,
-     "text": "Schritt 1: An jede Seite kommt ein gleichschenkliges Dreieck. Das sind die Seitenflächen."
+     "text": "Schritt 1: An jede Seite kommt ein gleichschenkliges Dreieck als Seitenfläche."
     },
     {
      "t": 8.8,
-     "text": "Schritt 2: Wo steht die Spitze nach dem Falten? Wir zeichnen die Diagonalen des Quadrats."
+     "text": "Schritt 2: Wo steht nachher die Spitze? Wir zeichnen die Diagonalen des Quadrats."
     },
     {
      "t": 13.2,
-     "text": "Schritt 3: Beim Hochfalten treffen sich alle Spitzen genau über F. F ist der Höhenfusspunkt."
+     "text": "Schritt 3: Gefaltet treffen sich die Spitzen genau über F, dem Höhenfusspunkt."
     },
     {
      "t": 17.2,
-     "text": "Merke: Der Höhenfusspunkt liegt in der Mitte der Grundfläche, wo sich die Diagonalen schneiden."
+     "text": "Merke: Der Höhenfusspunkt liegt dort, wo sich die Diagonalen schneiden."
     }
    ],
    "datei": "clips/pyramide-netz.mp4",
    "poster": "clips/pyramide-netz.jpg",
    "quelle": "werkstatt/szenen/pyramide_netz.py",
    "stand": "2026-12-24",
-   "rev": 1798125090
+   "rev": 1798126563
   },
   {
    "id": "mehrfachrabatt",
@@ -6868,18 +6868,18 @@
     },
     {
      "t": 13.8,
-     "text": "Schritt 3: Rückwärts: Ein Preis von 108.10 Fr. durch 1.081 gibt 100 Fr. für den Anbieter."
+     "text": "Schritt 3: Rückwärts: 108.10 Fr. durch 1.081 gibt 100 Fr. für den Anbieter."
     },
     {
      "t": 19.7,
-     "text": "Merke: Der Verkaufspreis ist 108.1 %. Davon gehören 100 % dem Anbieter und 8.1 % sind MWST."
+     "text": "Merke: Verkaufspreis = 108.1 %. Davon sind 100 % für den Anbieter, 8.1 % MWST."
     }
    ],
    "datei": "clips/mehrwertsteuer.mp4",
    "poster": "clips/mehrwertsteuer.jpg",
    "quelle": "werkstatt/szenen/mwst.py",
    "stand": "2026-12-24",
-   "rev": 1798125070
+   "rev": 1798126568
   },
   {
    "id": "wechselkurs",
@@ -6902,15 +6902,15 @@
     },
     {
      "t": 4.0,
-     "text": "Schritt 1: Vor den Ferien kaufst du 200 €. Die Bank verkauft dir die Euro: 200 · 0.97 = 194 Fr."
+     "text": "Schritt 1: Du kaufst 200 €. Die Bank verkauft sie dir: 200 · 0.97 = 194 Fr."
     },
     {
      "t": 8.4,
-     "text": "Schritt 2: Nach den Ferien bringst du 50 € zurück. Jetzt kauft die Bank an: 50 · 0.92 = 46 Fr."
+     "text": "Schritt 2: Du bringst 50 € zurück. Die Bank kauft sie an: 50 · 0.92 = 46 Fr."
     },
     {
      "t": 11.8,
-     "text": "Schritt 3: Wie viele Euro bekommst du für 97 Fr.? Umgekehrt rechnen: durch den Kurs teilen."
+     "text": "Schritt 3: Wie viele Euro gibt es für 97 Fr.? Jetzt durch den Kurs teilen."
     },
     {
      "t": 16.2,
@@ -6925,7 +6925,7 @@
    "poster": "clips/wechselkurs.jpg",
    "quelle": "werkstatt/szenen/wechselkurs.py",
    "stand": "2026-12-24",
-   "rev": 1798125175
+   "rev": 1798126572
   },
   {
    "id": "budget-prozent",
@@ -6952,7 +6952,7 @@
     },
     {
      "t": 9.3,
-     "text": "Schritt 2: Dann mal die Prozentzahl: Unterkunft 45 · 24 = 1080 Fr. Genauso für die anderen."
+     "text": "Schritt 2: Mal die Prozentzahl: Unterkunft 45 · 24 = 1080 Fr. Die anderen genauso."
     },
     {
      "t": 14.5,
@@ -6960,14 +6960,14 @@
     },
     {
      "t": 18.9,
-     "text": "Merke: Zuerst 1 % ausrechnen, dann mal die Prozentzahl. Am Schluss die Summe kontrollieren."
+     "text": "Merke: Zuerst 1 % ausrechnen, dann mal die Prozentzahl. Summe kontrollieren."
     }
    ],
    "datei": "clips/budget-prozent.mp4",
    "poster": "clips/budget-prozent.jpg",
    "quelle": "werkstatt/szenen/budget_prozent.py",
-   "stand": "2026-11-22",
-   "rev": 1795363409
+   "stand": "2026-12-24",
+   "rev": 1798126570
   },
   {
    "id": "sehne-tangente-pythagoras",
@@ -6985,7 +6985,7 @@
    "schritte": [
     {
      "t": 0.6,
-     "text": "Ein Kreis hat den Radius 5 cm. Eine Sehne ist 3 cm vom Mittelpunkt entfernt. Wie lang ist sie?"
+     "text": "Kreis mit Radius 5 cm. Die Sehne ist 3 cm von M entfernt. Wie lang ist sie?"
     },
     {
      "t": 5.0,
@@ -7001,14 +7001,14 @@
     },
     {
      "t": 20.2,
-     "text": "Merke: Radius, Abstand und halbe Sehne bilden ein rechtwinkliges Dreieck. Dann hilft Pythagoras."
+     "text": "Merke: Radius, Abstand und halbe Sehne: rechtwinkliges Dreieck, also Pythagoras."
     }
    ],
    "datei": "clips/sehne-tangente-pythagoras.mp4",
    "poster": "clips/sehne-tangente-pythagoras.jpg",
    "quelle": "werkstatt/szenen/sehne_pythagoras.py",
    "stand": "2026-12-24",
-   "rev": 1798125293
+   "rev": 1798126577
   },
   {
    "id": "wahrscheinlichkeit-laplace",
@@ -8233,7 +8233,7 @@
     },
     {
      "t": 8.4,
-     "text": "Schritt 2: Die richtige Seite wählen: unter der blauen, rechts der roten, über der violetten."
+     "text": "Schritt 2: Die richtige Seite: unter Blau, rechts von Rot, über Violett."
     },
     {
      "t": 11.8,
@@ -8248,7 +8248,7 @@
    "poster": "clips/ungleichungssystem-grafisch.jpg",
    "quelle": "werkstatt/szenen/ungleichungssystem.py",
    "stand": "2026-12-24",
-   "rev": 1798125163
+   "rev": 1798126577
   },
   {
    "id": "lotto-binomialkoeffizient",

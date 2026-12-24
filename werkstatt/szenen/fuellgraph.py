@@ -31,7 +31,7 @@ class Clip(MatheoSzene):
                               Text("Höhe", font_size=18).next_to(a.c2p(0, 4), UP, 0.08)) for a in (ax1, ax2)])
 
         # 1
-        self.schritt("In zwei Gefässe fliesst gleichmässig Wasser. Der Graph zeigt, wie hoch das Wasser steht.")
+        self.schritt("In zwei Gefässe fliesst gleichmässig Wasser. Der Graph zeigt die Wasserhöhe.")
         self.play(Create(g1), Create(g2), Create(ax1), Create(ax2), FadeIn(lab))
         self.pause(2.0)
 
@@ -39,7 +39,7 @@ class Clip(MatheoSzene):
         w1 = Rectangle(width=1.2, height=0.01, stroke_width=0, fill_color=BLAU, fill_opacity=0.6).move_to(V(-5.0, 0.6), aligned_edge=DOWN)
         z1 = Rectangle(width=1.2, height=1.6, stroke_width=0, fill_color=BLAU, fill_opacity=0.6).move_to(V(-5.0, 0.6), aligned_edge=DOWN)
         k1 = Line(ax1.c2p(0, 0), ax1.c2p(4, 4), color=BLAU, stroke_width=5)
-        self.schritt("Schritt 1: Ein gerades Gefäss. Das Wasser steigt immer gleich schnell: Der Graph ist eine Gerade.")
+        self.schritt("Schritt 1: Gerades Gefäss. Das Wasser steigt immer gleich schnell: eine Gerade.")
         self.add(w1)
         self.play(Transform(w1, z1), Create(k1), run_time=3.0, rate_func=linear)
         self.pause(1.5)
@@ -49,7 +49,7 @@ class Clip(MatheoSzene):
         oben = Rectangle(width=0.4, height=0.8, stroke_width=0, fill_color=ROT, fill_opacity=0.5).move_to(V(-0.2, 1.5), aligned_edge=DOWN)
         k2a = Line(ax2.c2p(0, 0), ax2.c2p(3.4, 2.12), color=ROT, stroke_width=5)
         k2b = Line(ax2.c2p(3.4, 2.12), ax2.c2p(4, 4), color=ROT, stroke_width=5)
-        self.schritt("Schritt 2: Unten ist das Gefäss breit. Das Wasser steigt langsam – der Graph ist flach.")
+        self.schritt("Schritt 2: Unten ist es breit. Das Wasser steigt langsam – der Graph ist flach.")
         self.play(GrowFromEdge(unten, DOWN), Create(k2a), run_time=3.0, rate_func=linear)
         self.pause(1.0)
 

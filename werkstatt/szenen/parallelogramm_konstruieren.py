@@ -39,7 +39,7 @@ class Clip(MatheoSzene):
         self.pause(1.0)
 
         # 3
-        self.schritt("Schritt 2: In A den Winkel 60° antragen und darauf b = 2.5 cm abmessen. So entsteht D.")
+        self.schritt("Schritt 2: In A den Winkel 60° antragen, darauf b = 2.5 cm abmessen: Punkt D.")
         strahl = Line(A, A + 3.4 * V(np.cos(AL), np.sin(AL)), color=GRAU, stroke_width=3)
         self.play(Create(strahl), Create(winkelbogen(A, B, D, 0.6, ROT)))
         self.play(Write(formel(r"60^\circ", 28, color=ROT).move_to(winkelmitte(A, B, D, 0.95))))
@@ -48,7 +48,7 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 4
-        self.schritt("Schritt 3: Zirkelbogen um B mit Radius b und um D mit Radius a. Wo sie sich kreuzen, liegt C.")
+        self.schritt("Schritt 3: Bogen um B mit Radius b, um D mit Radius a. Sie kreuzen sich in C.")
         b1 = Arc(radius=2.5 * K, start_angle=AL - 0.35, angle=0.7, arc_center=B, color=VIOLETT, stroke_width=3)
         b2 = Arc(radius=4.0 * K, start_angle=-0.18, angle=0.36, arc_center=D, color=VIOLETT, stroke_width=3)
         self.play(Create(b1))
@@ -57,7 +57,7 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 5
-        self.schritt("Jetzt B mit C und D mit C verbinden. Gegenüberliegende Seiten sind parallel und gleich lang.")
+        self.schritt("B und D mit C verbinden. Gegenüberliegende Seiten sind parallel und gleich lang.")
         self.play(Create(Line(B, C, color=TINTE, stroke_width=5)), Create(Line(D, C, color=TINTE, stroke_width=5)))
         fl = Polygon(A, B, C, D, stroke_width=0, fill_color=BLAU, fill_opacity=0.3)
         self.play(FadeIn(fl))

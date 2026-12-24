@@ -54,7 +54,7 @@ class Clip(MatheoSzene):
         # 3
         Q = S + 2.3 * W1
         rr = np.linalg.norm(Q - P1)
-        self.schritt("Schritt 2: Von zwei Nachbarpunkten aus gleich grosse Bögen. Linie durch S und den Kreuzpunkt.")
+        self.schritt("Schritt 2: Zwei gleiche Bögen von Nachbarpunkten. Linie durch S und Kreuzpunkt.")
         self.play(Create(bogen_punkt(P1, Q, rr)), Create(bogen_punkt(P2, Q, rr)))
         w1 = Line(S - 2.8 * W1, S + 2.8 * W1, color=ROT, stroke_width=4)
         self.play(Create(w1))

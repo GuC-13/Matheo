@@ -40,7 +40,7 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 2
-        self.schritt("Schritt 1: Zirkel in A einstechen, mehr als halb so weit wie AB öffnen. Bogen oben und unten.")
+        self.schritt("Schritt 1: Zirkel weiter als halb AB öffnen. In A einstechen, Bogen oben und unten.")
         rad = DashedLine(A, S1, color=VIOLETT, stroke_width=3)
         self.play(Create(rad))
         ba = boegen(A, True)
@@ -49,7 +49,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 3
-        self.schritt("Schritt 2: Zirkel gleich weit offen lassen. In B einstechen und auch zwei Bögen zeichnen.")
+        self.schritt("Schritt 2: Zirkel gleich weit offen lassen. In B einstechen, wieder zwei Bögen.")
         rad2 = DashedLine(B, S1, color=GRUEN, stroke_width=3)
         self.play(Create(rad2))
         bb = boegen(B, False)
@@ -59,7 +59,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 4
-        self.schritt("Schritt 3: Die zwei Kreuzungspunkte mit dem Lineal verbinden. Das ist die Mittelsenkrechte.")
+        self.schritt("Schritt 3: Die zwei Kreuzungspunkte verbinden. Das ist die Mittelsenkrechte.")
         ms = Line(S2 + V(0, -0.35), S1 + V(0, 0.9), color=ROT, stroke_width=5)
         self.play(Create(ms))
         m = V(-3.0, 0.0)
@@ -86,6 +86,6 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 6
-        self.schritt("Merke: Zwei gleich grosse Bögen um A und um B schlagen, die Kreuzungspunkte verbinden.")
+        self.schritt("Merke: Gleich grosse Bögen um A und um B, dann die Kreuzungspunkte verbinden.")
         self.merksatz(gl, ROT)
         self.pause(3.5)

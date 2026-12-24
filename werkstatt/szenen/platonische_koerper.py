@@ -83,7 +83,7 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 6
-        self.schritt("Merke: Zusammen weniger als 360° – das klappt nur 5-mal. Darum gibt es 5 platonische Körper.")
+        self.schritt("Merke: Weniger als 360° klappt nur 5-mal. Darum gibt es 5 platonische Körper.")
         self.play(FadeOut(r2), FadeOut(r3))
         namen = ["Tetraeder", "Oktaeder", "Ikosaeder", "Würfel", "Dodekaeder"]
         liste_ = VGroup(*[Text(f"{i + 1}. {n}", font_size=32) for i, n in enumerate(namen)]).arrange(DOWN, aligned_edge=LEFT, buff=0.22).move_to(V(0, 0.2))

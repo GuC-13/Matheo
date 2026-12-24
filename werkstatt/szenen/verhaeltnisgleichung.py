@@ -24,7 +24,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 2
-        self.schritt("Schritt 1: Doppelt so viele Kilo kosten doppelt so viel. Das Verhältnis bleibt gleich.")
+        self.schritt("Schritt 1: Doppelt so viele Kilo kosten doppelt so viel. Gleiches Verhältnis!")
         g = MathTex(r"\frac{3}{12} = \frac{5}{x}", font_size=64, color=BLAU).move_to(V(X - 0.4, 1.6))
         self.play(Write(g))
         self.pause(2.0)
@@ -52,7 +52,7 @@ class Clip(MatheoSzene):
 
         # 6
         m = Text("Proportional: Verhältnis bleibt gleich\n→ zwei gleiche Brüche", font_size=28).move_to(V(0, -2.2))
-        self.schritt("Merke: Bei proportionalen Grössen bleibt das Verhältnis gleich. Zwei gleiche Brüche aufschreiben.")
+        self.schritt("Merke: Proportional heisst gleiches Verhältnis. Schreibe zwei gleiche Brüche auf.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

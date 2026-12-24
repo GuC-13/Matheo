@@ -36,7 +36,7 @@ class Clip(MatheoSzene):
             w = np.arctan2(*(P[(k + 1) % 6] - z)[1::-1])
             return Arc(R, w - 0.3, 0.6, arc_center=z, color=VIOLETT, stroke_width=4)
 
-        self.schritt("Schritt 1: Zirkel so weit öffnen wie r. Oben einstechen und einen Bogen auf den Kreis machen.")
+        self.schritt("Schritt 1: Zirkel so weit öffnen wie r. Oben einstechen, Bogen auf den Kreis.")
         self.play(FadeIn(punkt(P[0], VIOLETT, 0.09)))
         self.play(Create(bogen(0)))
         self.play(FadeIn(punkt(P[1], VIOLETT, 0.09)))
@@ -65,7 +65,7 @@ class Clip(MatheoSzene):
         # 6
         uk = formel(r"\text{Kreis: } \pi \cdot d", 42).move_to(V(X, 0.2))
         pi = formel(r"\pi > 3", 54, color=GOLD).move_to(V(X, -1.1))
-        self.schritt("Der Kreis ist aussen herum etwas länger als das Sechseck. Darum ist Pi etwas mehr als 3.")
+        self.schritt("Der Kreis ist etwas länger als das Sechseck. Darum ist Pi etwas mehr als 3.")
         self.play(Indicate(kreis, color=ROT))
         self.play(Write(uk))
         self.play(Write(pi))

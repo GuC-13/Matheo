@@ -71,7 +71,7 @@ class Clip(MatheoSzene):
 
         # 5
         k = Circle(RU, color=GRUEN, stroke_width=5).move_to(U)
-        self.schritt("Schritt 3: Zirkel in U einstechen, bis A öffnen und den Kreis zeichnen. Er trifft alle Ecken.")
+        self.schritt("Schritt 3: In U einstechen, bis A öffnen. Der Kreis trifft alle Ecken.")
         self.play(Create(k), run_time=2.0)
         self.pause(2.5)
 

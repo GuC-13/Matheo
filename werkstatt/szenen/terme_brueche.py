@@ -37,7 +37,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 4
-        self.schritt("Schritt 3: Mit Variablen geht es genauso. x halbe plus x drittel gibt fünf Sechstel x.")
+        self.schritt("Schritt 3: Mit Variablen genauso: x halbe plus x drittel gibt fünf Sechstel x.")
         v1 = MathTex(r"\frac{x}{2} + \frac{x}{3}", font_size=48).move_to(V(X, 2.1))
         v2 = MathTex(r"= \frac{3x}{6} + \frac{2x}{6}", font_size=48).move_to(V(X, 0.85))
         v3 = MathTex(r"= \frac{5x}{6}", font_size=48, color=VIOLETT).move_to(V(X - 0.5, -0.4))
@@ -48,7 +48,7 @@ class Clip(MatheoSzene):
 
         # 5
         m = Text("Klammer zuerst. Plus: gleichnamig machen.\nMal: Zähler · Zähler, Nenner · Nenner", font_size=24).move_to(V(2.5, -1.75))
-        self.schritt("Merke: Klammer zuerst. Bei plus gleichnamig machen. Bei mal oben mal oben, unten mal unten.")
+        self.schritt("Merke: Klammer zuerst. Plus: gleichnamig machen. Mal: oben mal oben, unten mal unten.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

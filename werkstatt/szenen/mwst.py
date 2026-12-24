@@ -41,7 +41,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 4
-        self.schritt("Schritt 3: Rückwärts: Ein Preis von 108.10 Fr. durch 1.081 gibt 100 Fr. für den Anbieter.")
+        self.schritt("Schritt 3: Rückwärts: 108.10 Fr. durch 1.081 gibt 100 Fr. für den Anbieter.")
         f3 = formel(r"108.10 : 1.081 = 100", 42, color=VIOLETT).move_to(V(-3.0, -0.5))
         f3b = Text("MWST: 8.10 Fr.", font_size=26, color=VIOLETT).move_to(V(-3.0, -1.3))
         self.play(Write(f3))
@@ -50,7 +50,7 @@ class Clip(MatheoSzene):
 
         # 5
         mk = Text("Verkaufspreis = 108.1 %\nAnbieter 100 % + MWST 8.1 %", font_size=28).move_to(V(X - 0.4, -1.9))
-        self.schritt("Merke: Der Verkaufspreis ist 108.1 %. Davon gehören 100 % dem Anbieter und 8.1 % sind MWST.")
+        self.schritt("Merke: Verkaufspreis = 108.1 %. Davon sind 100 % für den Anbieter, 8.1 % MWST.")
         self.play(FadeIn(mk))
         self.merksatz(mk, GRUEN)
         self.pause(3.5)

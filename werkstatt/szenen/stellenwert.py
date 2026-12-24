@@ -39,19 +39,19 @@ class Clip(MatheoSzene):
             kz = kasten(x0 + i * w, 0.75, w, 0.6, farbe, 0.35)
             zz = kasten(x0 + i * w, 0.15, w, 0.6, None, 0)
             zellen.add(VGroup(kz, Text(k, font_size=24).move_to(kz), zz, Text(z, font_size=34).move_to(zz)))
-        self.schritt("Schritt 2: In die Stellenwerttafel eintragen. Rot: Millionen, Blau: Tausender, Grün: Einer.")
+        self.schritt("Schritt 2: In die Tafel eintragen. Rot: Millionen, Blau: Tausender, Grün: Einer.")
         self.play(LaggedStart(*[FadeIn(c) for c in zellen], lag_ratio=0.15))
         self.pause(2.5)
 
         # 4
         lesen = VGroup(*[Text(t, font_size=34, color=f) for t, f in (("4 Millionen", ROT), ("307 Tausend", BLAU), ("52", GRUEN))]
                        ).arrange(RIGHT, buff=0.4, aligned_edge=UP).move_to(V(0, -0.75))
-        self.schritt("Schritt 3: Gruppe für Gruppe lesen: vier Millionen dreihundertsiebentausend zweiundfünfzig.")
+        self.schritt("Schritt 3: Lesen: vier Millionen dreihundertsiebentausend zweiundfünfzig.")
         self.play(Write(lesen), run_time=2.0)
         self.pause(2.5)
 
         # 5
-        self.schritt("Auf dem Zahlenstrahl liegt sie zwischen 4 Millionen und 5 Millionen, nahe bei 4.3 Millionen.")
+        self.schritt("Auf dem Zahlenstrahl: zwischen 4 und 5 Millionen, nahe bei 4.3 Millionen.")
         self.play(FadeOut(zellen))
         nl = NumberLine(x_range=[4000000, 5000000, 100000], length=10, include_numbers=False,
                         color=TINTE, stroke_width=3).move_to(V(0, 0.4))

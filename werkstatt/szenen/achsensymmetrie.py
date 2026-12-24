@@ -28,7 +28,7 @@ class Clip(MatheoSzene):
                          color=TINTE, stroke_width=4, fill_color=BLAU, fill_opacity=0.5)
 
         # 1
-        self.schritt("Achsensymmetrisch: Man kann die Figur so falten, dass beide Hälften aufeinander liegen.")
+        self.schritt("Achsensymmetrisch heisst: Beim Falten liegen beide Hälften genau aufeinander.")
         self.play(FadeIn(links), FadeIn(rechts))
         a1 = achse(V(x, YM + 1.6), V(x, YM - 1.4))
         self.play(Create(a1))
@@ -43,7 +43,7 @@ class Clip(MatheoSzene):
         # 2
         x = XS[1]
         r = Rectangle(width=2.4, height=1.5, color=TINTE, stroke_width=4, fill_color=GRUEN, fill_opacity=0.45).move_to(V(x, YM))
-        self.schritt("Schritt 1: Rechteck. Senkrecht und waagrecht in der Mitte falten geht. Die Diagonale passt nicht!")
+        self.schritt("Schritt 1: Rechteck. Senkrecht und waagrecht falten geht. Die Diagonale nicht!")
         self.play(FadeIn(r))
         self.play(Create(achse(V(x, YM + 1.1), V(x, YM - 1.1))), Create(achse(V(x - 1.5, YM), V(x + 1.5, YM))))
         dg = DashedLine(V(x - 1.2, YM - 0.75), V(x + 1.2, YM + 0.75), color=GRAU, stroke_width=3)

@@ -34,7 +34,7 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 3
-        self.schritt("Schritt 2: Jede Ecke mit der Mitte der Gegenseite verbinden. Das sind die Schwerlinien.")
+        self.schritt("Schritt 2: Ecken mit der Mitte der Gegenseite verbinden: Das sind die Schwerlinien.")
         s = [Line(C, Mc, color=BLAU, stroke_width=4), Line(A, Ma, color=GRUEN, stroke_width=4),
              Line(B, Mb, color=VIOLETT, stroke_width=4)]
         for l in s:
@@ -43,7 +43,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 4
-        self.schritt("Schritt 3: S teilt jede Schwerlinie im Verhältnis 2 : 1. Das lange Stück liegt bei der Ecke.")
+        self.schritt("Schritt 3: S teilt jede Schwerlinie 2 : 1. Das lange Stück liegt bei der Ecke.")
         lang = Line(C, S, color=ROT, stroke_width=9)
         kurz = Line(S, Mc, color=GELB, stroke_width=9)
         self.play(Create(lang))
@@ -54,7 +54,7 @@ class Clip(MatheoSzene):
 
         # 5
         m = Text("Schwerlinie: Ecke →\nMitte der Gegenseite.\nS teilt sie 2 : 1.", font_size=28).move_to(V(X, -0.3))
-        self.schritt("Merke: Schwerlinien gehen von der Ecke zur Seitenmitte. Der Schwerpunkt S teilt sie 2 : 1.")
+        self.schritt("Merke: Schwerlinien gehen von der Ecke zur Seitenmitte. S teilt sie 2 : 1.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

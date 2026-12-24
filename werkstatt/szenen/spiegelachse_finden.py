@@ -62,7 +62,7 @@ class Clip(MatheoSzene):
 
         # 4
         B, B2 = P["B"], BILD["B"]
-        self.schritt("Schritt 3: Kontrolle mit B und B'. Auch ihre Verbindung wird von der Achse senkrecht halbiert.")
+        self.schritt("Schritt 3: Kontrolle: Die Achse halbiert auch die Strecke von B zu B' senkrecht.")
         bb = DashedLine(B, B2, color=GRAU, stroke_width=3)
         self.play(Create(bb))
         Mb = (B + B2) / 2
@@ -71,7 +71,7 @@ class Clip(MatheoSzene):
 
         # 5
         m = Text("Spiegelachse =\nMittelsenkrechte\nvon A und A'", font_size=30).move_to(V(X, 0.2))
-        self.schritt("Merke: Die Spiegelachse ist die Mittelsenkrechte von einem Punkt und seinem Bildpunkt.")
+        self.schritt("Merke: Die Spiegelachse ist die Mittelsenkrechte von Punkt und Bildpunkt.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

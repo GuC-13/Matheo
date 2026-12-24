@@ -38,7 +38,7 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 3
-        self.schritt("Schritt 2: Die richtige Seite wählen: unter der blauen, rechts der roten, über der violetten.")
+        self.schritt("Schritt 2: Die richtige Seite: unter Blau, rechts von Rot, über Violett.")
         feld = Polygon(ax.c2p(1, 2), ax.c2p(4, 2), ax.c2p(1, 5), stroke_width=0, fill_color=GRUEN, fill_opacity=0.4)
         self.play(FadeIn(feld))
         self.pause(2.0)

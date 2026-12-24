@@ -26,19 +26,19 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 2
-        self.schritt("Schritt 1: Vor den Ferien kaufst du 200 €. Die Bank verkauft dir die Euro: 200 · 0.97 = 194 Fr.")
+        self.schritt("Schritt 1: Du kaufst 200 €. Die Bank verkauft sie dir: 200 · 0.97 = 194 Fr.")
         f1 = formel(r"200 \cdot 0.97 = 194 \text{ Fr.}", 44, color=ROT).move_to(V(X, 1.9))
         self.play(Write(f1))
         self.pause(2.0)
 
         # 3
-        self.schritt("Schritt 2: Nach den Ferien bringst du 50 € zurück. Jetzt kauft die Bank an: 50 · 0.92 = 46 Fr.")
+        self.schritt("Schritt 2: Du bringst 50 € zurück. Die Bank kauft sie an: 50 · 0.92 = 46 Fr.")
         f2 = formel(r"50 \cdot 0.92 = 46 \text{ Fr.}", 44, color=GRUEN).move_to(V(X, 0.9))
         self.play(Write(f2))
         self.pause(2.0)
 
         # 4
-        self.schritt("Schritt 3: Wie viele Euro bekommst du für 97 Fr.? Umgekehrt rechnen: durch den Kurs teilen.")
+        self.schritt("Schritt 3: Wie viele Euro gibt es für 97 Fr.? Jetzt durch den Kurs teilen.")
         f3 = formel(r"97 : 0.97 = 100 \text{ €}", 44, color=BLAU).move_to(V(X, -0.1))
         f3 = formel(r"97 : 0.97 = 100 \text{ Euro}", 44, color=BLAU).move_to(V(X, -0.1))
         self.play(Write(f3))

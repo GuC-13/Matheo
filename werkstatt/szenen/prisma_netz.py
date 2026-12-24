@@ -41,7 +41,7 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 2
-        self.schritt("Schritt 1: Für jede Seite gibt es ein Rechteck. Es ist so breit wie die Seite und so hoch wie das Prisma.")
+        self.schritt("Schritt 1: Ein Rechteck pro Seite: so breit wie die Seite, so hoch wie das Prisma.")
         self.play(LaggedStart(*[FadeIn(r) for r in recs], lag_ratio=0.4))
         bl = VGroup(*[Text(str(b), font_size=24).move_to(r.get_bottom() + UP * 0.3) for b, r in zip(breiten, recs)])
         self.play(FadeIn(bl))
@@ -60,7 +60,7 @@ class Clip(MatheoSzene):
 
         # 5
         m = Text("2 Grundflächen\n+ 1 Rechteck pro Seite", font_size=28).move_to(V(X, -1.3))
-        self.schritt("Merke: Ein Prismennetz hat 2 Grundflächen und ein Rechteck für jede Seite der Grundfläche.")
+        self.schritt("Merke: Ein Prismennetz hat 2 Grundflächen und zu jeder Seite ein Rechteck.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

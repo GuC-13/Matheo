@@ -25,7 +25,7 @@ class Clip(MatheoSzene):
         s = Line(A, B, color=BLAU, stroke_width=5)
 
         # 1
-        self.schritt("Ein Kreis hat den Radius 5 cm. Eine Sehne ist 3 cm vom Mittelpunkt entfernt. Wie lang ist sie?")
+        self.schritt("Kreis mit Radius 5 cm. Die Sehne ist 3 cm von M entfernt. Wie lang ist sie?")
         self.play(Create(k), FadeIn(punkt(M, TINTE, 0.08)), Write(formel("M", 30).next_to(M, UP, 0.2)))
         self.play(Create(s), Write(formel("A", 30).next_to(A, DL, 0.05)), Write(formel("B", 30).next_to(B, DR, 0.05)))
         self.pause(2.0)
@@ -60,7 +60,7 @@ class Clip(MatheoSzene):
 
         # 5
         m = Text("Radius, Abstand und\nhalbe Sehne: rechtwinkliges\nDreieck → Pythagoras", font_size=26).move_to(V(X, -1.9))
-        self.schritt("Merke: Radius, Abstand und halbe Sehne bilden ein rechtwinkliges Dreieck. Dann hilft Pythagoras.")
+        self.schritt("Merke: Radius, Abstand und halbe Sehne: rechtwinkliges Dreieck, also Pythagoras.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

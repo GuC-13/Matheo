@@ -52,7 +52,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 3
-        self.schritt("Schritt 2: In beiden Schnittpunkten einstechen. Zwei gleich grosse Bögen, die sich kreuzen.")
+        self.schritt("Schritt 2: In beiden Schnittpunkten einstechen. Zwei gleiche Bögen kreuzen sich.")
         self.play(Create(bogen_um(P1, Q, GRUEN)))
         self.play(Create(bogen_um(P2, Q, GRUEN)))
         self.play(FadeIn(punkt(Q, ROT, 0.09)))

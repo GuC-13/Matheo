@@ -63,6 +63,6 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 6
-        self.schritt("Merke: Beim Parallelogramm rechnest du g · h – mit der senkrechten Höhe, nicht der schiefen Seite.")
+        self.schritt("Merke: Fläche = g · h. Nimm die senkrechte Höhe, nicht die schiefe Seite.")
         self.merksatz(f1)
         self.pause(3.5)

@@ -40,7 +40,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 3
-        self.schritt("Schritt 2: Dann mal die Prozentzahl: Unterkunft 45 · 24 = 1080 Fr. Genauso für die anderen.")
+        self.schritt("Schritt 2: Mal die Prozentzahl: Unterkunft 45 · 24 = 1080 Fr. Die anderen genauso.")
         zeilen = VGroup(*[Text(f"{n}: {p} · 24 = {p * 24} Fr.", font_size=26, color=f) for n, p, f in TEILE]
                         ).arrange(DOWN, buff=0.22, aligned_edge=LEFT).move_to(V(X, 0.5))
         for z in zeilen:
@@ -55,7 +55,7 @@ class Clip(MatheoSzene):
 
         # 5
         m = Text("Betrag = Ganzes : 100 · Prozentzahl", font_size=28).move_to(V(0.5, -2.3))
-        self.schritt("Merke: Zuerst 1 % ausrechnen, dann mal die Prozentzahl. Am Schluss die Summe kontrollieren.")
+        self.schritt("Merke: Zuerst 1 % ausrechnen, dann mal die Prozentzahl. Summe kontrollieren.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

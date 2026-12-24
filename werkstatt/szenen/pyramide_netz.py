@@ -34,13 +34,13 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 2
-        self.schritt("Schritt 1: An jede Seite kommt ein gleichschenkliges Dreieck. Das sind die Seitenflächen.")
+        self.schritt("Schritt 1: An jede Seite kommt ein gleichschenkliges Dreieck als Seitenfläche.")
         self.play(LaggedStart(*[FadeIn(d) for d in dreiecke], lag_ratio=0.3))
         self.play(FadeIn(Text("4 Dreiecke + 1 Quadrat", font_size=28).move_to(V(X, 2.0))))
         self.pause(2.0)
 
         # 3
-        self.schritt("Schritt 2: Wo steht die Spitze nach dem Falten? Wir zeichnen die Diagonalen des Quadrats.")
+        self.schritt("Schritt 2: Wo steht nachher die Spitze? Wir zeichnen die Diagonalen des Quadrats.")
         d1 = DashedLine(ecken[0], ecken[2], color=TINTE, stroke_width=3)
         d2 = DashedLine(ecken[1], ecken[3], color=TINTE, stroke_width=3)
         self.play(Create(d1), Create(d2))
@@ -48,7 +48,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 4
-        self.schritt("Schritt 3: Beim Hochfalten treffen sich alle Spitzen genau über F. F ist der Höhenfusspunkt.")
+        self.schritt("Schritt 3: Gefaltet treffen sich die Spitzen genau über F, dem Höhenfusspunkt.")
         spitzen = [d.get_vertices()[2] for d in dreiecke]
         pf = VGroup(*[Arrow(s, M + (s - M) * 0.3, buff=0.1, color=GRUEN, stroke_width=4, tip_length=0.18) for s in spitzen])
         self.play(LaggedStart(*[GrowArrow(p) for p in pf], lag_ratio=0.2))
@@ -56,7 +56,7 @@ class Clip(MatheoSzene):
 
         # 5
         m = Text("Höhenfusspunkt F =\nMitte der Grundfläche\n(Diagonalen-Schnittpunkt)", font_size=28).move_to(V(X, 0.0))
-        self.schritt("Merke: Der Höhenfusspunkt liegt in der Mitte der Grundfläche, wo sich die Diagonalen schneiden.")
+        self.schritt("Merke: Der Höhenfusspunkt liegt dort, wo sich die Diagonalen schneiden.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

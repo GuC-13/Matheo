@@ -73,7 +73,7 @@ class Clip(MatheoSzene):
 
         # 6
         m = Text("Höhe: von der Ecke\nsenkrecht auf die Gegenseite", font_size=28).move_to(V(X, -0.6))
-        self.schritt("Merke: Eine Höhe geht von der Ecke senkrecht auf die Gegenseite. Alle drei treffen sich in H.")
+        self.schritt("Merke: Höhen gehen von der Ecke senkrecht auf die Gegenseite. Sie treffen sich in H.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

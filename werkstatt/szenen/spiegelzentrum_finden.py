@@ -27,7 +27,7 @@ class Clip(MatheoSzene):
         l2 = VGroup(*[formel(k + "'", 32).move_to(BILD[k] - off[k] * 1.1) for k in P])
 
         # 1
-        self.schritt("Das grüne Dreieck ist am Punkt gespiegelt – es steht auf dem Kopf. Wo ist das Zentrum Z?")
+        self.schritt("Das grüne Dreieck ist an einem Punkt gespiegelt. Wo ist das Zentrum Z?")
         self.play(FadeIn(d1), FadeIn(d2), Write(l1), Write(l2))
         self.pause(2.5)
 
@@ -45,7 +45,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 4
-        self.schritt("Schritt 3: Kontrolle. Z liegt genau in der Mitte: A bis Z ist gleich lang wie Z bis A'.")
+        self.schritt("Schritt 3: Kontrolle. Z ist in der Mitte: A bis Z ist so lang wie Z bis A'.")
         s1 = Line(P["A"], Z, color=VIOLETT, stroke_width=6)
         s2 = Line(Z, BILD["A"], color=VIOLETT, stroke_width=6)
         self.play(Create(s1))
@@ -55,7 +55,7 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 5
-        self.schritt("Übrigens: Zwei Spiegelungen an senkrechten Achsen durch Z ergeben dieselbe Punktspiegelung.")
+        self.schritt("Übrigens: An zwei senkrechten Achsen durch Z spiegeln ergibt dasselbe Bild.")
         a1 = DashedLine(Z + V(-0.95, 0), Z + V(0.95, 0), color=ROT, stroke_width=3)
         a2 = DashedLine(Z + V(0, -0.95), Z + V(0, 0.95), color=ROT, stroke_width=3)
         self.play(Create(a1), Create(a2))

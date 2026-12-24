@@ -43,7 +43,7 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 3
-        self.schritt("Schritt 2: Gegenüberliegende Flächen haben hier die gleiche Farbe. Sie berühren sich nie.")
+        self.schritt("Schritt 2: Gleiche Farbe heisst: Die Flächen liegen gegenüber. Sie berühren sich nie.")
         self.play(*[q.animate.set_fill(f, 0.6) for q, f in zip(n1, farben)])
         t2 = Text("✓ Gegenüber: nie Nachbarn", font_size=28, color=GRUEN).move_to(V(X, 1.1))
         self.play(FadeIn(t2))
@@ -52,7 +52,7 @@ class Clip(MatheoSzene):
         # 4
         falsch = [(0, 0), (1, 0), (0, 1), (1, 1), (2, 1), (3, 1)]
         n2 = netz(falsch, -5.6, -0.85, [GRAU] * 6)
-        self.schritt("Schritt 3: Dieses Netz geht nicht. Es hat einen 2×2-Block – dort würden Flächen übereinander liegen.")
+        self.schritt("Schritt 3: Dieses Netz geht nicht. Beim 2×2-Block liegen Flächen übereinander.")
         self.play(FadeIn(n2))
         block = SurroundingRectangle(VGroup(n2[0], n2[1], n2[2], n2[3]), color=ROT, buff=0.05, stroke_width=6)
         self.play(Create(block))
@@ -61,7 +61,7 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 5
-        self.schritt("So korrigieren wir: Das Quadrat oben links wandert nach unten. Jetzt ist es ein Würfelnetz.")
+        self.schritt("Das Quadrat oben links wandert nach unten. Jetzt ist es ein Würfelnetz.")
         self.play(FadeOut(block), n2[0].animate.move_to(V(-5.6 + 1 * S, -0.85 - 2 * S)), run_time=1.5)
         self.play(n2.animate.set_fill(GRUEN, 0.5))
         self.pause(2.0)
