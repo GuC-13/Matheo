@@ -4,7 +4,7 @@ META = {
     "id": "kegel-ein-drittel-zylinder",
     "titel": "Volumen des Kegels – ein Drittel vom Zylinder",
     "lernziele": ["M3K5-5a-2"],
-    "uebungen": ["m3-5a-kegel", "m2-8-kegel"],
+    "uebungen": ["m3-5a-kegel"],
     "kernidee": "Ein Kegel passt genau 3-mal in den Zylinder mit gleicher Grundfläche und gleicher Höhe. "
                 "Darum ist sein Volumen ein Drittel des Zylindervolumens.",
     "merksatz": "V Kegel = G · h : 3 = r · r · π · h : 3",

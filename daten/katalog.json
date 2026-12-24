@@ -3220,8 +3220,7 @@
    "kernidee": "Ein Kegel passt genau 3-mal in den Zylinder mit gleicher Grundfläche und gleicher Höhe. Darum ist sein Volumen ein Drittel des Zylindervolumens.",
    "merksatz": "V Kegel = G · h : 3 = r · r · π · h : 3",
    "uebungen": [
-    "m3-5a-kegel",
-    "m2-8-kegel"
+    "m3-5a-kegel"
    ],
    "dauer": 33.8,
    "schritte": [
@@ -3585,8 +3584,7 @@
    "kernidee": "Die Schale einer Kugel reicht genau für vier Kreise mit dem gleichen Radius. Darum ist die Oberfläche 4 · r · r · π.",
    "merksatz": "O Kugel = 4 · r · r · π = 4πr²",
    "uebungen": [
-    "m3-5a-kugel-ober",
-    "m2-8-kugel-surf"
+    "m3-5a-kugel-ober"
    ],
    "dauer": 33.0,
    "schritte": [

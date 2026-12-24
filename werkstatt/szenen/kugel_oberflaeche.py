@@ -4,7 +4,7 @@ META = {
     "id": "kugel-oberflaeche-vier-kreise",
     "titel": "Oberfläche der Kugel – vier Kreise Schale",
     "lernziele": ["M3K5-5a-5"],
-    "uebungen": ["m3-5a-kugel-ober", "m2-8-kugel-surf"],
+    "uebungen": ["m3-5a-kugel-ober"],
     "kernidee": "Die Schale einer Kugel reicht genau für vier Kreise mit dem gleichen Radius. "
                 "Darum ist die Oberfläche 4 · r · r · π.",
     "merksatz": "O Kugel = 4 · r · r · π = 4πr²",
