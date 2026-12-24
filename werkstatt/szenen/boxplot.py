@@ -60,7 +60,7 @@ class Clip(MatheoSzene):
         # 6
         self.schritt("Gleitender Durchschnitt: 3 Werte mitteln, dann eins weiterrücken.")
         rahmen = SurroundingRectangle(zahlen[0:3], color=VIOLETT, buff=0.12)
-        mw = ["3", "3,7", "4,3"]
+        mw = ["3", "3.7", "4.3"]
         alt = None
         for i in range(3):
             t = Text("Ø " + mw[i], font_size=26, color=VIOLETT).next_to(zahlen[i + 1], UP, 0.3)

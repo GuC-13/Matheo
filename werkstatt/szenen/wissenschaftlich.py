@@ -23,26 +23,26 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 2
-        self.schritt("Schritt 1: Das Komma nach links schieben, bis eine Zahl zwischen 1 und 10 bleibt: 1,5.")
+        self.schritt("Schritt 1: Das Komma nach links schieben, bis eine Zahl zwischen 1 und 10 bleibt: 1.5.")
         pf = Arrow(z.get_right() + UP * 0.45, z[0][1].get_center() + UP * 0.45, color=ROT, buff=0, stroke_width=4)
         self.play(GrowArrow(pf), FadeIn(Text("8 Stellen", font_size=26, color=ROT).next_to(pf, UP, 0.08)))
         self.pause(1.5)
 
         # 3
         self.schritt("Schritt 2: Das Komma ist 8 Stellen gewandert. Also mal 10 hoch 8.")
-        f = formel(r"1{,}5 \cdot 10^{8} \text{ km}", 54, color=BLAU).move_to(V(-2.6, 1.0))
+        f = formel(r"1.5 \cdot 10^{8} \text{ km}", 54, color=BLAU).move_to(V(-2.6, 1.0))
         self.play(Write(f))
         self.pause(2.0)
 
         # 4
         self.schritt("Schritt 3: Winzige Zahlen: Komma nach rechts, die Hochzahl wird negativ.")
-        f2 = formel(r"0{,}000\,07 \text{ m} = 7 \cdot 10^{-5} \text{ m}", 46, color=ROT).move_to(V(-1.6, -0.2))
+        f2 = formel(r"0.000\,07 \text{ m} = 7 \cdot 10^{-5} \text{ m}", 46, color=ROT).move_to(V(-1.6, -0.2))
         self.play(Write(f2))
         self.pause(2.0)
 
         # 5
-        self.schritt("Ordnen: Zuerst die Hochzahlen vergleichen. 9 · 10³ < 2 · 10⁴ < 1,5 · 10⁸.")
-        f3 = formel(r"9 \cdot 10^{3} < 2 \cdot 10^{4} < 1{,}5 \cdot 10^{8}", 42, color=VIOLETT).move_to(V(-1.6, -1.3))
+        self.schritt("Ordnen: Zuerst die Hochzahlen vergleichen. 9 · 10³ < 2 · 10⁴ < 1.5 · 10⁸.")
+        f3 = formel(r"9 \cdot 10^{3} < 2 \cdot 10^{4} < 1.5 \cdot 10^{8}", 42, color=VIOLETT).move_to(V(-1.6, -1.3))
         self.play(Write(f3))
         self.pause(2.5)
 

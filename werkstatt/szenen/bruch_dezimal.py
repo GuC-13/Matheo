@@ -5,7 +5,7 @@ META = {
     "titel": "Brüche in Dezimalzahlen umwandeln – auch negative",
     "lernziele": ["M2K1-1a-4"],
     "uebungen": ["m2-1a-fdp", "bw-b2d"],
-    "kernidee": "Ein Bruchstrich ist ein Geteiltzeichen: 3/4 = 3 : 4 = 0,75. Das Minus bleibt einfach vorne. "
+    "kernidee": "Ein Bruchstrich ist ein Geteiltzeichen: 3/4 = 3 : 4 = 0.75. Das Minus bleibt einfach vorne. "
                 "Als Dezimalzahlen lassen sich Brüche leicht auf dem Zahlenstrahl ordnen.",
     "merksatz": "Bruchstrich = geteilt: Zähler : Nenner.",
 }
@@ -18,19 +18,19 @@ class Clip(MatheoSzene):
 
         # 1
         self.schritt("Der Bruchstrich bedeutet «geteilt durch».")
-        f1 = MathTex(r"\frac{3}{4} = 3 : 4 = 0{,}75", font_size=54, color=BLAU).move_to(V(-2.6, 2.0))
+        f1 = MathTex(r"\frac{3}{4} = 3 : 4 = 0.75", font_size=54, color=BLAU).move_to(V(-2.6, 2.0))
         self.play(Write(f1), run_time=2.0)
         self.pause(2.0)
 
         # 2
         self.schritt("Schritt 1: Bei einem negativen Bruch bleibt das Minus einfach vorne.")
-        f2 = MathTex(r"-\frac{2}{5} = -(2 : 5) = -0{,}4", font_size=54, color=ROT).move_to(V(-2.6, 0.75))
+        f2 = MathTex(r"-\frac{2}{5} = -(2 : 5) = -0.4", font_size=54, color=ROT).move_to(V(-2.6, 0.75))
         self.play(Write(f2), run_time=2.0)
         self.pause(2.0)
 
         # 3
         self.schritt("Schritt 2: Manchmal hört die Division nie auf. Bei einem Drittel wiederholt sich die 3.")
-        f3 = MathTex(r"\frac{1}{3} = 1 : 3 = 0{,}333\ldots = 0{,}\overline{3}", font_size=50, color=GRUEN).move_to(V(-2.0, -0.55))
+        f3 = MathTex(r"\frac{1}{3} = 1 : 3 = 0.333\ldots = 0.\overline{3}", font_size=50, color=GRUEN).move_to(V(-2.0, -0.55))
         self.play(Write(f3), run_time=2.0)
         self.pause(2.0)
 

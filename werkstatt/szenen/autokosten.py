@@ -19,25 +19,25 @@ class Clip(MatheoSzene):
 
         # 1
         self.schritt("Ein Auto kostet pro Jahr 6000 Fr. fest und dazu 20 Rappen pro km.")
-        f0 = formel(r"6000 \text{ Fr.} + 0{,}20 \text{ Fr. pro km}", 42).move_to(V(-2.4, 2.1))
+        f0 = formel(r"6000 \text{ Fr.} + 0.20 \text{ Fr. pro km}", 42).move_to(V(-2.4, 2.1))
         self.play(Write(f0))
         self.pause(1.5)
 
         # 2
         self.schritt("Schritt 1: Familie A fährt 15 000 km. Gesamtkosten: 6000 + 3000 = 9000 Fr.")
-        a1 = formel(r"6000 + 15\,000 \cdot 0{,}20 = 9000 \text{ Fr.}", 40, color=BLAU).move_to(V(-2.4, 1.1))
+        a1 = formel(r"6000 + 15\,000 \cdot 0.20 = 9000 \text{ Fr.}", 40, color=BLAU).move_to(V(-2.4, 1.1))
         self.play(Write(a1))
         self.pause(1.5)
 
         # 3
         self.schritt("Schritt 2: Durch die km teilen: 9000 : 15 000 = 0.60 Fr. pro km.")
-        a2 = formel(r"9000 : 15\,000 = 0{,}60 \text{ Fr./km}", 40, color=BLAU).move_to(V(-2.4, 0.3))
+        a2 = formel(r"9000 : 15\,000 = 0.60 \text{ Fr./km}", 40, color=BLAU).move_to(V(-2.4, 0.3))
         self.play(Write(a2))
         self.pause(1.5)
 
         # 4
         self.schritt("Schritt 3: Familie B fährt nur 10 000 km: 8000 Fr., also 0.80 Fr. pro km.")
-        b1 = formel(r"8000 : 10\,000 = 0{,}80 \text{ Fr./km}", 40, color=ROT).move_to(V(-2.4, -0.7))
+        b1 = formel(r"8000 : 10\,000 = 0.80 \text{ Fr./km}", 40, color=ROT).move_to(V(-2.4, -0.7))
         self.play(Write(b1))
         self.pause(2.0)
 

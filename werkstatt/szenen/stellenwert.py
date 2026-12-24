@@ -53,7 +53,7 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 5
-        self.schritt("Auf dem Zahlenstrahl liegt sie zwischen 4 Millionen und 5 Millionen, nahe bei 4,3 Millionen.")
+        self.schritt("Auf dem Zahlenstrahl liegt sie zwischen 4 Millionen und 5 Millionen, nahe bei 4.3 Millionen.")
         self.play(FadeOut(zellen))
         nl = NumberLine(x_range=[4000000, 5000000, 100000], length=10, include_numbers=False,
                         color=TINTE, stroke_width=3).move_to(V(0, 0.4))

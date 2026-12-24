@@ -50,7 +50,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 5
-        self.schritt("k grösser als 1 vergrössert, k zwischen 0 und 1 verkleinert. k = 0,5 halbiert.")
+        self.schritt("k grösser als 1 vergrössert, k zwischen 0 und 1 verkleinert. k = 0.5 halbiert.")
         t1 = formel(r"k > 1:\ \text{grösser}", 38, color=ROT).move_to(V(X, 1.9))
         t2 = formel(r"0 < k < 1:\ \text{kleiner}", 38, color=BLAU).move_to(V(X, 1.1))
         d3 = Polygon(*[Z + 0.5 * (e - Z) for e in E], color=VIOLETT, fill_color=VIOLETT, fill_opacity=0.3, stroke_width=3)

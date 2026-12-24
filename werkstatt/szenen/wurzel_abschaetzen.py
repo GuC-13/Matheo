@@ -6,7 +6,7 @@ META = {
     "lernziele": ["M2K1-1c-4", "M2K1-1c-3"],
     "uebungen": ["m2-1c-root", "m2-1b-wurzel"],
     "kernidee": "Für √50 sucht man die Quadratzahlen links und rechts: 49 = 7² und 64 = 8². Also liegt √50 zwischen "
-                "7 und 8 – sehr nahe bei 7. Mit dem Taschenrechner kontrollieren: √50 ≈ 7,07.",
+                "7 und 8 – sehr nahe bei 7. Mit dem Taschenrechner kontrollieren: √50 ≈ 7.07.",
     "merksatz": "Nächste Quadratzahlen suchen: √49 = 7 < √50 < √64 = 8.",
 }
 
@@ -45,7 +45,7 @@ class Clip(MatheoSzene):
         p = nl.n2p(7.07)
         self.play(FadeIn(punkt(p, ROT, 0.11)), Write(formel(r"\sqrt{50}", 34, color=ROT).next_to(p, UP, 0.2)))
         self.pause(1.5)
-        self.play(Write(Text("Taschenrechner: 7,07", font_size=26, color=ROT).move_to(V(X + 0.2, -0.6))))
+        self.play(Write(Text("Taschenrechner: 7.07", font_size=26, color=ROT).move_to(V(X + 0.2, -0.6))))
         self.pause(2.0)
 
         # 5

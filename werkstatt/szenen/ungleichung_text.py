@@ -27,8 +27,8 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 3
-        self.schritt("Schritt 2: Wie eine Gleichung lösen: durch 12 teilen. x ≤ 4,17.")
-        f2 = formel(r"x \le 4{,}17", 50).move_to(V(-2.8, 0.9))
+        self.schritt("Schritt 2: Wie eine Gleichung lösen: durch 12 teilen. x ≤ 4.17.")
+        f2 = formel(r"x \le 4.17", 50).move_to(V(-2.8, 0.9))
         self.play(Write(f2))
         self.pause(1.5)
 

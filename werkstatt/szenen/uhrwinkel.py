@@ -6,7 +6,7 @@ META = {
     "lernziele": ["M2K3-3c-5"],
     "uebungen": ["m2-3c-uhr"],
     "kernidee": "Der Minutenzeiger dreht in 60 Minuten einmal ganz herum: 360° : 60 = 6° pro Minute. Der Stundenzeiger "
-                "braucht dafür 12 Stunden: 30° pro Stunde, also 0,5° pro Minute.",
+                "braucht dafür 12 Stunden: 30° pro Stunde, also 0.5° pro Minute.",
     "merksatz": "Minutenzeiger: 6° pro Minute. Stundenzeiger: 30° pro Stunde.",
 }
 

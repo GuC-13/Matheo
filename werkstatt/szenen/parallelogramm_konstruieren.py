@@ -22,7 +22,7 @@ class Clip(MatheoSzene):
     def construct(self):
         self.titel("Parallelogramm konstruieren")
         X = 3.7
-        geg = VGroup(formel(r"a = 4\text{ cm}", 38), formel(r"b = 2{,}5\text{ cm}", 38),
+        geg = VGroup(formel(r"a = 4\text{ cm}", 38), formel(r"b = 2.5\text{ cm}", 38),
                      formel(r"\alpha = 60^\circ", 38)).arrange(DOWN, buff=0.25).move_to(V(X, 1.7))
 
         # 1
@@ -39,7 +39,7 @@ class Clip(MatheoSzene):
         self.pause(1.0)
 
         # 3
-        self.schritt("Schritt 2: In A den Winkel 60° antragen und darauf b = 2,5 cm abmessen. So entsteht D.")
+        self.schritt("Schritt 2: In A den Winkel 60° antragen und darauf b = 2.5 cm abmessen. So entsteht D.")
         strahl = Line(A, A + 3.4 * V(np.cos(AL), np.sin(AL)), color=GRAU, stroke_width=3)
         self.play(Create(strahl), Create(winkelbogen(A, B, D, 0.6, ROT)))
         self.play(Write(formel(r"60^\circ", 28, color=ROT).move_to(winkelmitte(A, B, D, 0.95))))

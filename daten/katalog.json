@@ -5353,7 +5353,7 @@
     },
     {
      "t": 16.6,
-     "text": "Auf dem Zahlenstrahl liegt sie zwischen 4 Millionen und 5 Millionen, nahe bei 4,3 Millionen."
+     "text": "Auf dem Zahlenstrahl liegt sie zwischen 4 Millionen und 5 Millionen, nahe bei 4.3 Millionen."
     },
     {
      "t": 22.5,
@@ -5363,8 +5363,8 @@
    "datei": "clips/grosse-zahlen-stellenwert.mp4",
    "poster": "clips/grosse-zahlen-stellenwert.jpg",
    "quelle": "werkstatt/szenen/stellenwert.py",
-   "stand": "2026-11-22",
-   "rev": 1795362642
+   "stand": "2026-12-24",
+   "rev": 1798124423
   },
   {
    "id": "wuerfelnetz",
@@ -5681,8 +5681,8 @@
    "lernziele": [
     "M1K6-6c-3"
    ],
-   "kernidee": "Von Celsius nach Fahrenheit: F = 1,8 · C + 32. Zurück rechnet man umgekehrt: zuerst minus 32, dann durch 1,8. Windchill: Bei Wind fühlt sich die Temperatur tiefer an.",
-   "merksatz": "°C → °F: mal 1,8, plus 32. °F → °C: minus 32, durch 1,8.",
+   "kernidee": "Von Celsius nach Fahrenheit: F = 1.8 · C + 32. Zurück rechnet man umgekehrt: zuerst minus 32, dann durch 1.8. Windchill: Bei Wind fühlt sich die Temperatur tiefer an.",
+   "merksatz": "°C → °F: mal 1.8, plus 32. °F → °C: minus 32, durch 1.8.",
    "uebungen": [
     "6c-fahrenheit"
    ],
@@ -5694,15 +5694,15 @@
     },
     {
      "t": 4.0,
-     "text": "Für die Umrechnung gibt es einen Term: F = 1,8 · C + 32."
+     "text": "Für die Umrechnung gibt es einen Term: F = 1.8 · C + 32."
     },
     {
      "t": 7.4,
-     "text": "Schritt 1: 20 °C einsetzen. Zuerst mal 1,8, dann plus 32. Das gibt 68 °F."
+     "text": "Schritt 1: 20 °C einsetzen. Zuerst mal 1.8, dann plus 32. Das gibt 68 °F."
     },
     {
      "t": 12.8,
-     "text": "Schritt 2: Zurück von 50 °F: alles umgekehrt. Zuerst minus 32, dann durch 1,8."
+     "text": "Schritt 2: Zurück von 50 °F: alles umgekehrt. Zuerst minus 32, dann durch 1.8."
     },
     {
      "t": 17.7,
@@ -5710,14 +5710,14 @@
     },
     {
      "t": 21.6,
-     "text": "Merke: Hin mal 1,8 plus 32. Zurück minus 32, dann durch 1,8."
+     "text": "Merke: Hin mal 1.8 plus 32. Zurück minus 32, dann durch 1.8."
     }
    ],
    "datei": "clips/celsius-fahrenheit.mp4",
    "poster": "clips/celsius-fahrenheit.jpg",
    "quelle": "werkstatt/szenen/fahrenheit.py",
-   "stand": "2026-11-22",
-   "rev": 1795362807
+   "stand": "2026-12-24",
+   "rev": 1798124386
   },
   {
    "id": "rechteck-umfang-flaeche",
@@ -5786,7 +5786,7 @@
     },
     {
      "t": 7.9,
-     "text": "Schritt 2: In A den Winkel 60° antragen und darauf b = 2,5 cm abmessen. So entsteht D."
+     "text": "Schritt 2: In A den Winkel 60° antragen und darauf b = 2.5 cm abmessen. So entsteht D."
     },
     {
      "t": 12.8,
@@ -5804,8 +5804,8 @@
    "datei": "clips/parallelogramm-konstruieren.mp4",
    "poster": "clips/parallelogramm-konstruieren.jpg",
    "quelle": "werkstatt/szenen/parallelogramm_konstruieren.py",
-   "stand": "2026-11-22",
-   "rev": 1795362878
+   "stand": "2026-12-24",
+   "rev": 1798124422
   },
   {
    "id": "dreieckstypen",
@@ -6246,7 +6246,7 @@
    "lernziele": [
     "M2K1-1a-4"
    ],
-   "kernidee": "Ein Bruchstrich ist ein Geteiltzeichen: 3/4 = 3 : 4 = 0,75. Das Minus bleibt einfach vorne. Als Dezimalzahlen lassen sich Brüche leicht auf dem Zahlenstrahl ordnen.",
+   "kernidee": "Ein Bruchstrich ist ein Geteiltzeichen: 3/4 = 3 : 4 = 0.75. Das Minus bleibt einfach vorne. Als Dezimalzahlen lassen sich Brüche leicht auf dem Zahlenstrahl ordnen.",
    "merksatz": "Bruchstrich = geteilt: Zähler : Nenner.",
    "uebungen": [
     "m2-1a-fdp",
@@ -6278,8 +6278,8 @@
    "datei": "clips/bruch-in-dezimalzahl.mp4",
    "poster": "clips/bruch-in-dezimalzahl.jpg",
    "quelle": "werkstatt/szenen/bruch_dezimal.py",
-   "stand": "2026-11-22",
-   "rev": 1795363156
+   "stand": "2026-12-24",
+   "rev": 1798124376
   },
   {
    "id": "terme-mit-bruechen",
@@ -6366,17 +6366,16 @@
   },
   {
    "id": "gleichung-mit-bruechen",
-   "titel": "Gleichungen mit Brüchen – mit dem Hauptnenner malnehmen",
+   "titel": "Gleichungen mit Brüchen – die Nenner loswerden",
    "lernziele": [
     "M2K1-1c-2",
     "M3K6-6a-5",
     "M2K1-1c-1"
    ],
-   "kernidee": "Stehen Brüche in einer Gleichung, multipliziert man beide Seiten mit dem Hauptnenner. Dann verschwinden die Brüche, und man löst wie gewohnt. Probe nicht vergessen.",
-   "merksatz": "Beide Seiten mal den Hauptnenner – dann sind die Brüche weg.",
+   "kernidee": "Multipliziert man beide Seiten mit einem gemeinsamen Nenner, verschwinden alle Brüche. Übrig bleibt eine gewöhnliche Gleichung.",
+   "merksatz": "Gleichung mit Brüchen: beide Seiten mit dem gemeinsamen Nenner multiplizieren – jeden Summanden!",
    "uebungen": [
-    "m2-1c-fraceq",
-    "m2-1c-eq"
+    "m2-1c-fraceq"
    ],
    "dauer": 23.3,
    "schritte": [
@@ -6418,7 +6417,7 @@
     "M2K1-1c-4",
     "M2K1-1c-3"
    ],
-   "kernidee": "Für √50 sucht man die Quadratzahlen links und rechts: 49 = 7² und 64 = 8². Also liegt √50 zwischen 7 und 8 – sehr nahe bei 7. Mit dem Taschenrechner kontrollieren: √50 ≈ 7,07.",
+   "kernidee": "Für √50 sucht man die Quadratzahlen links und rechts: 49 = 7² und 64 = 8². Also liegt √50 zwischen 7 und 8 – sehr nahe bei 7. Mit dem Taschenrechner kontrollieren: √50 ≈ 7.07.",
    "merksatz": "Nächste Quadratzahlen suchen: √49 = 7 < √50 < √64 = 8.",
    "uebungen": [
     "m2-1c-root",
@@ -6450,8 +6449,8 @@
    "datei": "clips/wurzeln-abschaetzen.mp4",
    "poster": "clips/wurzeln-abschaetzen.jpg",
    "quelle": "werkstatt/szenen/wurzel_abschaetzen.py",
-   "stand": "2026-11-22",
-   "rev": 1795363190
+   "stand": "2026-12-24",
+   "rev": 1798124443
   },
   {
    "id": "wertetabelle-graph",
@@ -6680,7 +6679,7 @@
    "lernziele": [
     "M2K3-3c-5"
    ],
-   "kernidee": "Der Minutenzeiger dreht in 60 Minuten einmal ganz herum: 360° : 60 = 6° pro Minute. Der Stundenzeiger braucht dafür 12 Stunden: 30° pro Stunde, also 0,5° pro Minute.",
+   "kernidee": "Der Minutenzeiger dreht in 60 Minuten einmal ganz herum: 360° : 60 = 6° pro Minute. Der Stundenzeiger braucht dafür 12 Stunden: 30° pro Stunde, also 0.5° pro Minute.",
    "merksatz": "Minutenzeiger: 6° pro Minute. Stundenzeiger: 30° pro Stunde.",
    "uebungen": [
     "m2-3c-uhr"
@@ -6834,17 +6833,17 @@
    "datei": "clips/mehrfachrabatt.mp4",
    "poster": "clips/mehrfachrabatt.jpg",
    "quelle": "werkstatt/szenen/mehrfachrabatt.py",
-   "stand": "2026-11-22",
-   "rev": 1795363387
+   "stand": "2026-12-24",
+   "rev": 1798124390
   },
   {
    "id": "mehrwertsteuer",
-   "titel": "Mehrwertsteuer – 8,1 % kommen dazu",
+   "titel": "Mehrwertsteuer – 8.1 % kommen dazu",
    "lernziele": [
     "M2K5-5a-4"
    ],
-   "kernidee": "Der Preis ohne MWST ist 100 %. Die MWST (in der Schweiz meist 8,1 %) kommt dazu: Der Verkaufspreis ist 108,1 %. Rückwärts: Verkaufspreis durch 1,081 gibt den Anteil des Anbieters.",
-   "merksatz": "Verkaufspreis = 108,1 %. Anbieter: 100 %, MWST: 8,1 %.",
+   "kernidee": "Der Preis ohne MWST ist 100 %. Die MWST (in der Schweiz meist 8.1 %) kommt dazu: Der Verkaufspreis ist 108.1 %. Rückwärts: Verkaufspreis durch 1.081 gibt den Anteil des Anbieters.",
+   "merksatz": "Verkaufspreis = 108.1 %. Anbieter: 100 %, MWST: 8.1 %.",
    "uebungen": [
     "m2-5a-mwst",
     "m2-5a-mwst-anteil",
@@ -6858,26 +6857,26 @@
     },
     {
      "t": 4.0,
-     "text": "Schritt 1: Die MWST ist 8,1 % davon: 500 · 0,081 = 40,50 Fr."
+     "text": "Schritt 1: Die MWST ist 8.1 % davon: 500 · 0.081 = 40.50 Fr."
     },
     {
      "t": 9.4,
-     "text": "Schritt 2: Verkaufspreis = 108,1 %: 500 + 40,50 = 540,50 Fr."
+     "text": "Schritt 2: Verkaufspreis = 108.1 %: 500 + 40.50 = 540.50 Fr."
     },
     {
      "t": 13.8,
-     "text": "Schritt 3: Rückwärts: Ein Preis von 108,10 Fr. durch 1,081 gibt 100 Fr. für den Anbieter."
+     "text": "Schritt 3: Rückwärts: Ein Preis von 108.10 Fr. durch 1.081 gibt 100 Fr. für den Anbieter."
     },
     {
      "t": 19.7,
-     "text": "Merke: Der Verkaufspreis ist 108,1 %. Davon gehören 100 % dem Anbieter und 8,1 % sind MWST."
+     "text": "Merke: Der Verkaufspreis ist 108.1 %. Davon gehören 100 % dem Anbieter und 8.1 % sind MWST."
     }
    ],
    "datei": "clips/mehrwertsteuer.mp4",
    "poster": "clips/mehrwertsteuer.jpg",
    "quelle": "werkstatt/szenen/mwst.py",
-   "stand": "2026-11-22",
-   "rev": 1795363394
+   "stand": "2026-12-24",
+   "rev": 1798124413
   },
   {
    "id": "wechselkurs",
@@ -6900,11 +6899,11 @@
     },
     {
      "t": 4.0,
-     "text": "Schritt 1: Vor den Ferien kaufst du 200 €. Die Bank verkauft dir die Euro: 200 · 0,97 = 194 Fr."
+     "text": "Schritt 1: Vor den Ferien kaufst du 200 €. Die Bank verkauft dir die Euro: 200 · 0.97 = 194 Fr."
     },
     {
      "t": 8.4,
-     "text": "Schritt 2: Nach den Ferien bringst du 50 € zurück. Jetzt kauft die Bank an: 50 · 0,92 = 46 Fr."
+     "text": "Schritt 2: Nach den Ferien bringst du 50 € zurück. Jetzt kauft die Bank an: 50 · 0.92 = 46 Fr."
     },
     {
      "t": 11.8,
@@ -6922,8 +6921,8 @@
    "datei": "clips/wechselkurs.mp4",
    "poster": "clips/wechselkurs.jpg",
    "quelle": "werkstatt/szenen/wechselkurs.py",
-   "stand": "2026-11-22",
-   "rev": 1795363402
+   "stand": "2026-12-24",
+   "rev": 1798124437
   },
   {
    "id": "budget-prozent",
@@ -7038,11 +7037,11 @@
     },
     {
      "t": 11.07,
-     "text": "Schritt 3: Günstige durch mögliche: 3 von 6. Das ist ein Halb, 0,5 oder 50 %."
+     "text": "Schritt 3: Günstige durch mögliche: 3 von 6. Das ist ein Halb, 0.5 oder 50 %."
     },
     {
      "t": 15.47,
-     "text": "Noch ein Beispiel: Ein Glücksrad hat 8 gleiche Felder, 3 davon rot. P(rot) = 3/8 = 37,5 %."
+     "text": "Noch ein Beispiel: Ein Glücksrad hat 8 gleiche Felder, 3 davon rot. P(rot) = 3/8 = 37.5 %."
     },
     {
      "t": 21.37,
@@ -7052,8 +7051,8 @@
    "datei": "clips/wahrscheinlichkeit-laplace.mp4",
    "poster": "clips/wahrscheinlichkeit-laplace.jpg",
    "quelle": "werkstatt/szenen/laplace.py",
-   "stand": "2026-11-22",
-   "rev": 1795363674
+   "stand": "2026-12-24",
+   "rev": 1798124391
   },
   {
    "id": "baumdiagramm",
@@ -7152,8 +7151,8 @@
    "datei": "clips/boxplot.mp4",
    "poster": "clips/boxplot.jpg",
    "quelle": "werkstatt/szenen/boxplot.py",
-   "stand": "2026-11-22",
-   "rev": 1795363695
+   "stand": "2026-12-24",
+   "rev": 1798124376
   },
   {
    "id": "zufall-simulieren",
@@ -7202,12 +7201,12 @@
   },
   {
    "id": "ms-kmh",
-   "titel": "m/s und km/h umrechnen – mal oder durch 3,6",
+   "titel": "m/s und km/h umrechnen – mal oder durch 3.6",
    "lernziele": [
     "M2K9-9a-2"
    ],
-   "kernidee": "1 m pro Sekunde sind in einer Stunde (3600 s) 3600 m = 3,6 km. Darum: m/s mal 3,6 gibt km/h, km/h durch 3,6 gibt m/s.",
-   "merksatz": "m/s · 3,6 = km/h.  km/h : 3,6 = m/s.",
+   "kernidee": "1 m pro Sekunde sind in einer Stunde (3600 s) 3600 m = 3.6 km. Darum: m/s mal 3.6 gibt km/h, km/h durch 3.6 gibt m/s.",
+   "merksatz": "m/s · 3.6 = km/h.  km/h : 3.6 = m/s.",
    "uebungen": [
     "m2-9a-einheit",
     "m2-9a-v"
@@ -7224,7 +7223,7 @@
     },
     {
      "t": 6.9,
-     "text": "Schritt 2: 3600 m sind 3,6 km. Also: 1 m/s = 3,6 km/h."
+     "text": "Schritt 2: 3600 m sind 3.6 km. Also: 1 m/s = 3.6 km/h."
     },
     {
      "t": 10.3,
@@ -7232,14 +7231,14 @@
     },
     {
      "t": 15.2,
-     "text": "Merke: Von m/s zu km/h mal 3,6. Zurück durch 3,6."
+     "text": "Merke: Von m/s zu km/h mal 3.6. Zurück durch 3.6."
     }
    ],
    "datei": "clips/ms-kmh.mp4",
    "poster": "clips/ms-kmh.jpg",
    "quelle": "werkstatt/szenen/ms_kmh.py",
-   "stand": "2026-11-22",
-   "rev": 1795363709
+   "stand": "2026-12-24",
+   "rev": 1798124412
   },
   {
    "id": "anhalteweg",
@@ -7310,7 +7309,7 @@
     },
     {
      "t": 8.9,
-     "text": "Schritt 2: Höhe durch waagrechte Strecke, mal 100: 12 : 100 = 0,12 = 12 %."
+     "text": "Schritt 2: Höhe durch waagrechte Strecke, mal 100: 12 : 100 = 0.12 = 12 %."
     },
     {
      "t": 13.3,
@@ -7324,8 +7323,8 @@
    "datei": "clips/steigung-prozent.mp4",
    "poster": "clips/steigung-prozent.jpg",
    "quelle": "werkstatt/szenen/steigung.py",
-   "stand": "2026-11-22",
-   "rev": 1795363724
+   "stand": "2026-12-24",
+   "rev": 1798124414
   },
   {
    "id": "steigung-naeherung",
@@ -7351,11 +7350,11 @@
     },
     {
      "t": 9.9,
-     "text": "Schritt 2: Also: 30 : 1000 = 0,03 = 3 %."
+     "text": "Schritt 2: Also: 30 : 1000 = 0.03 = 3 %."
     },
     {
      "t": 12.8,
-     "text": "Schritt 3: Kontrolle mit Pythagoras: waagrecht 999,55 m – immer noch 3,0 %."
+     "text": "Schritt 3: Kontrolle mit Pythagoras: waagrecht 999.55 m – immer noch 3.0 %."
     },
     {
      "t": 18.7,
@@ -7365,8 +7364,8 @@
    "datei": "clips/steigung-naeherung.mp4",
    "poster": "clips/steigung-naeherung.jpg",
    "quelle": "werkstatt/szenen/steigung_naeherung.py",
-   "stand": "2026-11-22",
-   "rev": 1795363732
+   "stand": "2026-12-24",
+   "rev": 1798124425
   },
   {
    "id": "geradengleichung-sachverhalt",
@@ -7463,8 +7462,8 @@
     "M3K1-1b-2",
     "M3K1-1b-3"
    ],
-   "kernidee": "Wächst etwas um p %, multipliziert man jedes Jahr mit dem Wachstumsfaktor 1 + p/100. 20 % Zuwachs heisst mal 1,2. Umgekehrt: Faktor 1,05 bedeutet 5 % Zuwachs, Faktor 0,9 bedeutet 10 % Abnahme.",
-   "merksatz": "p % Zuwachs → Faktor 1 + p/100. Faktor 1,2 → 20 % Zuwachs.",
+   "kernidee": "Wächst etwas um p %, multipliziert man jedes Jahr mit dem Wachstumsfaktor 1 + p/100. 20 % Zuwachs heisst mal 1.2. Umgekehrt: Faktor 1.05 bedeutet 5 % Zuwachs, Faktor 0.9 bedeutet 10 % Abnahme.",
+   "merksatz": "p % Zuwachs → Faktor 1 + p/100. Faktor 1.2 → 20 % Zuwachs.",
    "uebungen": [
     "m3-1b-prozent",
     "m3-1b-wachstum",
@@ -7478,11 +7477,11 @@
     },
     {
      "t": 2.5,
-     "text": "Schritt 1: 100 % + 20 % = 120 %. Der Wachstumsfaktor ist also 1,2."
+     "text": "Schritt 1: 100 % + 20 % = 120 %. Der Wachstumsfaktor ist also 1.2."
     },
     {
      "t": 6.9,
-     "text": "Schritt 2: Jedes Jahr mal 1,2: 1000, 1200, 1440, 1728 …"
+     "text": "Schritt 2: Jedes Jahr mal 1.2: 1000, 1200, 1440, 1728 …"
     },
     {
      "t": 12.8,
@@ -7490,7 +7489,7 @@
     },
     {
      "t": 16.47,
-     "text": "Umgekehrt: Faktor 1,05 heisst 5 % Zuwachs. Faktor 0,9 heisst 10 % Abnahme."
+     "text": "Umgekehrt: Faktor 1.05 heisst 5 % Zuwachs. Faktor 0.9 heisst 10 % Abnahme."
     },
     {
      "t": 20.87,
@@ -7500,8 +7499,8 @@
    "datei": "clips/wachstumsfaktor.mp4",
    "poster": "clips/wachstumsfaktor.jpg",
    "quelle": "werkstatt/szenen/wachstumsfaktor.py",
-   "stand": "2026-11-22",
-   "rev": 1795363928
+   "stand": "2026-12-24",
+   "rev": 1798124430
   },
   {
    "id": "trendgerade",
@@ -7624,7 +7623,7 @@
     },
     {
      "t": 16.7,
-     "text": "k grösser als 1 vergrössert, k zwischen 0 und 1 verkleinert. k = 0,5 halbiert."
+     "text": "k grösser als 1 vergrössert, k zwischen 0 und 1 verkleinert. k = 0.5 halbiert."
     },
     {
      "t": 20.1,
@@ -7634,8 +7633,8 @@
    "datei": "clips/zentrische-streckung.mp4",
    "poster": "clips/zentrische-streckung.jpg",
    "quelle": "werkstatt/szenen/zentrische_streckung.py",
-   "stand": "2026-11-22",
-   "rev": 1795363957
+   "stand": "2026-12-24",
+   "rev": 1798124442
   },
   {
    "id": "dritte-potenz-wurzel",
@@ -7705,7 +7704,7 @@
     },
     {
      "t": 3.5,
-     "text": "Schritt 1: Das Komma nach links schieben, bis eine Zahl zwischen 1 und 10 bleibt: 1,5."
+     "text": "Schritt 1: Das Komma nach links schieben, bis eine Zahl zwischen 1 und 10 bleibt: 1.5."
     },
     {
      "t": 6.4,
@@ -7717,7 +7716,7 @@
     },
     {
      "t": 14.2,
-     "text": "Ordnen: Zuerst die Hochzahlen vergleichen. 9 · 10³ < 2 · 10⁴ < 1,5 · 10⁸."
+     "text": "Ordnen: Zuerst die Hochzahlen vergleichen. 9 · 10³ < 2 · 10⁴ < 1.5 · 10⁸."
     },
     {
      "t": 19.1,
@@ -7727,8 +7726,8 @@
    "datei": "clips/wissenschaftliche-schreibweise.mp4",
    "poster": "clips/wissenschaftliche-schreibweise.jpg",
    "quelle": "werkstatt/szenen/wissenschaftlich.py",
-   "stand": "2026-11-22",
-   "rev": 1795363972
+   "stand": "2026-12-24",
+   "rev": 1798124437
   },
   {
    "id": "trinom-faktorisieren",
@@ -7859,8 +7858,8 @@
    "datei": "clips/bruttozins-nettozins.mp4",
    "poster": "clips/bruttozins-nettozins.jpg",
    "quelle": "werkstatt/szenen/bruttozins.py",
-   "stand": "2026-11-22",
-   "rev": 1795364112
+   "stand": "2026-12-24",
+   "rev": 1798124371
   },
   {
    "id": "gauss-summe-kredit",
@@ -7948,8 +7947,8 @@
    "datei": "clips/autokosten-km.mp4",
    "poster": "clips/autokosten-km.jpg",
    "quelle": "werkstatt/szenen/autokosten.py",
-   "stand": "2026-11-22",
-   "rev": 1795364129
+   "stand": "2026-12-24",
+   "rev": 1798124371
   },
   {
    "id": "kegel-sektorwinkel",
@@ -7974,7 +7973,7 @@
     },
     {
      "t": 7.9,
-     "text": "Schritt 2: Also ist der Radius 60 % von s: r = 0,6 · 10 = 6 cm."
+     "text": "Schritt 2: Also ist der Radius 60 % von s: r = 0.6 · 10 = 6 cm."
     },
     {
      "t": 10.8,
@@ -7992,8 +7991,8 @@
    "datei": "clips/kegel-sektorwinkel.mp4",
    "poster": "clips/kegel-sektorwinkel.jpg",
    "quelle": "werkstatt/szenen/kegel_sektor.py",
-   "stand": "2026-11-22",
-   "rev": 1795364137
+   "stand": "2026-12-24",
+   "rev": 1798124391
   },
   {
    "id": "zusammengesetzte-koerper-fassregel",
@@ -8020,7 +8019,7 @@
     },
     {
      "t": 7.4,
-     "text": "Schritt 2: Addieren: 24 mal Pi, etwa 75,4 m³."
+     "text": "Schritt 2: Addieren: 24 mal Pi, etwa 75.4 m³."
     },
     {
      "t": 10.8,
@@ -8028,7 +8027,7 @@
     },
     {
      "t": 15.2,
-     "text": "Beispiel: h = 9 dm, G = D = 12 dm², M = 16 dm². V ≈ 1,5 · 88 = 132 Liter."
+     "text": "Beispiel: h = 9 dm, G = D = 12 dm², M = 16 dm². V ≈ 1.5 · 88 = 132 Liter."
     },
     {
      "t": 19.6,
@@ -8038,8 +8037,8 @@
    "datei": "clips/zusammengesetzte-koerper-fassregel.mp4",
    "poster": "clips/zusammengesetzte-koerper-fassregel.jpg",
    "quelle": "werkstatt/szenen/fassregel.py",
-   "stand": "2026-11-22",
-   "rev": 1795364145
+   "stand": "2026-12-24",
+   "rev": 1798124387
   },
   {
    "id": "oktaeder-volumen",
@@ -8047,7 +8046,7 @@
    "lernziele": [
     "M3K5-5b-3"
    ],
-   "kernidee": "Ein Oktaeder besteht aus zwei quadratischen Pyramiden. Die Höhe einer Pyramide ist die halbe Diagonale des Quadrats: a : √2. Volumen = 2 · a² · h : 3. Für a = 6 cm sind das etwa 101,8 cm³.",
+   "kernidee": "Ein Oktaeder besteht aus zwei quadratischen Pyramiden. Die Höhe einer Pyramide ist die halbe Diagonale des Quadrats: a : √2. Volumen = 2 · a² · h : 3. Für a = 6 cm sind das etwa 101.8 cm³.",
    "merksatz": "Oktaeder = 2 Pyramiden. V = 2 · ⅓ · a² · h.",
    "uebungen": [
     "m3-5b-faces",
@@ -8065,11 +8064,11 @@
     },
     {
      "t": 7.4,
-     "text": "Schritt 2: Höhe einer Pyramide = halbe Diagonale des Quadrats: 6 : √2 ≈ 4,24 cm."
+     "text": "Schritt 2: Höhe einer Pyramide = halbe Diagonale des Quadrats: 6 : √2 ≈ 4.24 cm."
     },
     {
      "t": 10.8,
-     "text": "Schritt 3: Eine Pyramide: 36 · 4,24 : 3 ≈ 50,9 cm³. Mal 2 ≈ 101,8 cm³."
+     "text": "Schritt 3: Eine Pyramide: 36 · 4.24 : 3 ≈ 50.9 cm³. Mal 2 ≈ 101.8 cm³."
     },
     {
      "t": 15.2,
@@ -8079,8 +8078,8 @@
    "datei": "clips/oktaeder-volumen.mp4",
    "poster": "clips/oktaeder-volumen.jpg",
    "quelle": "werkstatt/szenen/oktaeder_volumen.py",
-   "stand": "2026-11-22",
-   "rev": 1795364151
+   "stand": "2026-12-24",
+   "rev": 1798124414
   },
   {
    "id": "eckenwinkel-fussball",
@@ -8147,7 +8146,7 @@
     },
     {
      "t": 5.4,
-     "text": "Schritt 2: Wie eine Gleichung lösen: durch 12 teilen. x ≤ 4,17."
+     "text": "Schritt 2: Wie eine Gleichung lösen: durch 12 teilen. x ≤ 4.17."
     },
     {
      "t": 8.3,
@@ -8165,8 +8164,8 @@
    "datei": "clips/ungleichung-sachverhalt.mp4",
    "poster": "clips/ungleichung-sachverhalt.jpg",
    "quelle": "werkstatt/szenen/ungleichung_text.py",
-   "stand": "2026-11-22",
-   "rev": 1795364170
+   "stand": "2026-12-24",
+   "rev": 1798124434
   },
   {
    "id": "diophantische-gleichung",
@@ -8205,8 +8204,8 @@
    "datei": "clips/diophantische-gleichung.mp4",
    "poster": "clips/diophantische-gleichung.jpg",
    "quelle": "werkstatt/szenen/diophantisch.py",
-   "stand": "2026-11-22",
-   "rev": 1795364181
+   "stand": "2026-12-24",
+   "rev": 1798124379
   },
   {
    "id": "ungleichungssystem-grafisch",

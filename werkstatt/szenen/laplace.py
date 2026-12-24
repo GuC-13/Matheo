@@ -37,18 +37,18 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 4
-        self.schritt("Schritt 3: Günstige durch mögliche: 3 von 6. Das ist ein Halb, 0,5 oder 50 %.")
-        p = MathTex(r"P = \frac{3}{6} = \frac{1}{2} = 0{,}5 = 50\,\%", font_size=52, color=BLAU).move_to(V(-2.6, 0.4))
+        self.schritt("Schritt 3: Günstige durch mögliche: 3 von 6. Das ist ein Halb, 0.5 oder 50 %.")
+        p = MathTex(r"P = \frac{3}{6} = \frac{1}{2} = 0.5 = 50\,\%", font_size=52, color=BLAU).move_to(V(-2.6, 0.4))
         self.play(Write(p), run_time=2.0)
         self.pause(2.0)
 
         # 5
-        self.schritt("Noch ein Beispiel: Ein Glücksrad hat 8 gleiche Felder, 3 davon rot. P(rot) = 3/8 = 37,5 %.")
+        self.schritt("Noch ein Beispiel: Ein Glücksrad hat 8 gleiche Felder, 3 davon rot. P(rot) = 3/8 = 37.5 %.")
         M = V(-4.6, -1.5)
         rad = VGroup(*[Sector(radius=0.9, start_angle=i * TAU / 8, angle=TAU / 8, arc_center=M,
                               color=(ROT if i < 3 else GELB), fill_opacity=0.6, stroke_color=TINTE, stroke_width=2) for i in range(8)])
         self.play(FadeIn(rad))
-        p2 = MathTex(r"P(\text{rot}) = \frac{3}{8} = 0{,}375 = 37{,}5\,\%", font_size=44, color=ROT).move_to(V(-0.4, -1.5))
+        p2 = MathTex(r"P(\text{rot}) = \frac{3}{8} = 0.375 = 37.5\,\%", font_size=44, color=ROT).move_to(V(-0.4, -1.5))
         self.play(Write(p2))
         self.pause(2.5)
 

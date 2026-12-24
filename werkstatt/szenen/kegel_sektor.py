@@ -31,13 +31,13 @@ class Clip(MatheoSzene):
 
         # 2
         self.schritt("Schritt 1: Der Bogen wird zum Grundkreis. 216° von 360° sind 60 %.")
-        f1 = formel(r"\frac{216}{360} = 0{,}6", 42).move_to(V(X - 0.3, 2.0))
+        f1 = formel(r"\frac{216}{360} = 0.6", 42).move_to(V(X - 0.3, 2.0))
         self.play(Write(f1))
         self.pause(1.5)
 
         # 3
-        self.schritt("Schritt 2: Also ist der Radius 60 % von s: r = 0,6 · 10 = 6 cm.")
-        f2 = formel(r"r = 0{,}6 \cdot 10 = 6 \text{ cm}", 42, color=GRUEN).move_to(V(X - 0.3, 1.0))
+        self.schritt("Schritt 2: Also ist der Radius 60 % von s: r = 0.6 · 10 = 6 cm.")
+        f2 = formel(r"r = 0.6 \cdot 10 = 6 \text{ cm}", 42, color=GRUEN).move_to(V(X - 0.3, 1.0))
         self.play(Write(f2))
         self.pause(1.5)
 

@@ -34,15 +34,15 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 3
-        self.schritt("Schritt 2: Also: 30 : 1000 = 0,03 = 3 %.")
+        self.schritt("Schritt 2: Also: 30 : 1000 = 0.03 = 3 %.")
         f2 = formel(r"30 : 1000 = 3\,\%", 46, color=GRUEN).move_to(V(-3.0, 0.6))
         self.play(Write(f2))
         self.pause(1.5)
 
         # 4
-        self.schritt("Schritt 3: Kontrolle mit Pythagoras: waagrecht 999,55 m – immer noch 3,0 %.")
-        f3 = formel(r"\sqrt{1000^2 - 30^2} \approx 999{,}55", 40).move_to(V(X, 1.6))
-        f4 = formel(r"30 : 999{,}55 \approx 3{,}0\,\%", 40, color=VIOLETT).move_to(V(X, 0.7))
+        self.schritt("Schritt 3: Kontrolle mit Pythagoras: waagrecht 999.55 m – immer noch 3.0 %.")
+        f3 = formel(r"\sqrt{1000^2 - 30^2} \approx 999.55", 40).move_to(V(X, 1.6))
+        f4 = formel(r"30 : 999.55 \approx 3.0\,\%", 40, color=VIOLETT).move_to(V(X, 0.7))
         self.play(Write(f3))
         self.play(Write(f4))
         self.pause(2.5)

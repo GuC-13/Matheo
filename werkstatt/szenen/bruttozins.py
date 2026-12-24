@@ -37,13 +37,13 @@ class Clip(MatheoSzene):
         self.play(FadeIn(vs))
         self.play(FadeIn(Text("35 %", font_size=24, color=ROT).next_to(vs, DOWN, 0.12)),
                   FadeIn(Text("65 %", font_size=24, color=GRUEN).next_to(bar, DOWN, 0.12).align_to(bar, LEFT)))
-        f2 = formel(r"0{,}35 \cdot 50 = 17{,}50 \text{ Fr.}", 40, color=ROT).move_to(V(-2.8, -1.3))
+        f2 = formel(r"0.35 \cdot 50 = 17.50 \text{ Fr.}", 40, color=ROT).move_to(V(-2.8, -1.3))
         self.play(Write(f2))
         self.pause(1.5)
 
         # 4
         self.schritt("Schritt 3: Nettozins = 50 − 17.50 = 32.50 Fr. Das wird gutgeschrieben.")
-        f3 = formel(r"\text{Nettozins} = 32{,}50 \text{ Fr.}", 42, color=GRUEN).move_to(V(X, 1.9))
+        f3 = formel(r"\text{Nettozins} = 32.50 \text{ Fr.}", 42, color=GRUEN).move_to(V(X, 1.9))
         self.play(Write(f3))
         self.pause(2.0)
 

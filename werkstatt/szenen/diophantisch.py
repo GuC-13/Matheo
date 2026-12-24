@@ -24,8 +24,8 @@ class Clip(MatheoSzene):
 
         # 2
         self.schritt("Schritt 1: Nur ganze Münzen sind möglich. Wir probieren y = 0, 1, 2, … durch.")
-        zeilen = [("0", "23 : 2 = 11{,}5", False), ("1", "18 : 2 = 9", True), ("2", "13 : 2 = 6{,}5", False),
-                  ("3", "8 : 2 = 4", True), ("4", "3 : 2 = 1{,}5", False)]
+        zeilen = [("0", "23 : 2 = 11.5", False), ("1", "18 : 2 = 9", True), ("2", "13 : 2 = 6.5", False),
+                  ("3", "8 : 2 = 4", True), ("4", "3 : 2 = 1.5", False)]
         kopf = formel(r"y \qquad x", 34, color=GRAU).move_to(V(-4.2, 1.0))
         self.play(FadeIn(kopf))
         rows = VGroup()

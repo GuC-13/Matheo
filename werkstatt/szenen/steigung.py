@@ -39,8 +39,8 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 3
-        self.schritt("Schritt 2: Höhe durch waagrechte Strecke, mal 100: 12 : 100 = 0,12 = 12 %.")
-        f = formel(r"\frac{12}{100} = 0{,}12 = 12\,\%", 46, color=GRUEN).move_to(V(-3.0, 1.6))
+        self.schritt("Schritt 2: Höhe durch waagrechte Strecke, mal 100: 12 : 100 = 0.12 = 12 %.")
+        f = formel(r"\frac{12}{100} = 0.12 = 12\,\%", 46, color=GRUEN).move_to(V(-3.0, 1.6))
         self.play(Write(f))
         self.pause(2.0)
 

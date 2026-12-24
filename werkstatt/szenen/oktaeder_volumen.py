@@ -6,7 +6,7 @@ META = {
     "lernziele": ["M3K5-5b-3"],
     "uebungen": ["m3-5b-faces", "m3-5d-formel"],
     "kernidee": "Ein Oktaeder besteht aus zwei quadratischen Pyramiden. Die Höhe einer Pyramide ist die halbe "
-                "Diagonale des Quadrats: a : √2. Volumen = 2 · a² · h : 3. Für a = 6 cm sind das etwa 101,8 cm³.",
+                "Diagonale des Quadrats: a : √2. Volumen = 2 · a² · h : 3. Für a = 6 cm sind das etwa 101.8 cm³.",
     "merksatz": "Oktaeder = 2 Pyramiden. V = 2 · ⅓ · a² · h.",
 }
 
@@ -39,14 +39,14 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 3
-        self.schritt("Schritt 2: Höhe einer Pyramide = halbe Diagonale des Quadrats: 6 : √2 ≈ 4,24 cm.")
-        f1 = formel(r"h = \frac{a}{\sqrt{2}} \approx 4{,}24 \text{ cm}", 40, color=VIOLETT).move_to(V(X - 0.3, 1.9))
+        self.schritt("Schritt 2: Höhe einer Pyramide = halbe Diagonale des Quadrats: 6 : √2 ≈ 4.24 cm.")
+        f1 = formel(r"h = \frac{a}{\sqrt{2}} \approx 4.24 \text{ cm}", 40, color=VIOLETT).move_to(V(X - 0.3, 1.9))
         self.play(Write(f1))
         self.pause(2.0)
 
         # 4
-        self.schritt("Schritt 3: Eine Pyramide: 36 · 4,24 : 3 ≈ 50,9 cm³. Mal 2 ≈ 101,8 cm³.")
-        f2 = formel(r"V = 2 \cdot \tfrac{1}{3} \cdot 6^2 \cdot 4{,}24 \approx 101{,}8 \text{ cm}^3", 38, color=GRUEN).move_to(V(X - 0.6, 0.8))
+        self.schritt("Schritt 3: Eine Pyramide: 36 · 4.24 : 3 ≈ 50.9 cm³. Mal 2 ≈ 101.8 cm³.")
+        f2 = formel(r"V = 2 \cdot \tfrac{1}{3} \cdot 6^2 \cdot 4.24 \approx 101.8 \text{ cm}^3", 38, color=GRUEN).move_to(V(X - 0.6, 0.8))
         self.play(Write(f2))
         self.pause(2.0)
 

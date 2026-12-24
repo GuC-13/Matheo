@@ -33,8 +33,8 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 3
-        self.schritt("Schritt 2: Addieren: 24 mal Pi, etwa 75,4 m³.")
-        f3 = formel(r"V = 24\pi \approx 75{,}4 \text{ m}^3", 42, color=GRUEN).move_to(V(-0.6, 0.2))
+        self.schritt("Schritt 2: Addieren: 24 mal Pi, etwa 75.4 m³.")
+        f3 = formel(r"V = 24\pi \approx 75.4 \text{ m}^3", 42, color=GRUEN).move_to(V(-0.6, 0.2))
         self.play(Write(f3))
         self.pause(2.0)
 
@@ -51,7 +51,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 5
-        self.schritt("Beispiel: h = 9 dm, G = D = 12 dm², M = 16 dm². V ≈ 1,5 · 88 = 132 Liter.")
+        self.schritt("Beispiel: h = 9 dm, G = D = 12 dm², M = 16 dm². V ≈ 1.5 · 88 = 132 Liter.")
         f5 = formel(r"\tfrac{9}{6}(12 + 64 + 12) = 132 \text{ dm}^3", 36, color=VIOLETT).move_to(V(X + 1.0, 1.0))
         self.play(Write(f5))
         self.pause(2.0)

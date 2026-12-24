@@ -10,7 +10,7 @@ Jede Szenendatei hat oben ein Dictionary META (siehe szenen/_vorlage.py) und gen
 eine Klasse «Clip(MatheoSzene)». Ergebnis: clips/<id>.mp4, clips/<id>.jpg und
 Prüfbilder (ein Standbild pro Schritt) im Ordner, den das Skript am Ende nennt.
 """
-import ast, datetime, json, os, re, subprocess, sys, tempfile, time
+import ast, datetime, fcntl, json, os, re, subprocess, sys, tempfile, time
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.dirname(HIER)
@@ -147,8 +147,17 @@ def main():
                'merksatz': meta.get('merksatz', ''), 'uebungen': meta.get('uebungen', []), 'dauer': info['dauer'], 'schritte': info['schritte'],
                'datei': mp4, 'poster': jpg, 'quelle': 'werkstatt/szenen/' + os.path.basename(szene),
                'stand': datetime.date.today().isoformat(), 'rev': int(time.time())}
-    kat['clips'] = [c for c in kat['clips'] if c['id'] != meta['id']] + [eintrag]
-    json.dump(kat, open(KATALOG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # Katalog erst jetzt frisch lesen und sperren – so können mehrere Clips gleichzeitig gerendert werden
+    with open(os.path.join(tempfile.gettempdir(), 'matheo-katalog.lock'), 'w') as sperre:
+        fcntl.flock(sperre, fcntl.LOCK_EX)
+        kat = lade_katalog()
+        ids = [c['id'] for c in kat['clips']]
+        if meta['id'] in ids:
+            kat['clips'][ids.index(meta['id'])] = eintrag      # Reihenfolge bleibt
+        else:
+            kat['clips'].append(eintrag)
+        with open(KATALOG, 'w', encoding='utf-8') as f:
+            json.dump(kat, f, ensure_ascii=False, indent=1)
     kb = os.path.getsize(os.path.join(APP, mp4)) // 1024
     print(f"Eingetragen: {meta['id']} · {mp4} ({kb} KB) · {len(kat['clips'])} Clips im Katalog")
 
