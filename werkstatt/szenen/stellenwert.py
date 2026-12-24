@@ -44,10 +44,8 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 4
-        lesen = Text("4 Millionen  307 Tausend  52", font_size=34).move_to(V(0, -0.75))
-        lesen[0:9].set_color(ROT)
-        lesen[9:19].set_color(BLAU)
-        lesen[19:].set_color(GRUEN)
+        lesen = VGroup(*[Text(t, font_size=34, color=f) for t, f in (("4 Millionen", ROT), ("307 Tausend", BLAU), ("52", GRUEN))]
+                       ).arrange(RIGHT, buff=0.4, aligned_edge=UP).move_to(V(0, -0.75))
         self.schritt("Schritt 3: Gruppe für Gruppe lesen: vier Millionen dreihundertsiebentausend zweiundfünfzig.")
         self.play(Write(lesen), run_time=2.0)
         self.pause(2.5)

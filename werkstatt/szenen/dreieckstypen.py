@@ -35,7 +35,7 @@ class Clip(MatheoSzene):
         kopf = VGroup(*[Text(t, font_size=22, color=BLAU).move_to(V(x, 2.25)) for t, x in zip(SP, XS)])
         seite = VGroup(*[Text(t, font_size=22, color=ROT).move_to(V(-4.6, y)) for t, y in zip(ZE, YS)])
         linien = VGroup(Line(V(-5.9, 1.95), V(6.0, 1.95), color=GRAU, stroke_width=2),
-                        Line(V(-3.2, 2.5), V(-3.2, -2.3), color=GRAU, stroke_width=2))
+                        Line(V(-3.2, 2.5), V(-3.2, -1.75), color=GRAU, stroke_width=2))
 
         # 1
         self.schritt("Dreiecke bekommen zwei Namen. Oben stehen die Namen für die Seiten.")

@@ -16,7 +16,7 @@ class Clip(MatheoSzene):
         self.titel("Anteile vom Ganzen")
         X = 3.2
         w = 8.0
-        x0, y0 = -0.6, 1.2
+        x0, y0 = -0.6, 1.4
         balken = Rectangle(width=w, height=0.9, color=TINTE, stroke_width=4).move_to(V(x0 + 0.6, y0))
         g = Text("40 Bonbons", font_size=28).next_to(balken, UP, 0.2)
 
@@ -43,12 +43,12 @@ class Clip(MatheoSzene):
 
         # 4
         self.schritt("Schritt 3: Kurz geschrieben: «von» heisst mal.")
-        f = MathTex(r"\frac{3}{5} \cdot 40 = 40 : 5 \cdot 3 = 24", font_size=50, color=BLAU).move_to(V(0, -1.0))
+        f = MathTex(r"\frac{3}{5} \cdot 40 = 40 : 5 \cdot 3 = 24", font_size=50, color=BLAU).move_to(V(0, -0.8))
         self.play(Write(f), run_time=2.0)
         self.pause(2.5)
 
         # 5
-        m = Text("Bruchteil von: durch den Nenner,\nmal den Zähler", font_size=28).move_to(V(0, -2.5))
+        m = Text("Bruchteil von: durch den Nenner,\nmal den Zähler", font_size=28).move_to(V(0, -2.3))
         self.schritt("Merke: Für einen Bruchteil durch den Nenner teilen und mit dem Zähler malnehmen.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)

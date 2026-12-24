@@ -2,11 +2,11 @@ from matheo_stil import *
 
 META = {
     "id": "potenz-negative-hochzahl",
-    "titel": "Negative Hochzahlen – das Muster geht weiter",
+    "titel": "Negative Exponenten – das Muster geht weiter",
     "lernziele": ["M3K3-3a-5"],
     "uebungen": ["m3-3a-negexp", "m3-3a-negexp-mc"],          # Mathe-Duell-Übungen (IDs)
-    "kernidee": "Wird die Hochzahl um 1 kleiner, wird der Wert durch die Basis geteilt. Setzt man dieses Muster fort, "
-                "folgen 10⁰ = 1 und 10⁻¹ = 1/10: Die negative Hochzahl bedeutet «eins durch».",
+    "kernidee": "Wird der Exponent um 1 kleiner, wird der Wert durch die Basis geteilt. Setzt man dieses Muster fort, "
+                "folgen 10⁰ = 1 und 10⁻¹ = 1/10: Der negative Exponent bedeutet «eins durch».",
     "merksatz": "a⁻ⁿ = 1 / aⁿ und a⁰ = 1.",
 }
 
@@ -18,7 +18,7 @@ XP, XG, XW = -5.2, -4.1, -3.6
 
 class Clip(MatheoSzene):
     def construct(self):
-        self.titel("Negative Hochzahlen")
+        self.titel("Negative Exponenten")
         X = 3.6
         pot = [formel(p, 46).move_to(V(XP, y)) for (p, _), y in zip(ZEILEN, YS)]
         gl = [formel("=", 46).move_to(V(XG, y)) for y in YS]
@@ -37,26 +37,26 @@ class Clip(MatheoSzene):
 
         # 2 — Muster
         pf = [pfeil(i) for i in range(5)]
-        self.schritt("Von Zeile zu Zeile wird die Hochzahl um 1 kleiner – und der Wert durch 10 geteilt.")
+        self.schritt("Von Zeile zu Zeile wird der Exponent um 1 kleiner – und der Wert durch 10 geteilt.")
         self.play(Create(pf[0][0]), FadeIn(pf[0][1]))
         self.play(Create(pf[1][0]), FadeIn(pf[1][1]))
         self.pause(3)
 
         # 3 — hoch null
-        self.schritt("Das Muster geht weiter: Hochzahl 0, und 10 : 10 = 1. Also ist 10⁰ = 1.")
+        self.schritt("Das Muster geht weiter: Exponent 0, und 10 : 10 = 1. Also ist 10⁰ = 1.")
         self.play(Create(pf[2][0]), FadeIn(pf[2][1]))
         self.play(Write(pot[3]), FadeIn(gl[3]), Write(wert[3]))
         self.pause(3)
 
         # 4 — hoch minus eins
-        self.schritt("Noch ein Schritt: Hochzahl −1, und 1 : 10 = 1/10. Also ist 10⁻¹ = 1/10.")
+        self.schritt("Noch ein Schritt: Exponent −1, und 1 : 10 = 1/10. Also ist 10⁻¹ = 1/10.")
         self.play(Create(pf[3][0]), FadeIn(pf[3][1]))
         self.play(Write(pot[4]), FadeIn(gl[4]), Write(wert[4]))
         self.pause(3)
 
         # 5 — hoch minus zwei
         e2 = formel(r"10^{-2} = \frac{1}{100} = \frac{1}{10^2}", 46).move_to(V(X, 1.9))
-        self.schritt("Und 10⁻² = 1/100 = 1/10². Die negative Hochzahl schickt die Potenz in den Nenner.")
+        self.schritt("Und 10⁻² = 1/100 = 1/10². Der negative Exponent schickt die Potenz in den Nenner.")
         self.play(Create(pf[4][0]), FadeIn(pf[4][1]))
         self.play(Write(pot[5]), FadeIn(gl[5]), Write(wert[5]))
         self.play(Write(e2))

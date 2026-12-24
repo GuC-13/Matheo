@@ -2,25 +2,25 @@ from matheo_stil import *
 
 META = {
     "id": "zentrische-streckung",
-    "titel": "Zentrische Streckung – vom Zentrum aus vergrössern",
+    "titel": "Streckung – vom Streckzentrum aus vergrössern",
     "lernziele": ["M3K2-2b-1", "M3K2-2b-2", "M3K2-2a-3"],
     "uebungen": ["m3-2a-1", "m3-2a-faktor"],
-    "kernidee": "Bei der zentrischen Streckung zieht man von einem Zentrum Z Strahlen durch jeden Eckpunkt. Der Bildpunkt "
-                "liegt k-mal so weit von Z entfernt. k > 1 vergrössert, 0 < k < 1 verkleinert. Bild und Original sind ähnlich, "
+    "kernidee": "Bei der (zentrischen) Streckung zieht man vom Streckzentrum Z Strahlen durch jeden Eckpunkt. Der Bildpunkt "
+                "liegt (k = Streckfaktor) k-mal so weit von Z entfernt. k > 1 vergrössert, 0 < k < 1 verkleinert. Bild und Original sind ähnlich, "
                 "entsprechende Seiten sind parallel.",
-    "merksatz": "Bildpunkt: k-mal so weit vom Zentrum. Bild und Original sind ähnlich.",
+    "merksatz": "Bildpunkt: k-mal so weit vom Streckzentrum. Bild und Original sind ähnlich.",
 }
 
 
 class Clip(MatheoSzene):
     def construct(self):
-        self.titel("Die zentrische Streckung")
+        self.titel("Die Streckung")
         Z = V(-5.6, -1.8)
         E = [V(-4.4, -1.2), V(-3.4, -1.4), V(-3.9, -0.3)]
         X = 3.4
 
         # 1
-        self.schritt("Ein Dreieck soll mit dem Faktor k = 2 vom Zentrum Z aus vergrössert werden.")
+        self.schritt("Ein Dreieck wird vom Streckzentrum Z aus vergrössert. Der Streckfaktor ist k = 2.")
         d = Polygon(*E, color=BLAU, fill_color=BLAU, fill_opacity=0.3, stroke_width=4)
         self.play(FadeIn(punkt(Z, TINTE, 0.09)), FadeIn(formel("Z", 30).next_to(Z, DL, 0.1)), Create(d))
         self.pause(1.5)
@@ -58,8 +58,8 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 6
-        m = Text("Bildpunkt: k-mal so weit\nvom Zentrum entfernt", font_size=28).move_to(V(X, -0.6))
-        self.schritt("Merke: Jeder Bildpunkt liegt k-mal so weit vom Zentrum wie der Originalpunkt.")
+        m = Text("Bildpunkt: k-mal so weit\nvom Streckzentrum entfernt", font_size=28).move_to(V(X, -0.6))
+        self.schritt("Merke: Jeder Bildpunkt liegt k-mal so weit vom Streckzentrum wie der Originalpunkt.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

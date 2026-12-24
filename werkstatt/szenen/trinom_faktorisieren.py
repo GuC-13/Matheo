@@ -41,12 +41,12 @@ class Clip(MatheoSzene):
 
         # 4
         self.schritt("Schritt 3: Die Zahlen kommen in die Klammern: (x + 3)(x + 4).")
-        f = formel(r"x^2 + 7x + 12 = (x+3)(x+4)", 50, color=GRUEN).move_to(V(-0.4, -1.3))
+        f = formel(r"x^2 + 7x + 12 = (x+3)(x+4)", 50, color=GRUEN).move_to(V(-0.4, -1.7))
         self.play(Write(f))
         self.pause(2.0)
 
         # 5
-        m = Text("Produkt = c\nSumme = b", font_size=30).move_to(V(X, -0.5))
+        m = Text("Produkt = c\nSumme = b", font_size=30).move_to(V(X, -0.1))
         self.schritt("Merke: Zwei Zahlen suchen – ihr Produkt ist c, ihre Summe ist b.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)

@@ -2,12 +2,12 @@ from matheo_stil import *
 
 META = {
     "id": "wuerfelnetz",
-    "titel": "Ist das ein Würfelnetz? – drei einfache Tests",
+    "titel": "Ist das ein Würfelnetz? – so prüfst du es",
     "lernziele": ["M1K4-4a-2"],
     "uebungen": ["4a-faces", "4a-klassify"],
     "kernidee": "Ein Würfelnetz besteht aus 6 Quadraten. Es darf keinen 2×2-Block und keine Reihe mit mehr als "
-                "4 Quadraten haben. Gegenüberliegende Flächen berühren sich im Netz nie.",
-    "merksatz": "6 Quadrate, kein 2×2-Block, höchstens 4 in einer Reihe.",
+                "4 Quadraten haben, und beim Falten darf keine Fläche doppelt sein. Gegenüberliegende Flächen berühren sich im Netz nie.",
+    "merksatz": "6 Quadrate, kein 2×2-Block, höchstens 4 in einer Reihe, beim Falten keine Fläche doppelt.",
 }
 
 S = 0.85
@@ -56,7 +56,7 @@ class Clip(MatheoSzene):
         self.play(FadeIn(n2))
         block = SurroundingRectangle(VGroup(n2[0], n2[1], n2[2], n2[3]), color=ROT, buff=0.05, stroke_width=6)
         self.play(Create(block))
-        t3 = Text("✗ kein 2×2-Block!", font_size=30, color=ROT).move_to(V(X, 0.1))
+        t3 = Text("✗ kein 2×2-Block!", font_size=30, color=ROT).move_to(V(X, 0.45))
         self.play(FadeIn(t3))
         self.pause(2.5)
 
@@ -67,8 +67,8 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 6
-        m = Text("6 Quadrate,\nkein 2×2-Block,\nhöchstens 4 in einer Reihe", font_size=28).move_to(V(X, -1.6))
-        self.schritt("Merke: 6 Quadrate, kein 2×2-Block und höchstens 4 Quadrate in einer Reihe.")
+        m = Text("6 Quadrate,\nkein 2×2-Block,\nhöchstens 4 in einer Reihe,\nkeine Fläche doppelt", font_size=26).move_to(V(X, -1.45))
+        self.schritt("Merke: 6 Quadrate, kein 2×2-Block, höchstens 4 in einer Reihe, keine Fläche doppelt.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

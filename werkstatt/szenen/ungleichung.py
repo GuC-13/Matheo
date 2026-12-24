@@ -7,7 +7,7 @@ META = {
     "uebungen": ["m3-7a-ungl", "m3-7a-ganzzahl"],
     "kernidee": "Ungleichungen löst man wie Gleichungen. Nur wenn man mit einer negativen Zahl malnimmt oder teilt, "
                 "dreht sich das Zeichen – weil sich auf der Zahlengeraden die Reihenfolge umkehrt.",
-    "merksatz": "Mal oder durch eine Minuszahl: < wird zu >, und > wird zu <.",
+    "merksatz": "Mal oder durch eine negative Zahl: < wird zu >, und > wird zu <.",
 }
 
 E = 0.75
@@ -49,7 +49,7 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 4 – Achtung
-        self.schritt("Achtung! Rechnest du mal oder durch eine Minuszahl, dreht sich das Zeichen.")
+        self.schritt("Achtung! Rechnest du mal oder durch eine negative Zahl, dreht sich das Zeichen.")
         self.play(FadeOut(loes), FadeOut(kreis))
         self.pause(2.0)
 

@@ -58,7 +58,7 @@ class Clip(MatheoSzene):
         m2, s2 = mitte_senk(B, C, 2.4)
         self.schritt("Schritt 2: Auch die Mittelsenkrechte von BC. Wo sie sich kreuzen, liegt der Punkt U.")
         self.play(Create(s2))
-        self.play(FadeIn(punkt(U, ROT, 0.1)), Write(formel("U", 36, color=ROT).move_to(U + V(0.42, 0.03))))
+        self.play(FadeIn(punkt(U, ROT, 0.1)), Write(formel("U", 36, color=ROT).move_to(U + V(0.66, 0.17))))
         self.pause(2.5)
 
         # 4

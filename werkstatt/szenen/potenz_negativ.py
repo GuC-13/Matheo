@@ -2,12 +2,12 @@ from matheo_stil import *
 
 META = {
     "id": "potenz-negative-basis",
-    "titel": "Potenzen mit negativer Basis – gerade oder ungerade Hochzahl?",
+    "titel": "Potenzen mit negativer Basis – gerader oder ungerader Exponent?",
     "lernziele": ["M1K6-6c-2"],
     "uebungen": ["6c-potenz"],
-    "kernidee": "(−2)⁴ heisst (−2)·(−2)·(−2)·(−2). Je zwei Minus geben ein Plus. Bei gerader Hochzahl ist das "
-                "Ergebnis positiv, bei ungerader negativ. Achtung: −2² ohne Klammer ist −4.",
-    "merksatz": "Gerade Hochzahl → plus. Ungerade Hochzahl → minus. Klammer beachten!",
+    "kernidee": "(−2)⁴ heisst (−2)·(−2)·(−2)·(−2). Je zwei Minus geben ein Plus. Bei geradem Exponenten ist das "
+                "Ergebnis positiv, bei ungeradem negativ. Achtung: −2² ohne Klammer ist −4.",
+    "merksatz": "Gerader Exponent → plus. Ungerader Exponent → minus. Klammer beachten!",
 }
 
 
@@ -17,7 +17,7 @@ class Clip(MatheoSzene):
         X = 3.6
 
         # 1
-        self.schritt("Die Hochzahl sagt, wie oft wir die Basis mit sich selbst malnehmen.")
+        self.schritt("Der Exponent 4 sagt: Die Basis kommt 4-mal als Faktor vor.")
         f = formel(r"(-2)^4 = (-2)\cdot(-2)\cdot(-2)\cdot(-2)", 44).move_to(V(-0.5, 2.1))
         self.play(Write(f))
         self.pause(2.0)
@@ -40,20 +40,20 @@ class Clip(MatheoSzene):
                        formel(r"(-2)^3 = -8", 40, color=ROT), formel(r"(-2)^4 = +16", 40, color=GRUEN)
                        ).arrange(DOWN, buff=0.3, aligned_edge=LEFT).move_to(V(-3.6, -0.3))
         self.play(LaggedStart(*[Write(z) for z in reihe], lag_ratio=0.5), run_time=3.0)
-        tg = Text("gerade Hochzahl → plus", font_size=28, color=GRUEN).move_to(V(X, 0.5))
-        tu = Text("ungerade Hochzahl → minus", font_size=28, color=ROT).move_to(V(X, -0.2))
+        tg = Text("gerader Exponent → plus", font_size=28, color=GRUEN).move_to(V(X, 0.7))
+        tu = Text("ungerader Exponent → minus", font_size=28, color=ROT).move_to(V(X, 0.1))
         self.play(FadeIn(tg), FadeIn(tu))
         self.pause(2.5)
 
         # 4
         self.schritt("Schritt 3: Achtung Klammer! Bei −2² gehört das Minus nicht zur Basis: −2² = −4.")
-        k = formel(r"-2^2 = -(2\cdot 2) = -4", 40, color=VIOLETT).move_to(V(X, -1.2))
+        k = formel(r"-2^2 = -(2\cdot 2) = -4", 40, color=VIOLETT).move_to(V(X, -0.75))
         self.play(Write(k))
         self.pause(2.5)
 
         # 5
-        m = Text("Gerade Hochzahl → plus\nUngerade → minus", font_size=28).move_to(V(X, -2.3))
-        self.schritt("Merke: Gerade Hochzahl ergibt plus, ungerade ergibt minus. Klammer beachten!")
+        m = Text("Gerader Exponent → plus\nUngerader → minus", font_size=28).move_to(V(X, -2.05))
+        self.schritt("Merke: Gerader Exponent ergibt plus, ungerader ergibt minus. Klammer beachten!")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

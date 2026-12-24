@@ -24,8 +24,8 @@ class Clip(MatheoSzene):
         rahmen = VGroup(Line(V(-6.3, 2.03), V(0.4, 2.03), color=GRAU), Line(V(-4.35, 2.5), V(-4.35, 1.55), color=GRAU))
         ax = Axes(x_range=[0, 5.5, 1], y_range=[0, 16, 4], x_length=6.5, y_length=3.1, tips=False,
                   axis_config={"color": TINTE, "stroke_width": 3}).move_to(V(-2.6, -0.7))
-        zx = VGroup(*[formel(str(i), 24).next_to(ax.c2p(i, 0), DOWN, 0.1) for i in range(6)])
-        zy = VGroup(*[formel(str(i), 24).next_to(ax.c2p(0, i), LEFT, 0.1) for i in (4, 8, 12)])
+        zx = VGroup(*[formel(str(i), 24).next_to(ax.c2p(i, 0), DOWN, 0.22) for i in range(6)])
+        zy = VGroup(*[formel(str(i), 24).next_to(ax.c2p(0, i), LEFT, 0.22) for i in (4, 8, 12)])
 
         # 1
         self.schritt("Am Morgen wird jede Stunde die Temperatur gemessen und in eine Tabelle geschrieben.")

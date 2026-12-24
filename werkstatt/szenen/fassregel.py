@@ -26,15 +26,15 @@ class Clip(MatheoSzene):
 
         # 2
         self.schritt("Schritt 1: Zerlegen und jedes Teil einzeln berechnen.")
-        f1 = formel(r"V_Z = \pi \cdot 2^2 \cdot 5 = 20\pi", 38, color=BLAU).move_to(V(-0.6, 1.9))
-        f2 = formel(r"V_K = \pi \cdot 2^2 \cdot 3 : 3 = 4\pi", 38, color=ROT).move_to(V(-0.6, 1.1))
+        f1 = formel(r"V_Z = \pi \cdot 2^2 \cdot 5 = 20\pi", 38, color=BLAU).move_to(V(-0.6, 2.1))
+        f2 = formel(r"V_K = \pi \cdot 2^2 \cdot 3 : 3 = 4\pi", 38, color=ROT).move_to(V(-0.6, 1.35))
         self.play(Write(f1))
         self.play(Write(f2))
         self.pause(1.5)
 
         # 3
         self.schritt("Schritt 2: Addieren: 24 mal Pi, etwa 75.4 m³.")
-        f3 = formel(r"V = 24\pi \approx 75.4 \text{ m}^3", 42, color=GRUEN).move_to(V(-0.6, 0.2))
+        f3 = formel(r"V = 24\pi \approx 75.4 \text{ m}^3", 42, color=GRUEN).move_to(V(-0.6, 0.55))
         self.play(Write(f3))
         self.pause(2.0)
 

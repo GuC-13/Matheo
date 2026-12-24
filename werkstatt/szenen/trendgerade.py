@@ -8,7 +8,7 @@ META = {
     "kernidee": "Liegen Messpunkte ungefähr auf einer Linie, legt man von Auge eine Trendgerade hindurch: etwa gleich "
                 "viele Punkte darüber wie darunter. Die Gerade geht durch den Mittelpunkt (Durchschnitt aller x, "
                 "Durchschnitt aller y). Mit ihr kann man Werte schätzen.",
-    "merksatz": "Trendgerade: durch den Mittelpunkt, gleich viele Punkte darüber und darunter.",
+    "merksatz": "Trendgerade: durch den Mittelpunkt, etwa gleich viele Punkte darüber und darunter.",
 }
 
 P = [(1, 2), (2, 5), (3, 4), (4, 7), (5, 6), (6, 9), (7, 9)]
@@ -18,9 +18,9 @@ class Clip(MatheoSzene):
     def construct(self):
         self.titel("Die Trendgerade")
         ax = Axes(x_range=[0, 9, 1], y_range=[0, 12, 2], x_length=6, y_length=4.4, tips=False,
-                  axis_config={"color": TINTE, "stroke_width": 2}).move_to(V(-2.8, -0.4))
-        xl = VGroup(*[formel(str(i), 22).next_to(ax.c2p(i, 0), DOWN, 0.12) for i in range(1, 9)])
-        yl = VGroup(*[formel(str(i), 22).next_to(ax.c2p(0, i), LEFT, 0.12) for i in range(2, 13, 2)])
+                  axis_config={"color": TINTE, "stroke_width": 2}).move_to(V(-2.8, -0.2))
+        xl = VGroup(*[formel(str(i), 22).next_to(ax.c2p(i, 0), DOWN, 0.22) for i in range(1, 9)])
+        yl = VGroup(*[formel(str(i), 22).next_to(ax.c2p(0, i), LEFT, 0.22) for i in range(2, 13, 2)])
         X = 3.6
 
         # 1
@@ -41,21 +41,21 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 3
-        self.schritt("Schritt 2: Eine Gerade durch M legen – gleich viele Punkte darüber und darunter.")
-        g = Line(ax.c2p(0, 1.6), ax.c2p(8.5, 11.1), color=GRUEN, stroke_width=5)
+        self.schritt("Schritt 2: Eine Gerade durch M legen – etwa gleich viele Punkte darüber und darunter.")
+        g = Line(ax.c2p(0, 2), ax.c2p(8.5, 10.5), color=GRUEN, stroke_width=5)
         self.play(Create(g))
         self.pause(2.0)
 
         # 4
         self.schritt("Schritt 3: Schätzen: Wer 8 Stunden lernt, erreicht etwa 10 Punkte.")
-        d1 = DashedLine(ax.c2p(8, 0), ax.c2p(8, 10.4), color=VIOLETT)
-        d2 = DashedLine(ax.c2p(8, 10.4), ax.c2p(0, 10.4), color=VIOLETT)
+        d1 = DashedLine(ax.c2p(8, 0), ax.c2p(8, 10), color=VIOLETT)
+        d2 = DashedLine(ax.c2p(8, 10), ax.c2p(0, 10), color=VIOLETT)
         self.play(Create(d1), Create(d2))
         self.play(FadeIn(formel(r"x = 8 \Rightarrow y \approx 10", 36, color=VIOLETT).move_to(V(X, 0.1))))
         self.pause(2.0)
 
         # 5
-        m = Text("Trendgerade:\ndurch den Mittelpunkt,\ngleich viele Punkte\ndarüber und darunter", font_size=26).move_to(V(X + 0.3, -1.6))
+        m = Text("Trendgerade:\ndurch den Mittelpunkt,\netwa gleich viele Punkte\ndarüber und darunter", font_size=26).move_to(V(X + 0.3, -1.6))
         self.schritt("Merke: Die Trendgerade geht durch den Mittelpunkt der Punktwolke.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)

@@ -40,11 +40,10 @@ class Clip(MatheoSzene):
         # 3
         M = (A + B) / 2
         self.schritt("Schritt 2: Den Mittelpunkt M dieser Strecke bestimmen.")
-        b1 = Arc(radius=2.0, start_angle=-PI / 6 - 0.0, angle=PI / 3, arc_center=A + V(0, 0), color=GRAU, stroke_width=3)
-        b1 = Arc(radius=2.0, start_angle=-PI / 2 - 0.9, angle=1.8, arc_center=A, color=GRAU, stroke_width=3)
-        b2 = Arc(radius=2.0, start_angle=PI / 2 - 0.9, angle=1.8, arc_center=B, color=GRAU, stroke_width=3)
+        b1 = Arc(radius=2.4, start_angle=-PI / 2 - 0.9, angle=1.8, arc_center=A, color=GRAU, stroke_width=3)
+        b2 = Arc(radius=2.4, start_angle=PI / 2 - 0.9, angle=1.8, arc_center=B, color=GRAU, stroke_width=3)
         self.play(Create(b1), Create(b2))
-        self.play(FadeIn(punkt(M, ROT, 0.1)), Write(formel("M", 34, color=ROT).move_to(M + V(0.4, -0.32))))
+        self.play(FadeIn(punkt(M, ROT, 0.1)), Write(formel("M", 34, color=ROT).move_to(M + V(0.35, 0.32))))
         self.pause(2.0)
 
         # 4
@@ -65,7 +64,7 @@ class Clip(MatheoSzene):
         self.pause(3.0)
 
         # 6
-        mk = Text("Die Mittelparallele ist\nvon beiden Parallelen\nüberall gleich weit weg.", font_size=28).move_to(V(X, -1.3))
+        mk = Text("Die Mittelparallele ist\nvon beiden Parallelen\nüberall gleich weit weg.", font_size=28).move_to(V(X + 0.4, -1.3))
         self.schritt("Merke: Die Mittelparallele ist von beiden Parallelen überall gleich weit weg.")
         self.play(FadeIn(mk))
         self.merksatz(mk, GRUEN)

@@ -48,8 +48,8 @@ class Clip(MatheoSzene):
 
         # 4
         self.schritt("Schritt 3: Insgesamt sind es 28 Fr., also 28 % Rabatt – nicht 30 %!")
-        f = formel(r"100 \cdot 0.8 \cdot 0.9 = 72", 44, color=GRUEN).move_to(V(X, 1.8))
-        g = formel(r"\text{Rabatt: } 28\,\% \neq 30\,\%", 44, color=ROT).move_to(V(X, 0.9))
+        f = formel(r"100 \cdot 0.8 \cdot 0.9 = 72", 42, color=GRUEN).move_to(V(X + 0.8, 1.8))
+        g = formel(r"\text{Rabatt: } 28\,\% \neq 30\,\%", 42, color=ROT).move_to(V(X + 0.8, 0.9))
         self.play(Write(f))
         self.play(Write(g))
         self.pause(2.5)

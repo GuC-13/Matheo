@@ -61,7 +61,7 @@ class Clip(MatheoSzene):
         # 4
         H = hpunkt()
         self.schritt("Schritt 3: Alle drei Höhen treffen sich in einem Punkt: dem Höhenschnittpunkt H.")
-        self.play(FadeIn(punkt(H, TINTE, 0.1)), Write(formel("H", 34).move_to(H + V(0.32, -0.3))))
+        self.play(FadeIn(punkt(H, TINTE, 0.1)), Write(formel("H", 34).move_to(H + V(0.62, -0.1))))
         self.play(Flash(H, color=GELB))
         self.pause(2.0)
 

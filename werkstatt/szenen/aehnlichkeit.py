@@ -73,7 +73,7 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 6 – zurück
-        k4 = formel(r"\text{gross} \to \text{klein}:\ \ :2", 40).move_to(V(X, -1.4))
+        k4 = formel(r"\text{gross} \to \text{klein: durch } 2", 40).move_to(V(X, -1.4))
         self.schritt("Vom grossen zum kleinen Dreieck geht es umgekehrt: durch 2 teilen.")
         self.play(Write(k4))
         self.merksatz(k1)

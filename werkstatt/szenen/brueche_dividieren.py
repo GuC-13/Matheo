@@ -6,8 +6,8 @@ META = {
     "lernziele": ["M2K1-1b-5"],
     "uebungen": ["m2-1b-div"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Dividieren fragt: Wie oft passt der Teiler hinein? In jedes Ganze passen 4 Viertel, darum ist "
-                "«durch 1/4» dasselbe wie «mal 4». Allgemein multipliziert man mit dem Kehrwert.",
-    "merksatz": "Durch einen Bruch dividieren heisst mit seinem Kehrwert multiplizieren.",
+                "«durch 1/4» dasselbe wie «mal 4». Allgemein multipliziert man mit der Kehrzahl.",
+    "merksatz": "Durch einen Bruch dividieren heisst mit seiner Kehrzahl multiplizieren.",
 }
 
 X0, Y0, E, H = -6.4, -0.6, 2.0, 0.9      # drei Ganze
@@ -46,10 +46,10 @@ class Clip(MatheoSzene):
         self.play(ReplacementTransform(f1, f2))
         self.pause(3)
 
-        # 4 — Kehrwert
+        # 4 — Kehrzahl
         k = formel(r"\frac{1}{4} \ \longleftrightarrow\ \frac{4}{1}", 44, color=ROT).move_to(V(X, 0.6))
-        kt = Text("Kehrwert", font_size=26, color=ROT).next_to(k, DOWN, buff=0.15)
-        self.schritt("Durch 1/4 teilen ist dasselbe wie mal 4 rechnen – mit dem Kehrwert von 1/4.")
+        kt = Text("Kehrzahl", font_size=26, color=ROT).next_to(k, DOWN, buff=0.15)
+        self.schritt("Durch 1/4 teilen ist dasselbe wie mal 4 rechnen – mit der Kehrzahl von 1/4.")
         self.play(Write(k), FadeIn(kt))
         self.pause(3)
 
@@ -65,7 +65,7 @@ class Clip(MatheoSzene):
 
         # 6 — Merksatz
         merk = formel(r"\frac{a}{b} : \frac{c}{d} = \frac{a}{b} \cdot \frac{d}{c}", 48).move_to(V(-2.9, -2.1))
-        self.schritt("Allgemein: Durch einen Bruch dividieren heisst mit dem Kehrwert multiplizieren.")
+        self.schritt("Allgemein: Durch einen Bruch dividieren heisst mit der Kehrzahl multiplizieren.")
         self.play(Write(merk))
         self.merksatz(merk)
         self.pause(3.5)

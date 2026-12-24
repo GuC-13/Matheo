@@ -36,9 +36,13 @@ class Clip(MatheoSzene):
 
         # 3
         self.schritt("Schritt 2: Lösen. Zuerst auf beiden Seiten minus 7, dann durch 3.")
-        z1 = formel(r"3x = 18 \qquad | -7", 42).move_to(V(X - 0.2, 1.1))
-        z2 = formel(r"x = 6 \qquad\;\; | :3", 42, color=GRUEN).move_to(V(X - 0.2, 0.3))
+        o1 = formel(r"|\ -7", 38, color=ROT).move_to(V(X + 2.2, 2.1))
+        z1 = formel(r"3x = 18", 48).move_to(V(X, 1.2)).align_to(g4, RIGHT)
+        o2 = formel(r"|\ :3", 38, color=ROT).move_to(V(X + 2.2, 1.2))
+        z2 = formel(r"x = 6", 48, color=GRUEN).move_to(V(X, 0.3)).align_to(g4, RIGHT).shift(LEFT * 0.23)
+        self.play(Write(o1))
         self.play(Write(z1))
+        self.play(Write(o2))
         self.play(Write(z2))
         self.pause(2.0)
 

@@ -29,12 +29,14 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 2
-        pr = [formel(r"25\,\%", 32).move_to(t) for t in teile]
+        pr = [formel(r"25\,\%", 32).move_to(t.get_center() + RIGHT * 0.12 * i) for i, t in enumerate(teile)]
+        breit = Brace(Line(V(X0, Y + 0.45), V(X0 + 8.36, Y + 0.45)), UP, color=TINTE).shift(UP * 0.05)
         self.schritt("Es gibt 25 % Rabatt. 25 % ist ein Viertel. Wir teilen den Balken in 4 Teile.")
         self.add(*teile)
         self.remove(ganz)
         self.play(*[t.animate.shift(RIGHT * 0.12 * i) for i, t in enumerate(teile)],
-                  *[pr[i].animate.shift(RIGHT * 0.12 * i) for i in range(4)], *[FadeIn(x) for x in pr])
+                  Transform(klammer, breit), oben.animate.shift(RIGHT * 0.18))
+        self.play(*[FadeIn(x) for x in pr])
         self.pause(2.5)
 
         # 3 – Rabatt in Franken
@@ -55,7 +57,7 @@ class Clip(MatheoSzene):
         netto = Brace(VGroup(*teile[:3]), DOWN, color=GRUEN)
         nl = formel(r"75\,\%", 34, color=GRUEN).next_to(netto, DOWN, buff=0.1)
         self.schritt("Du bezahlst noch 60 Fr. Das ist der Nettopreis – 3 von 4 Teilen, also 75 %.")
-        self.play(FadeOut(r1), r2.animate.move_to(V(3.6, -1.6)))
+        self.play(FadeOut(r1), r2.animate.move_to(V(3.6, -1.35)))
         self.play(GrowFromCenter(netto), FadeIn(nl))
         self.pause(2.5)
 

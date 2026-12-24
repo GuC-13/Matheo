@@ -44,13 +44,13 @@ class Clip(MatheoSzene):
         d1 = DashedLine(ecken[0], ecken[2], color=TINTE, stroke_width=3)
         d2 = DashedLine(ecken[1], ecken[3], color=TINTE, stroke_width=3)
         self.play(Create(d1), Create(d2))
-        self.play(FadeIn(punkt(M, GRUEN, 0.12)), Write(Text("F", font_size=28, color=GRUEN).move_to(M + V(0.2, 0.45))))
+        self.play(FadeIn(punkt(M, GRUEN, 0.12)), Write(Text("F", font_size=28, color=GRUEN).move_to(M + V(0.42, 0.0))))
         self.pause(2.0)
 
         # 4
         self.schritt("Schritt 3: Beim Hochfalten treffen sich alle Spitzen genau über F. F ist der Höhenfusspunkt.")
         spitzen = [d.get_vertices()[2] for d in dreiecke]
-        pf = VGroup(*[Arrow(s, M + (s - M) * 0.25, buff=0.1, color=GRUEN, stroke_width=4, tip_length=0.18) for s in spitzen])
+        pf = VGroup(*[Arrow(s, M + (s - M) * 0.3, buff=0.1, color=GRUEN, stroke_width=4, tip_length=0.18) for s in spitzen])
         self.play(LaggedStart(*[GrowArrow(p) for p in pf], lag_ratio=0.2))
         self.pause(2.0)
 

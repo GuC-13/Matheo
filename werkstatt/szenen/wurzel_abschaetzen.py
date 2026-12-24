@@ -40,7 +40,7 @@ class Clip(MatheoSzene):
         # 4
         self.schritt("Schritt 3: 50 ist ganz nahe bei 49. Darum ist die Wurzel nur wenig grösser als 7.")
         nl = NumberLine(x_range=[6, 9, 0.5], length=9, color=TINTE, stroke_width=3).move_to(V(-0.9, -1.45))
-        zl = VGroup(*[formel(str(n), 28).next_to(nl.n2p(n), DOWN, 0.18) for n in (6, 7, 8, 9)])
+        zl = VGroup(*[formel(str(n), 28).next_to(nl.n2p(n), DOWN, 0.28) for n in (6, 7, 8, 9)])
         self.play(Create(nl), FadeIn(zl))
         p = nl.n2p(7.07)
         self.play(FadeIn(punkt(p, ROT, 0.11)), Write(formel(r"\sqrt{50}", 34, color=ROT).next_to(p, UP, 0.2)))
@@ -50,8 +50,9 @@ class Clip(MatheoSzene):
 
         # 5
         m = Text("Nächste Quadratzahlen suchen:\n7 < √50 < 8", font_size=28).move_to(V(-3.2, -2.55))
-        m.move_to(V(X, -2.55))
+        m.move_to(V(X, 1.2))
         self.schritt("Merke: Die Quadratzahlen links und rechts suchen. Dazwischen liegt die Wurzel.")
+        self.play(FadeOut(q))
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

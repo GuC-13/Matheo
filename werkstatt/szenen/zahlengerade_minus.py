@@ -5,9 +5,9 @@ META = {
     "titel": "Rechnen über die Null hinaus – mit der Zahlengeraden",
     "lernziele": ["M1K6-6a-1", "M1K6-6a-2"],
     "uebungen": ["6c-addsub", "6a-kontext", "6a-compare"],
-    "kernidee": "Die Zahlengerade geht links von 0 weiter mit den Minuszahlen. Plus heisst «nach rechts gehen», "
+    "kernidee": "Die Zahlengerade geht links von 0 weiter mit den negativen Zahlen. Plus heisst «nach rechts gehen», "
                 "minus heisst «nach links gehen» – so kommt man auch unter 0.",
-    "merksatz": "Plus: nach rechts gehen. Minus: nach links gehen. Links von 0 liegen die Minuszahlen.",
+    "merksatz": "Plus: nach rechts gehen. Minus: nach links gehen. Links von 0 liegen die negativen Zahlen.",
 }
 
 E = 0.9                       # Abstand zwischen zwei ganzen Zahlen
@@ -23,11 +23,11 @@ class Clip(MatheoSzene):
         zahlen = VGroup(*[formel(("-" if n < 0 else "") + str(abs(n)), 28, color=(ROT if n < 0 else TINTE)).move_to(V(x(n), Y - 0.45))
                           for n in range(-7, 8)])
         zahlen[7].set_color(BLAU)
-        minus_bereich = Text("Minuszahlen", font_size=24, color=ROT).move_to(V(x(-4), Y - 1.05))
-        plus_bereich = Text("Pluszahlen", font_size=24).move_to(V(x(4), Y - 1.05))
+        minus_bereich = Text("negative Zahlen", font_size=24, color=ROT).move_to(V(x(-4), Y - 1.05))
+        plus_bereich = Text("positive Zahlen", font_size=24).move_to(V(x(4), Y - 1.05))
 
         # 1
-        self.schritt("Die Zahlengerade geht nach links weiter. Unter 0 kommen die Minuszahlen.")
+        self.schritt("Die Zahlengerade geht nach links weiter. Unter 0 kommen die negativen Zahlen.")
         self.play(GrowArrow(linie), Create(striche), run_time=1.2)
         self.play(FadeIn(zahlen[7:]), FadeIn(plus_bereich))
         self.play(LaggedStart(*[FadeIn(z) for z in reversed(zahlen[:7])], lag_ratio=0.2), FadeIn(minus_bereich), run_time=1.6)
@@ -65,8 +65,8 @@ class Clip(MatheoSzene):
         self.schritt("Plus heisst: nach rechts gehen. −2 + 6: von −2 aus 6 Schritte nach rechts.")
         self.play(FadeOut(boegen), Write(r2))
         for i in range(6):
-            von, nach = V(x(-2 + i), Y - 0.12), V(x(-1 + i), Y - 0.12)
-            b = sprung(von, nach, hoch=False, farbe=GRUEN)
+            von, nach = V(x(-2 + i), Y + 0.12), V(x(-1 + i), Y + 0.12)
+            b = sprung(von, nach, hoch=True, farbe=GRUEN)
             self.play(Create(b), figur.animate.move_to(V(x(-1 + i), Y)), run_time=0.45)
             boegen.add(b)
         self.pause(1.5)

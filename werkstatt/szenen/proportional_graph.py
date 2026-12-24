@@ -68,8 +68,8 @@ class Clip(MatheoSzene):
         # 5 – ablesen
         hoch = DashedLine(P(2.5, 0), P(2.5, 7.5), color=BLAU, stroke_width=4)
         links = DashedLine(P(2.5, 7.5), P(0, 7.5), color=BLAU, stroke_width=4)
-        ab = formel(r"2.5\ \text{kg} \to 7.5\ \text{Fr.}", 40, color=GOLD).move_to(V(X, -0.6))
-        self.schritt("Ablesen: 2.5 kg? Hinauf bis zur Geraden, dann nach links: 7.5 Fr.")
+        ab = formel(r"2.5\ \text{kg} \to 7.50\ \text{Fr.}", 40, color=GOLD).move_to(V(X, -0.6))
+        self.schritt("Ablesen: 2.5 kg? Hinauf bis zur Geraden, dann nach links: 7.50 Fr.")
         self.play(Create(hoch))
         self.play(Create(links))
         self.play(Write(ab))

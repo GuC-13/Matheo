@@ -18,7 +18,7 @@ class Clip(MatheoSzene):
         # Thermometer
         th = RoundedRectangle(width=0.5, height=4.6, corner_radius=0.25, color=TINTE, stroke_width=3).move_to(V(-4.6, 0.2))
         kugel = Circle(0.4, color=TINTE, stroke_width=3, fill_color=ROT, fill_opacity=1).move_to(V(-4.6, -2.25))
-        saeule = Rectangle(width=0.26, height=2.4, stroke_width=0, fill_color=ROT, fill_opacity=1).move_to(V(-4.6, -0.9))
+        saeule = Rectangle(width=0.26, height=2.0, stroke_width=0, fill_color=ROT, fill_opacity=1).move_to(V(-4.6, -1.1))
         skc = VGroup(*[VGroup(Line(V(-4.95, y), V(-4.85, y), color=TINTE), Text(t, font_size=20).move_to(V(-5.5, y)))
                        for y, t in ((-1.9, "0 °C"), (-0.1, "20 °C"), (1.7, "40 °C"))])
         skf = VGroup(*[VGroup(Line(V(-4.35, y), V(-4.25, y), color=TINTE), Text(t, font_size=20).move_to(V(-3.6, y)))

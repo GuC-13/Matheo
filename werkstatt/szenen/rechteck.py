@@ -48,7 +48,7 @@ class Clip(MatheoSzene):
         self.schritt("Schritt 3: Auch eine andere Figur kann 15 cm² haben – wenn sie 15 Häuschen hat.")
         form = [(0, 0), (1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (6, 0), (0, 1), (1, 1), (2, 1), (3, 1),
                 (0, 2), (1, 2), (0, 3), (1, 3)]
-        bx, by = -1.4, -2.2
+        bx, by = -2.4, -2.2
         L = VGroup(*[Square(E, color=TINTE, stroke_width=2, fill_color=GRUEN, fill_opacity=0.5)
                      .move_to(V(bx + (i + 0.5) * E, by + (j + 0.5) * E)) for i, j in form])
         self.play(LaggedStart(*[FadeIn(q) for q in L], lag_ratio=0.06))

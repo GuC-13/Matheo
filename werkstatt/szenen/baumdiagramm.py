@@ -11,12 +11,12 @@ META = {
     "merksatz": "Entlang eines Pfades: mal. Mehrere Pfade: plus.",
 }
 
-S = V(-5.8, 0.2)
+S = V(-5.8, 0.1)
 
 
 def ast(a, b, farbe, txt, oben=True):
     l = Line(a, b, color=farbe, stroke_width=4)
-    t = MathTex(txt, font_size=40, color=farbe).move_to((a + b) / 2 + V(-0.3, 0.42 if oben else -0.42))
+    t = MathTex(txt, font_size=34, color=farbe).move_to((a + b) / 2 + V(-0.3, 0.42 if oben else -0.42))
     return VGroup(l, t)
 
 
@@ -24,8 +24,8 @@ class Clip(MatheoSzene):
     def construct(self):
         self.titel("Das Baumdiagramm")
         X = 3.3
-        A1, A2 = V(-3.6, 1.4), V(-3.6, -1.0)
-        E = {"rr": V(-1.4, 2.0), "rb": V(-1.4, 0.9), "br": V(-1.4, -0.4), "bb": V(-1.4, -1.5)}
+        A1, A2 = V(-3.6, 1.5), V(-3.6, -1.3)
+        E = {"rr": V(-1.4, 2.2), "rb": V(-1.4, 0.8), "br": V(-1.4, -0.6), "bb": V(-1.4, -2.0)}
 
         # 1
         self.schritt("Im Sack: 2 rote, 1 blaue Kugel. Wir ziehen zweimal und legen zurück.")
@@ -47,22 +47,22 @@ class Clip(MatheoSzene):
         # 4
         self.schritt("Schritt 3: Entlang eines Pfades malnehmen. Rot-rot: 2/3 mal 2/3 = 4/9.")
         werte = {"rr": r"\frac{4}{9}", "rb": r"\frac{2}{9}", "br": r"\frac{2}{9}", "bb": r"\frac{1}{9}"}
-        lab = VGroup(*[MathTex(werte[k], font_size=40).next_to(p, RIGHT, 0.2) for k, p in E.items()])
+        lab = VGroup(*[MathTex(werte[k], font_size=36).next_to(p, RIGHT, 0.2) for k, p in E.items()])
         self.play(Write(lab[0]))
         self.play(*[Write(l) for l in lab[1:]])
-        f1 = MathTex(r"P(rr) = \frac{2}{3}\cdot\frac{2}{3} = \frac{4}{9}", font_size=40, color=ROT).move_to(V(X, 1.2))
+        f1 = MathTex(r"P(rr) = \frac{2}{3}\cdot\frac{2}{3} = \frac{4}{9}", font_size=36, color=ROT).move_to(V(X, 1.3))
         self.play(Write(f1))
         self.pause(2.0)
 
         # 5
         self.schritt("Gleiche Farbe heisst: rot-rot oder blau-blau. Pfade addieren: 4/9 + 1/9 = 5/9.")
-        f2 = MathTex(r"P(\text{gleich}) = \frac{4}{9} + \frac{1}{9} = \frac{5}{9}", font_size=40, color=GRUEN).move_to(V(X, 0.3))
+        f2 = MathTex(r"P(\text{gleich}) = \frac{4}{9} + \frac{1}{9} = \frac{5}{9}", font_size=36, color=GRUEN).move_to(V(X, 0.3))
         self.play(Write(f2))
         self.pause(2.0)
 
         # 6
         self.schritt("Gewinnt A bei gleicher Farbe und B sonst, ist das Spiel nicht fair: 5/9 gegen 4/9.")
-        f3 = Text("5/9 ≠ 4/9 → nicht fair", font_size=28, color=VIOLETT).move_to(V(X, -0.6))
+        f3 = Text("5/9 ≠ 4/9 → nicht fair", font_size=28, color=VIOLETT).move_to(V(X, -0.55))
         self.play(FadeIn(f3))
         self.pause(2.0)
 

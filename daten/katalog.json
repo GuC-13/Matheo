@@ -2509,8 +2509,11 @@
    "lernziele": [
     "M2K1-1b-5"
    ],
-   "kernidee": "Dividieren fragt: Wie oft passt der Teiler hinein? In jedes Ganze passen 4 Viertel, darum ist «durch 1/4» dasselbe wie «mal 4». Allgemein multipliziert man mit dem Kehrwert.",
-   "merksatz": "Durch einen Bruch dividieren heisst mit seinem Kehrwert multiplizieren.",
+   "kernidee": "Dividieren fragt: Wie oft passt der Teiler hinein? In jedes Ganze passen 4 Viertel, darum ist «durch 1/4» dasselbe wie «mal 4». Allgemein multipliziert man mit der Kehrzahl.",
+   "merksatz": "Durch einen Bruch dividieren heisst mit seiner Kehrzahl multiplizieren.",
+   "uebungen": [
+    "m2-1b-div"
+   ],
    "dauer": 35.2,
    "schritte": [
     {
@@ -2527,7 +2530,7 @@
     },
     {
      "t": 16.3,
-     "text": "Durch 1/4 teilen ist dasselbe wie mal 4 rechnen – mit dem Kehrwert von 1/4."
+     "text": "Durch 1/4 teilen ist dasselbe wie mal 4 rechnen – mit der Kehrzahl von 1/4."
     },
     {
      "t": 20.7,
@@ -2535,26 +2538,27 @@
     },
     {
      "t": 28.5,
-     "text": "Allgemein: Durch einen Bruch dividieren heisst mit dem Kehrwert multiplizieren."
+     "text": "Allgemein: Durch einen Bruch dividieren heisst mit der Kehrzahl multiplizieren."
     }
    ],
    "datei": "clips/brueche-dividieren.mp4",
    "poster": "clips/brueche-dividieren.jpg",
    "quelle": "werkstatt/szenen/brueche_dividieren.py",
-   "stand": "2026-11-14",
-   "rev": 1794664350,
-   "uebungen": [
-    "m2-1b-div"
-   ]
+   "stand": "2026-12-24",
+   "rev": 1798125022
   },
   {
    "id": "potenz-negative-hochzahl",
-   "titel": "Negative Hochzahlen – das Muster geht weiter",
+   "titel": "Negative Exponenten – das Muster geht weiter",
    "lernziele": [
     "M3K3-3a-5"
    ],
-   "kernidee": "Wird die Hochzahl um 1 kleiner, wird der Wert durch die Basis geteilt. Setzt man dieses Muster fort, folgen 10⁰ = 1 und 10⁻¹ = 1/10: Die negative Hochzahl bedeutet «eins durch».",
+   "kernidee": "Wird der Exponent um 1 kleiner, wird der Wert durch die Basis geteilt. Setzt man dieses Muster fort, folgen 10⁰ = 1 und 10⁻¹ = 1/10: Der negative Exponent bedeutet «eins durch».",
    "merksatz": "a⁻ⁿ = 1 / aⁿ und a⁰ = 1.",
+   "uebungen": [
+    "m3-3a-negexp",
+    "m3-3a-negexp-mc"
+   ],
    "dauer": 36.5,
    "schritte": [
     {
@@ -2563,19 +2567,19 @@
     },
     {
      "t": 6.2,
-     "text": "Von Zeile zu Zeile wird die Hochzahl um 1 kleiner – und der Wert durch 10 geteilt."
+     "text": "Von Zeile zu Zeile wird der Exponent um 1 kleiner – und der Wert durch 10 geteilt."
     },
     {
      "t": 11.6,
-     "text": "Das Muster geht weiter: Hochzahl 0, und 10 : 10 = 1. Also ist 10⁰ = 1."
+     "text": "Das Muster geht weiter: Exponent 0, und 10 : 10 = 1. Also ist 10⁰ = 1."
     },
     {
      "t": 17.0,
-     "text": "Noch ein Schritt: Hochzahl −1, und 1 : 10 = 1/10. Also ist 10⁻¹ = 1/10."
+     "text": "Noch ein Schritt: Exponent −1, und 1 : 10 = 1/10. Also ist 10⁻¹ = 1/10."
     },
     {
      "t": 22.4,
-     "text": "Und 10⁻² = 1/100 = 1/10². Die negative Hochzahl schickt die Potenz in den Nenner."
+     "text": "Und 10⁻² = 1/100 = 1/10². Der negative Exponent schickt die Potenz in den Nenner."
     },
     {
      "t": 29.8,
@@ -2585,12 +2589,8 @@
    "datei": "clips/potenz-negative-hochzahl.mp4",
    "poster": "clips/potenz-negative-hochzahl.jpg",
    "quelle": "werkstatt/szenen/potenz_negative_hochzahl.py",
-   "stand": "2026-11-14",
-   "rev": 1794664377,
-   "uebungen": [
-    "m3-3a-negexp",
-    "m3-3a-negexp-mc"
-   ]
+   "stand": "2026-12-24",
+   "rev": 1798125095
   },
   {
    "id": "spiegeln-an-der-achse",
@@ -2637,8 +2637,8 @@
    "datei": "clips/spiegeln-an-der-achse.mp4",
    "poster": "clips/spiegeln-an-der-achse.jpg",
    "quelle": "werkstatt/szenen/spiegeln_achse.py",
-   "stand": "2026-11-22",
-   "rev": 1795359426
+   "stand": "2026-12-24",
+   "rev": 1798125119
   },
   {
    "id": "zahlengerade-minus",
@@ -2647,8 +2647,8 @@
     "M1K6-6a-1",
     "M1K6-6a-2"
    ],
-   "kernidee": "Die Zahlengerade geht links von 0 weiter mit den Minuszahlen. Plus heisst «nach rechts gehen», minus heisst «nach links gehen» – so kommt man auch unter 0.",
-   "merksatz": "Plus: nach rechts gehen. Minus: nach links gehen. Links von 0 liegen die Minuszahlen.",
+   "kernidee": "Die Zahlengerade geht links von 0 weiter mit den negativen Zahlen. Plus heisst «nach rechts gehen», minus heisst «nach links gehen» – so kommt man auch unter 0.",
+   "merksatz": "Plus: nach rechts gehen. Minus: nach links gehen. Links von 0 liegen die negativen Zahlen.",
    "uebungen": [
     "6c-addsub",
     "6a-kontext",
@@ -2658,7 +2658,7 @@
    "schritte": [
     {
      "t": 0.6,
-     "text": "Die Zahlengerade geht nach links weiter. Unter 0 kommen die Minuszahlen."
+     "text": "Die Zahlengerade geht nach links weiter. Unter 0 kommen die negativen Zahlen."
     },
     {
      "t": 7.3,
@@ -2688,8 +2688,8 @@
    "datei": "clips/zahlengerade-minus.mp4",
    "poster": "clips/zahlengerade-minus.jpg",
    "quelle": "werkstatt/szenen/zahlengerade_minus.py",
-   "stand": "2026-11-22",
-   "rev": 1795359442
+   "stand": "2026-12-24",
+   "rev": 1798125207
   },
   {
    "id": "quader-volumen-wuerfel",
@@ -2844,7 +2844,7 @@
     "m2-5a-rabattpct",
     "m2-5a-brutto"
    ],
-   "dauer": 32.0,
+   "dauer": 33.0,
    "schritte": [
     {
      "t": 0.6,
@@ -2855,27 +2855,27 @@
      "text": "Es gibt 25 % Rabatt. 25 % ist ein Viertel. Wir teilen den Balken in 4 Teile."
     },
     {
-     "t": 9.6,
+     "t": 10.6,
      "text": "Schritt 1: Rabatt in Franken. Ein Viertel von 80 Fr. ist 80 : 4 = 20 Fr."
     },
     {
-     "t": 15.5,
+     "t": 16.5,
      "text": "Schritt 2: Den Rabatt vom Preis abziehen: 80 − 20 = 60 Fr."
     },
     {
-     "t": 20.4,
+     "t": 21.4,
      "text": "Du bezahlst noch 60 Fr. Das ist der Nettopreis – 3 von 4 Teilen, also 75 %."
     },
     {
-     "t": 25.3,
+     "t": 26.3,
      "text": "Merke: Zuerst den Rabatt in Franken ausrechnen, dann abziehen."
     }
    ],
    "datei": "clips/rabatt-nettopreis.mp4",
    "poster": "clips/rabatt-nettopreis.jpg",
    "quelle": "werkstatt/szenen/rabatt.py",
-   "stand": "2026-11-22",
-   "rev": 1795359584
+   "stand": "2026-12-24",
+   "rev": 1798125301
   },
   {
    "id": "kreisumfang-abrollen",
@@ -3130,7 +3130,7 @@
     "m3-2a-1",
     "m3-2a-faktor"
    ],
-   "dauer": 31.8,
+   "dauer": 32.8,
    "schritte": [
     {
      "t": 0.6,
@@ -3160,8 +3160,8 @@
    "datei": "clips/aehnlichkeit-faktor.mp4",
    "poster": "clips/aehnlichkeit-faktor.jpg",
    "quelle": "werkstatt/szenen/aehnlichkeit.py",
-   "stand": "2026-11-22",
-   "rev": 1795360161
+   "stand": "2026-12-24",
+   "rev": 1798124988
   },
   {
    "id": "jahreszins-berechnen",
@@ -3308,7 +3308,7 @@
     "M3K7-7a-6"
    ],
    "kernidee": "Ungleichungen löst man wie Gleichungen. Nur wenn man mit einer negativen Zahl malnimmt oder teilt, dreht sich das Zeichen – weil sich auf der Zahlengeraden die Reihenfolge umkehrt.",
-   "merksatz": "Mal oder durch eine Minuszahl: < wird zu >, und > wird zu <.",
+   "merksatz": "Mal oder durch eine negative Zahl: < wird zu >, und > wird zu <.",
    "uebungen": [
     "m3-7a-ungl",
     "m3-7a-ganzzahl"
@@ -3329,7 +3329,7 @@
     },
     {
      "t": 16.5,
-     "text": "Achtung! Rechnest du mal oder durch eine Minuszahl, dreht sich das Zeichen."
+     "text": "Achtung! Rechnest du mal oder durch eine negative Zahl, dreht sich das Zeichen."
     },
     {
      "t": 19.9,
@@ -3343,8 +3343,8 @@
    "datei": "clips/ungleichung-zeichen-drehen.mp4",
    "poster": "clips/ungleichung-zeichen-drehen.jpg",
    "quelle": "werkstatt/szenen/ungleichung.py",
-   "stand": "2026-11-22",
-   "rev": 1795360213
+   "stand": "2026-12-24",
+   "rev": 1798125178
   },
   {
    "id": "anordnungen-baum",
@@ -4012,7 +4012,7 @@
     },
     {
      "t": 19.1,
-     "text": "Ablesen: 2.5 kg? Hinauf bis zur Geraden, dann nach links: 7.5 Fr."
+     "text": "Ablesen: 2.5 kg? Hinauf bis zur Geraden, dann nach links: 7.50 Fr."
     },
     {
      "t": 25.0,
@@ -4022,8 +4022,8 @@
    "datei": "clips/proportional-graph.mp4",
    "poster": "clips/proportional-graph.jpg",
    "quelle": "werkstatt/szenen/proportional_graph.py",
-   "stand": "2026-11-22",
-   "rev": 1795361478
+   "stand": "2026-12-24",
+   "rev": 1798125097
   },
   {
    "id": "marchzins-tage",
@@ -4828,8 +4828,8 @@
    "datei": "clips/umkreis-dreieck.mp4",
    "poster": "clips/umkreis-dreieck.jpg",
    "quelle": "werkstatt/szenen/umkreis.py",
-   "stand": "2026-11-22",
-   "rev": 1795362041
+   "stand": "2026-12-24",
+   "rev": 1798125158
   },
   {
    "id": "zylinder-mantel-oberflaeche",
@@ -5098,8 +5098,8 @@
    "datei": "clips/achsensymmetrie.mp4",
    "poster": "clips/achsensymmetrie.jpg",
    "quelle": "werkstatt/szenen/achsensymmetrie.py",
-   "stand": "2026-11-22",
-   "rev": 1795362509
+   "stand": "2026-12-24",
+   "rev": 1798124980
   },
   {
    "id": "drehsymmetrie",
@@ -5144,8 +5144,8 @@
    "datei": "clips/drehsymmetrie.mp4",
    "poster": "clips/drehsymmetrie.jpg",
    "quelle": "werkstatt/szenen/drehsymmetrie.py",
-   "stand": "2026-11-22",
-   "rev": 1795362519
+   "stand": "2026-12-24",
+   "rev": 1798125016
   },
   {
    "id": "winkelhalbierende-zwei-geraden",
@@ -5188,8 +5188,8 @@
    "datei": "clips/winkelhalbierende-zwei-geraden.mp4",
    "poster": "clips/winkelhalbierende-zwei-geraden.jpg",
    "quelle": "werkstatt/szenen/winkelhalbierende_geraden.py",
-   "stand": "2026-11-22",
-   "rev": 1795362526
+   "stand": "2026-12-24",
+   "rev": 1798125189
   },
   {
    "id": "mittelparallele",
@@ -5232,8 +5232,8 @@
    "datei": "clips/mittelparallele.mp4",
    "poster": "clips/mittelparallele.jpg",
    "quelle": "werkstatt/szenen/mittelparallele.py",
-   "stand": "2026-11-22",
-   "rev": 1795362536
+   "stand": "2026-12-24",
+   "rev": 1798125071
   },
   {
    "id": "spiegelachse-finden",
@@ -5273,8 +5273,8 @@
    "datei": "clips/spiegelachse-finden.mp4",
    "poster": "clips/spiegelachse-finden.jpg",
    "quelle": "werkstatt/szenen/spiegelachse_finden.py",
-   "stand": "2026-11-22",
-   "rev": 1795362544
+   "stand": "2026-12-24",
+   "rev": 1798125117
   },
   {
    "id": "spiegelzentrum-finden",
@@ -5318,8 +5318,8 @@
    "datei": "clips/spiegelzentrum-finden.mp4",
    "poster": "clips/spiegelzentrum-finden.jpg",
    "quelle": "werkstatt/szenen/spiegelzentrum_finden.py",
-   "stand": "2026-11-22",
-   "rev": 1795362554
+   "stand": "2026-12-24",
+   "rev": 1798125293
   },
   {
    "id": "grosse-zahlen-stellenwert",
@@ -5364,16 +5364,16 @@
    "poster": "clips/grosse-zahlen-stellenwert.jpg",
    "quelle": "werkstatt/szenen/stellenwert.py",
    "stand": "2026-12-24",
-   "rev": 1798124423
+   "rev": 1798125128
   },
   {
    "id": "wuerfelnetz",
-   "titel": "Ist das ein Würfelnetz? – drei einfache Tests",
+   "titel": "Ist das ein Würfelnetz? – so prüfst du es",
    "lernziele": [
     "M1K4-4a-2"
    ],
-   "kernidee": "Ein Würfelnetz besteht aus 6 Quadraten. Es darf keinen 2×2-Block und keine Reihe mit mehr als 4 Quadraten haben. Gegenüberliegende Flächen berühren sich im Netz nie.",
-   "merksatz": "6 Quadrate, kein 2×2-Block, höchstens 4 in einer Reihe.",
+   "kernidee": "Ein Würfelnetz besteht aus 6 Quadraten. Es darf keinen 2×2-Block und keine Reihe mit mehr als 4 Quadraten haben, und beim Falten darf keine Fläche doppelt sein. Gegenüberliegende Flächen berühren sich im Netz nie.",
+   "merksatz": "6 Quadrate, kein 2×2-Block, höchstens 4 in einer Reihe, beim Falten keine Fläche doppelt.",
    "uebungen": [
     "4a-faces",
     "4a-klassify"
@@ -5402,14 +5402,14 @@
     },
     {
      "t": 24.37,
-     "text": "Merke: 6 Quadrate, kein 2×2-Block und höchstens 4 Quadrate in einer Reihe."
+     "text": "Merke: 6 Quadrate, kein 2×2-Block, höchstens 4 in einer Reihe, keine Fläche doppelt."
     }
    ],
    "datei": "clips/wuerfelnetz.mp4",
    "poster": "clips/wuerfelnetz.jpg",
    "quelle": "werkstatt/szenen/wuerfelnetz.py",
-   "stand": "2026-11-22",
-   "rev": 1795362648
+   "stand": "2026-12-24",
+   "rev": 1798125192
   },
   {
    "id": "prisma-pyramide-erkennen",
@@ -5442,7 +5442,7 @@
     },
     {
      "t": 15.8,
-     "text": "Schritt 3: Den Namen gibt die Grundfläche: Dreiecksprisma und Vierecks-Pyramide."
+     "text": "Schritt 3: Namen nach der Grundfläche: dreiseitiges Prisma, quadratische Pyramide."
     },
     {
      "t": 21.2,
@@ -5452,8 +5452,8 @@
    "datei": "clips/prisma-pyramide-erkennen.mp4",
    "poster": "clips/prisma-pyramide-erkennen.jpg",
    "quelle": "werkstatt/szenen/prisma_pyramide.py",
-   "stand": "2026-11-22",
-   "rev": 1795362655
+   "stand": "2026-12-24",
+   "rev": 1798125286
   },
   {
    "id": "bauplan-wuerfelkoerper",
@@ -5494,8 +5494,8 @@
    "datei": "clips/bauplan-wuerfelkoerper.mp4",
    "poster": "clips/bauplan-wuerfelkoerper.jpg",
    "quelle": "werkstatt/szenen/bauplan.py",
-   "stand": "2026-11-22",
-   "rev": 1795362660
+   "stand": "2026-12-24",
+   "rev": 1798124989
   },
   {
    "id": "koordinaten-ablesen",
@@ -5526,7 +5526,7 @@
     },
     {
      "t": 11.8,
-     "text": "Schritt 2: Negative Zahlen gehen nach links oder nach unten. Q(−3 | −2):"
+     "text": "Schritt 2: Minus heisst nach links oder nach unten. Hier liegt Q(−3 | −2)."
     },
     {
      "t": 17.2,
@@ -5540,8 +5540,8 @@
    "datei": "clips/koordinaten-ablesen.mp4",
    "poster": "clips/koordinaten-ablesen.jpg",
    "quelle": "werkstatt/szenen/koordinaten.py",
-   "stand": "2026-11-22",
-   "rev": 1795362767
+   "stand": "2026-12-24",
+   "rev": 1798125057
   },
   {
    "id": "massstab-karte",
@@ -5591,8 +5591,8 @@
    "datei": "clips/massstab-karte.mp4",
    "poster": "clips/massstab-karte.jpg",
    "quelle": "werkstatt/szenen/massstab_karte.py",
-   "stand": "2026-11-22",
-   "rev": 1795362776
+   "stand": "2026-12-24",
+   "rev": 1798125301
   },
   {
    "id": "vorzeichenregel",
@@ -5632,17 +5632,17 @@
    "datei": "clips/vorzeichenregel.mp4",
    "poster": "clips/vorzeichenregel.jpg",
    "quelle": "werkstatt/szenen/vorzeichenregel.py",
-   "stand": "2026-11-22",
-   "rev": 1795362790
+   "stand": "2026-12-24",
+   "rev": 1798125180
   },
   {
    "id": "potenz-negative-basis",
-   "titel": "Potenzen mit negativer Basis – gerade oder ungerade Hochzahl?",
+   "titel": "Potenzen mit negativer Basis – gerader oder ungerader Exponent?",
    "lernziele": [
     "M1K6-6c-2"
    ],
-   "kernidee": "(−2)⁴ heisst (−2)·(−2)·(−2)·(−2). Je zwei Minus geben ein Plus. Bei gerader Hochzahl ist das Ergebnis positiv, bei ungerader negativ. Achtung: −2² ohne Klammer ist −4.",
-   "merksatz": "Gerade Hochzahl → plus. Ungerade Hochzahl → minus. Klammer beachten!",
+   "kernidee": "(−2)⁴ heisst (−2)·(−2)·(−2)·(−2). Je zwei Minus geben ein Plus. Bei geradem Exponenten ist das Ergebnis positiv, bei ungeradem negativ. Achtung: −2² ohne Klammer ist −4.",
+   "merksatz": "Gerader Exponent → plus. Ungerader Exponent → minus. Klammer beachten!",
    "uebungen": [
     "6c-potenz"
    ],
@@ -5650,7 +5650,7 @@
    "schritte": [
     {
      "t": 0.6,
-     "text": "Die Hochzahl sagt, wie oft wir die Basis mit sich selbst malnehmen."
+     "text": "Der Exponent 4 sagt: Die Basis kommt 4-mal als Faktor vor."
     },
     {
      "t": 5.0,
@@ -5666,14 +5666,14 @@
     },
     {
      "t": 21.2,
-     "text": "Merke: Gerade Hochzahl ergibt plus, ungerade ergibt minus. Klammer beachten!"
+     "text": "Merke: Gerader Exponent ergibt plus, ungerader ergibt minus. Klammer beachten!"
     }
    ],
    "datei": "clips/potenz-negative-basis.mp4",
    "poster": "clips/potenz-negative-basis.jpg",
    "quelle": "werkstatt/szenen/potenz_negativ.py",
-   "stand": "2026-11-22",
-   "rev": 1795362800
+   "stand": "2026-12-24",
+   "rev": 1798125077
   },
   {
    "id": "celsius-fahrenheit",
@@ -5717,7 +5717,7 @@
    "poster": "clips/celsius-fahrenheit.jpg",
    "quelle": "werkstatt/szenen/fahrenheit.py",
    "stand": "2026-12-24",
-   "rev": 1798124386
+   "rev": 1798125031
   },
   {
    "id": "rechteck-umfang-flaeche",
@@ -5759,8 +5759,8 @@
    "datei": "clips/rechteck-umfang-flaeche.mp4",
    "poster": "clips/rechteck-umfang-flaeche.jpg",
    "quelle": "werkstatt/szenen/rechteck.py",
-   "stand": "2026-11-22",
-   "rev": 1795362868
+   "stand": "2026-12-24",
+   "rev": 1798125103
   },
   {
    "id": "parallelogramm-konstruieren",
@@ -5805,7 +5805,7 @@
    "poster": "clips/parallelogramm-konstruieren.jpg",
    "quelle": "werkstatt/szenen/parallelogramm_konstruieren.py",
    "stand": "2026-12-24",
-   "rev": 1798124422
+   "rev": 1798125077
   },
   {
    "id": "dreieckstypen",
@@ -5848,8 +5848,8 @@
    "datei": "clips/dreieckstypen.mp4",
    "poster": "clips/dreieckstypen.jpg",
    "quelle": "werkstatt/szenen/dreieckstypen.py",
-   "stand": "2026-11-22",
-   "rev": 1795362884
+   "stand": "2026-12-24",
+   "rev": 1798125021
   },
   {
    "id": "hoehen-dreieck",
@@ -5892,8 +5892,8 @@
    "datei": "clips/hoehen-dreieck.mp4",
    "poster": "clips/hoehen-dreieck.jpg",
    "quelle": "werkstatt/szenen/hoehen_dreieck.py",
-   "stand": "2026-11-22",
-   "rev": 1795362892
+   "stand": "2026-12-24",
+   "rev": 1798125045
   },
   {
    "id": "schwerpunkt-dreieck",
@@ -5930,8 +5930,8 @@
    "datei": "clips/schwerpunkt-dreieck.mp4",
    "poster": "clips/schwerpunkt-dreieck.jpg",
    "quelle": "werkstatt/szenen/schwerpunkt.py",
-   "stand": "2026-11-22",
-   "rev": 1795362901
+   "stand": "2026-12-24",
+   "rev": 1798125106
   },
   {
    "id": "text-zu-term",
@@ -5971,8 +5971,8 @@
    "datei": "clips/text-zu-term.mp4",
    "poster": "clips/text-zu-term.jpg",
    "quelle": "werkstatt/szenen/text_zu_term.py",
-   "stand": "2026-11-22",
-   "rev": 1795362984
+   "stand": "2026-12-24",
+   "rev": 1798125288
   },
   {
    "id": "umfang-flaeche-variablen",
@@ -6016,8 +6016,8 @@
    "datei": "clips/umfang-flaeche-variablen.mp4",
    "poster": "clips/umfang-flaeche-variablen.jpg",
    "quelle": "werkstatt/szenen/umfang_variablen.py",
-   "stand": "2026-11-22",
-   "rev": 1795362993
+   "stand": "2026-12-24",
+   "rev": 1798125150
   },
   {
    "id": "textgleichung",
@@ -6034,7 +6034,7 @@
     "8b-1",
     "m3-7b-text"
    ],
-   "dauer": 24.9,
+   "dauer": 26.9,
    "schritte": [
     {
      "t": 0.6,
@@ -6049,19 +6049,19 @@
      "text": "Schritt 2: Lösen. Zuerst auf beiden Seiten minus 7, dann durch 3."
     },
     {
-     "t": 15.3,
+     "t": 17.3,
      "text": "Schritt 3: Probe im Text: 6 mal 3 ist 18, plus 7 ist 25. Stimmt!"
     },
     {
-     "t": 19.2,
+     "t": 21.2,
      "text": "Merke: Das Gesuchte heisst x. Text übersetzen, Gleichung lösen, Probe machen."
     }
    ],
    "datei": "clips/textgleichung.mp4",
    "poster": "clips/textgleichung.jpg",
    "quelle": "werkstatt/szenen/textgleichung.py",
-   "stand": "2026-11-22",
-   "rev": 1795363002
+   "stand": "2026-12-24",
+   "rev": 1798125144
   },
   {
    "id": "raummass-hohlmass",
@@ -6196,8 +6196,8 @@
    "datei": "clips/bruchteile-figur.mp4",
    "poster": "clips/bruchteile-figur.jpg",
    "quelle": "werkstatt/szenen/bruchteile.py",
-   "stand": "2026-11-22",
-   "rev": 1795363135
+   "stand": "2026-12-24",
+   "rev": 1798125001
   },
   {
    "id": "brueche-ordnen",
@@ -6237,8 +6237,8 @@
    "datei": "clips/brueche-ordnen.mp4",
    "poster": "clips/brueche-ordnen.jpg",
    "quelle": "werkstatt/szenen/brueche_ordnen.py",
-   "stand": "2026-11-22",
-   "rev": 1795363145
+   "stand": "2026-12-24",
+   "rev": 1798125010
   },
   {
    "id": "bruch-in-dezimalzahl",
@@ -6279,7 +6279,7 @@
    "poster": "clips/bruch-in-dezimalzahl.jpg",
    "quelle": "werkstatt/szenen/bruch_dezimal.py",
    "stand": "2026-12-24",
-   "rev": 1798124376
+   "rev": 1798124998
   },
   {
    "id": "terme-mit-bruechen",
@@ -6320,8 +6320,8 @@
    "datei": "clips/terme-mit-bruechen.mp4",
    "poster": "clips/terme-mit-bruechen.jpg",
    "quelle": "werkstatt/szenen/terme_brueche.py",
-   "stand": "2026-11-22",
-   "rev": 1795363165
+   "stand": "2026-12-24",
+   "rev": 1798125136
   },
   {
    "id": "anteil-vom-ganzen",
@@ -6361,8 +6361,8 @@
    "datei": "clips/anteil-vom-ganzen.mp4",
    "poster": "clips/anteil-vom-ganzen.jpg",
    "quelle": "werkstatt/szenen/anteil_vom_ganzen.py",
-   "stand": "2026-11-22",
-   "rev": 1795363170
+   "stand": "2026-12-24",
+   "rev": 1798125297
   },
   {
    "id": "gleichung-mit-bruechen",
@@ -6385,7 +6385,7 @@
     },
     {
      "t": 4.0,
-     "text": "Schritt 1: Der Hauptnenner von 2 und 3 ist 6. Beide Seiten mal 6 nehmen."
+     "text": "Schritt 1: Der gemeinsame Nenner von 2 und 3 ist 6. Beide Seiten mal 6 nehmen."
     },
     {
      "t": 7.9,
@@ -6397,18 +6397,18 @@
     },
     {
      "t": 14.2,
-     "text": "Probe: 12 halbe sind 6, 12 drittel sind 4. Zusammen 10. Stimmt!"
+     "text": "Probe: Die Hälfte von 12 ist 6, ein Drittel ist 4. Zusammen 10. Stimmt!"
     },
     {
      "t": 17.6,
-     "text": "Merke: Beide Seiten mit dem Hauptnenner malnehmen. Dann sind die Brüche weg."
+     "text": "Merke: Beide Seiten mit dem gemeinsamen Nenner malnehmen. Dann sind die Brüche weg."
     }
    ],
    "datei": "clips/gleichung-mit-bruechen.mp4",
    "poster": "clips/gleichung-mit-bruechen.jpg",
    "quelle": "werkstatt/szenen/bruchgleichung.py",
-   "stand": "2026-11-22",
-   "rev": 1795363178
+   "stand": "2026-12-24",
+   "rev": 1798124995
   },
   {
    "id": "wurzeln-abschaetzen",
@@ -6423,7 +6423,7 @@
     "m2-1c-root",
     "m2-1b-wurzel"
    ],
-   "dauer": 25.6,
+   "dauer": 26.6,
    "schritte": [
     {
      "t": 0.6,
@@ -6450,7 +6450,7 @@
    "poster": "clips/wurzeln-abschaetzen.jpg",
    "quelle": "werkstatt/szenen/wurzel_abschaetzen.py",
    "stand": "2026-12-24",
-   "rev": 1798124443
+   "rev": 1798125199
   },
   {
    "id": "wertetabelle-graph",
@@ -6491,8 +6491,8 @@
    "datei": "clips/wertetabelle-graph.mp4",
    "poster": "clips/wertetabelle-graph.jpg",
    "quelle": "werkstatt/szenen/tabelle_graph.py",
-   "stand": "2026-11-22",
-   "rev": 1795363254
+   "stand": "2026-12-24",
+   "rev": 1798125136
   },
   {
    "id": "weg-zeit-graph",
@@ -6516,7 +6516,7 @@
     },
     {
      "t": 3.5,
-     "text": "Schritt 1: Der Graph steigt. In 20 Minuten fährt man 4 km weit weg."
+     "text": "Schritt 1: Der Graph steigt. In 20 Minuten fährt man 3 km weit weg."
     },
     {
      "t": 7.4,
@@ -6524,7 +6524,7 @@
     },
     {
      "t": 11.3,
-     "text": "Dann geht es weiter – noch steiler. Steil heisst: schneller unterwegs."
+     "text": "Dann 3 km in nur 10 Minuten: Der Graph ist steiler. Steil heisst schneller."
     },
     {
      "t": 15.2,
@@ -6538,8 +6538,8 @@
    "datei": "clips/weg-zeit-graph.mp4",
    "poster": "clips/weg-zeit-graph.jpg",
    "quelle": "werkstatt/szenen/weg_zeit.py",
-   "stand": "2026-11-22",
-   "rev": 1795363265
+   "stand": "2026-12-24",
+   "rev": 1798125185
   },
   {
    "id": "verhaeltnisgleichung",
@@ -6584,8 +6584,8 @@
    "datei": "clips/verhaeltnisgleichung.mp4",
    "poster": "clips/verhaeltnisgleichung.jpg",
    "quelle": "werkstatt/szenen/verhaeltnisgleichung.py",
-   "stand": "2026-11-22",
-   "rev": 1795363273
+   "stand": "2026-12-24",
+   "rev": 1798125160
   },
   {
    "id": "fuellgraph",
@@ -6596,6 +6596,7 @@
    "kernidee": "Fliesst gleichmässig Wasser in ein Gefäss, steigt der Pegel in schmalen Teilen schnell (steiler Graph) und in breiten Teilen langsam (flacher Graph). Ein gerades Gefäss gibt eine Gerade.",
    "merksatz": "Schmal → steil. Breit → flach. Gerades Gefäss → gerade Linie.",
    "uebungen": [
+    "m2-3a-fuell",
     "m2-3a-typ",
     "m2-3a-1"
    ],
@@ -6625,8 +6626,8 @@
    "datei": "clips/fuellgraph.mp4",
    "poster": "clips/fuellgraph.jpg",
    "quelle": "werkstatt/szenen/fuellgraph.py",
-   "stand": "2026-11-22",
-   "rev": 1795363278
+   "stand": "2026-12-24",
+   "rev": 1798125031
   },
   {
    "id": "produktgleichung",
@@ -6670,8 +6671,8 @@
    "datei": "clips/produktgleichung.mp4",
    "poster": "clips/produktgleichung.jpg",
    "quelle": "werkstatt/szenen/produktgleichung.py",
-   "stand": "2026-11-22",
-   "rev": 1795363286
+   "stand": "2026-12-24",
+   "rev": 1798125090
   },
   {
    "id": "uhrwinkel",
@@ -6710,8 +6711,8 @@
    "datei": "clips/uhrwinkel.mp4",
    "poster": "clips/uhrwinkel.jpg",
    "quelle": "werkstatt/szenen/uhrwinkel.py",
-   "stand": "2026-11-22",
-   "rev": 1795363293
+   "stand": "2026-12-24",
+   "rev": 1798125147
   },
   {
    "id": "prisma-netz",
@@ -6751,8 +6752,8 @@
    "datei": "clips/prisma-netz.mp4",
    "poster": "clips/prisma-netz.jpg",
    "quelle": "werkstatt/szenen/prisma_netz.py",
-   "stand": "2026-11-22",
-   "rev": 1795363376
+   "stand": "2026-12-24",
+   "rev": 1798125081
   },
   {
    "id": "pyramide-netz",
@@ -6792,8 +6793,8 @@
    "datei": "clips/pyramide-netz.mp4",
    "poster": "clips/pyramide-netz.jpg",
    "quelle": "werkstatt/szenen/pyramide_netz.py",
-   "stand": "2026-11-22",
-   "rev": 1795363381
+   "stand": "2026-12-24",
+   "rev": 1798125090
   },
   {
    "id": "mehrfachrabatt",
@@ -6834,7 +6835,7 @@
    "poster": "clips/mehrfachrabatt.jpg",
    "quelle": "werkstatt/szenen/mehrfachrabatt.py",
    "stand": "2026-12-24",
-   "rev": 1798124390
+   "rev": 1798125054
   },
   {
    "id": "mehrwertsteuer",
@@ -6876,7 +6877,7 @@
    "poster": "clips/mehrwertsteuer.jpg",
    "quelle": "werkstatt/szenen/mwst.py",
    "stand": "2026-12-24",
-   "rev": 1798124413
+   "rev": 1798125070
   },
   {
    "id": "wechselkurs",
@@ -6922,7 +6923,7 @@
    "poster": "clips/wechselkurs.jpg",
    "quelle": "werkstatt/szenen/wechselkurs.py",
    "stand": "2026-12-24",
-   "rev": 1798124437
+   "rev": 1798125175
   },
   {
    "id": "budget-prozent",
@@ -7004,8 +7005,8 @@
    "datei": "clips/sehne-tangente-pythagoras.mp4",
    "poster": "clips/sehne-tangente-pythagoras.jpg",
    "quelle": "werkstatt/szenen/sehne_pythagoras.py",
-   "stand": "2026-11-22",
-   "rev": 1795363419
+   "stand": "2026-12-24",
+   "rev": 1798125293
   },
   {
    "id": "wahrscheinlichkeit-laplace",
@@ -7101,8 +7102,8 @@
    "datei": "clips/baumdiagramm.mp4",
    "poster": "clips/baumdiagramm.jpg",
    "quelle": "werkstatt/szenen/baumdiagramm.py",
-   "stand": "2026-11-22",
-   "rev": 1795363684
+   "stand": "2026-12-24",
+   "rev": 1798124994
   },
   {
    "id": "boxplot",
@@ -7196,8 +7197,8 @@
    "datei": "clips/zufall-simulieren.mp4",
    "poster": "clips/zufall-simulieren.jpg",
    "quelle": "werkstatt/szenen/simulation.py",
-   "stand": "2026-11-22",
-   "rev": 1795363701
+   "stand": "2026-12-24",
+   "rev": 1798125109
   },
   {
    "id": "ms-kmh",
@@ -7281,18 +7282,18 @@
    "datei": "clips/anhalteweg.mp4",
    "poster": "clips/anhalteweg.jpg",
    "quelle": "werkstatt/szenen/anhalteweg.py",
-   "stand": "2026-11-22",
-   "rev": 1795363717
+   "stand": "2026-12-24",
+   "rev": 1798124982
   },
   {
    "id": "steigung-prozent",
-   "titel": "Steigung in Prozent – das Steigungsdreieck",
+   "titel": "Steigungszahl in Prozent – das Steigungsdreieck",
    "lernziele": [
     "M2K9-9b-1",
     "M2K9-9b-2"
    ],
-   "kernidee": "Steigung = Höhenunterschied : waagrechte Strecke. Mal 100 gibt Prozent. 12 % heisst: auf 100 m waagrecht geht es 12 m hinauf. 100 % entspricht 45°; steilere Strecken haben über 100 %.",
-   "merksatz": "Steigung = Höhe : waagrechte Strecke · 100 %.",
+   "kernidee": "Steigungszahl = Höhenunterschied : horizontale Länge, meist in Prozent. 12 % heisst: auf 100 m horizontal geht es 12 m hinauf. 100 % entspricht 45°; steilere Strecken haben über 100 %.",
+   "merksatz": "Steigungszahl = Höhenunterschied : horizontale Länge.",
    "uebungen": [
     "m2-9b-1",
     "m2-9b-hoehe"
@@ -7305,11 +7306,11 @@
     },
     {
      "t": 3.5,
-     "text": "Schritt 1: Steigungsdreieck: 100 m waagrecht, dabei 12 m hinauf."
+     "text": "Schritt 1: Steigungsdreieck: 100 m horizontal (waagrecht), dabei 12 m hinauf."
     },
     {
      "t": 8.9,
-     "text": "Schritt 2: Höhe durch waagrechte Strecke, mal 100: 12 : 100 = 0.12 = 12 %."
+     "text": "Schritt 2: Höhenunterschied durch horizontale Länge: 12 : 100 = 0.12 = 12 %."
     },
     {
      "t": 13.3,
@@ -7317,23 +7318,23 @@
     },
     {
      "t": 16.7,
-     "text": "Merke: Steigung = Höhe durch waagrechte Strecke, mal 100 %."
+     "text": "Merke: Steigungszahl = Höhenunterschied durch horizontale Länge."
     }
    ],
    "datei": "clips/steigung-prozent.mp4",
    "poster": "clips/steigung-prozent.jpg",
    "quelle": "werkstatt/szenen/steigung.py",
    "stand": "2026-12-24",
-   "rev": 1798124414
+   "rev": 1798125120
   },
   {
    "id": "steigung-naeherung",
-   "titel": "Kleine Steigungen: Wegstrecke statt waagrechter Strecke",
+   "titel": "Kleine Steigungen: Wegstrecke statt horizontaler Länge",
    "lernziele": [
     "M2K9-9b-3"
    ],
-   "kernidee": "Bei kleinen Steigungen ist die schräge Wegstrecke fast gleich lang wie die waagrechte Strecke. Man darf darum näherungsweise mit der Wegstrecke rechnen. Mit Pythagoras sieht man: Der Fehler ist winzig.",
-   "merksatz": "Kleine Steigung: Wegstrecke ≈ waagrechte Strecke.",
+   "kernidee": "Bei kleinen Steigungen ist die schräge Wegstrecke fast gleich lang wie die horizontale Länge. Man darf darum näherungsweise mit der Wegstrecke rechnen. Mit Pythagoras sieht man: Der Fehler ist winzig.",
+   "merksatz": "Kleine Steigung: Wegstrecke ≈ horizontale Länge.",
    "uebungen": [
     "m2-9b-1",
     "m2-9b-hoehe"
@@ -7346,7 +7347,7 @@
     },
     {
      "t": 6.0,
-     "text": "Schritt 1: Bei kleiner Steigung: waagrecht ist fast gleich lang wie der Weg."
+     "text": "Schritt 1: Kleine Steigung: Die horizontale Länge ist fast gleich lang wie der Weg."
     },
     {
      "t": 9.9,
@@ -7354,7 +7355,7 @@
     },
     {
      "t": 12.8,
-     "text": "Schritt 3: Kontrolle mit Pythagoras: waagrecht 999.55 m – immer noch 3.0 %."
+     "text": "Schritt 3: Kontrolle mit Pythagoras: horizontal 999.55 m – immer noch 3.0 %."
     },
     {
      "t": 18.7,
@@ -7365,7 +7366,7 @@
    "poster": "clips/steigung-naeherung.jpg",
    "quelle": "werkstatt/szenen/steigung_naeherung.py",
    "stand": "2026-12-24",
-   "rev": 1798124425
+   "rev": 1798125288
   },
   {
    "id": "geradengleichung-sachverhalt",
@@ -7410,8 +7411,8 @@
    "datei": "clips/geradengleichung-sachverhalt.mp4",
    "poster": "clips/geradengleichung-sachverhalt.jpg",
    "quelle": "werkstatt/szenen/geradengleichung_sachverhalt.py",
-   "stand": "2026-11-22",
-   "rev": 1795363904
+   "stand": "2026-12-24",
+   "rev": 1798125043
   },
   {
    "id": "linear-exponentiell",
@@ -7452,8 +7453,8 @@
    "datei": "clips/linear-exponentiell.mp4",
    "poster": "clips/linear-exponentiell.jpg",
    "quelle": "werkstatt/szenen/linear_exponentiell.py",
-   "stand": "2026-11-22",
-   "rev": 1795363917
+   "stand": "2026-12-24",
+   "rev": 1798125057
   },
   {
    "id": "wachstumsfaktor",
@@ -7500,7 +7501,7 @@
    "poster": "clips/wachstumsfaktor.jpg",
    "quelle": "werkstatt/szenen/wachstumsfaktor.py",
    "stand": "2026-12-24",
-   "rev": 1798124430
+   "rev": 1798125174
   },
   {
    "id": "trendgerade",
@@ -7509,7 +7510,7 @@
     "M3K1-1b-4"
    ],
    "kernidee": "Liegen Messpunkte ungefähr auf einer Linie, legt man von Auge eine Trendgerade hindurch: etwa gleich viele Punkte darüber wie darunter. Die Gerade geht durch den Mittelpunkt (Durchschnitt aller x, Durchschnitt aller y). Mit ihr kann man Werte schätzen.",
-   "merksatz": "Trendgerade: durch den Mittelpunkt, gleich viele Punkte darüber und darunter.",
+   "merksatz": "Trendgerade: durch den Mittelpunkt, etwa gleich viele Punkte darüber und darunter.",
    "uebungen": [
     "m3-1a-1",
     "m3-1a-graph-m"
@@ -7526,7 +7527,7 @@
     },
     {
      "t": 10.3,
-     "text": "Schritt 2: Eine Gerade durch M legen – gleich viele Punkte darüber und darunter."
+     "text": "Schritt 2: Eine Gerade durch M legen – etwa gleich viele Punkte darüber und darunter."
     },
     {
      "t": 13.7,
@@ -7540,8 +7541,8 @@
    "datei": "clips/trendgerade.mp4",
    "poster": "clips/trendgerade.jpg",
    "quelle": "werkstatt/szenen/trendgerade.py",
-   "stand": "2026-11-22",
-   "rev": 1795363941
+   "stand": "2026-12-24",
+   "rev": 1798125149
   },
   {
    "id": "aehnlichkeit-flaechenfaktor",
@@ -7549,7 +7550,7 @@
    "lernziele": [
     "M3K2-2a-5"
    ],
-   "kernidee": "Wird eine Figur mit dem Faktor k vergrössert, wird ihre Fläche mit k² vergrössert, weil Länge und Breite beide mal k gehen. k = 2 gibt die vierfache Fläche, k = 3 die neunfache. Bei Körpern wird das Volumen mit k³ vergrössert.",
+   "kernidee": "Wird eine Figur mit dem Ähnlichkeitsfaktor k vergrössert, wird ihre Fläche mit k² vergrössert, weil Länge und Breite beide mal k gehen. k = 2 gibt die vierfache Fläche, k = 3 die neunfache. Bei Körpern wird das Volumen mit k³ vergrössert.",
    "merksatz": "Längen mal k → Fläche mal k², Volumen mal k³.",
    "uebungen": [
     "m3-2b-surf",
@@ -7564,7 +7565,7 @@
     },
     {
      "t": 3.5,
-     "text": "Schritt 1: Seiten mal 2. Das grosse Quadrat ist 2 mal 2 Felder gross."
+     "text": "Schritt 1: Ähnlichkeitsfaktor k = 2, Seiten mal 2. Das gibt 2 mal 2 Felder."
     },
     {
      "t": 9.5,
@@ -7586,19 +7587,19 @@
    "datei": "clips/aehnlichkeit-flaechenfaktor.mp4",
    "poster": "clips/aehnlichkeit-flaechenfaktor.jpg",
    "quelle": "werkstatt/szenen/flaechenfaktor.py",
-   "stand": "2026-11-22",
-   "rev": 1795363949
+   "stand": "2026-12-24",
+   "rev": 1798125035
   },
   {
    "id": "zentrische-streckung",
-   "titel": "Zentrische Streckung – vom Zentrum aus vergrössern",
+   "titel": "Streckung – vom Streckzentrum aus vergrössern",
    "lernziele": [
     "M3K2-2b-1",
     "M3K2-2b-2",
     "M3K2-2a-3"
    ],
-   "kernidee": "Bei der zentrischen Streckung zieht man von einem Zentrum Z Strahlen durch jeden Eckpunkt. Der Bildpunkt liegt k-mal so weit von Z entfernt. k > 1 vergrössert, 0 < k < 1 verkleinert. Bild und Original sind ähnlich, entsprechende Seiten sind parallel.",
-   "merksatz": "Bildpunkt: k-mal so weit vom Zentrum. Bild und Original sind ähnlich.",
+   "kernidee": "Bei der (zentrischen) Streckung zieht man vom Streckzentrum Z Strahlen durch jeden Eckpunkt. Der Bildpunkt liegt (k = Streckfaktor) k-mal so weit von Z entfernt. k > 1 vergrössert, 0 < k < 1 verkleinert. Bild und Original sind ähnlich, entsprechende Seiten sind parallel.",
+   "merksatz": "Bildpunkt: k-mal so weit vom Streckzentrum. Bild und Original sind ähnlich.",
    "uebungen": [
     "m3-2a-1",
     "m3-2a-faktor"
@@ -7607,7 +7608,7 @@
    "schritte": [
     {
      "t": 0.6,
-     "text": "Ein Dreieck soll mit dem Faktor k = 2 vom Zentrum Z aus vergrössert werden."
+     "text": "Ein Dreieck wird vom Streckzentrum Z aus vergrössert. Der Streckfaktor ist k = 2."
     },
     {
      "t": 3.5,
@@ -7627,14 +7628,14 @@
     },
     {
      "t": 20.1,
-     "text": "Merke: Jeder Bildpunkt liegt k-mal so weit vom Zentrum wie der Originalpunkt."
+     "text": "Merke: Jeder Bildpunkt liegt k-mal so weit vom Streckzentrum wie der Originalpunkt."
     }
    ],
    "datei": "clips/zentrische-streckung.mp4",
    "poster": "clips/zentrische-streckung.jpg",
    "quelle": "werkstatt/szenen/zentrische_streckung.py",
    "stand": "2026-12-24",
-   "rev": 1798124442
+   "rev": 1798125199
   },
   {
    "id": "dritte-potenz-wurzel",
@@ -7689,8 +7690,8 @@
     "M3K3-3a-3",
     "M3K3-3a-4"
    ],
-   "kernidee": "Man schreibt eine Zahl als Zahl zwischen 1 und 10 mal eine Zehnerpotenz. Die Hochzahl zählt, um wie viele Stellen das Komma wandert: nach links positiv, nach rechts negativ. Zum Ordnen vergleicht man zuerst die Hochzahlen.",
-   "merksatz": "Zahl zwischen 1 und 10 mal 10 hoch n. Grössere Hochzahl = grössere Zahl.",
+   "kernidee": "Man schreibt eine Zahl als Zahl zwischen 1 und 10 mal eine Zehnerpotenz. Der Exponent zählt, um wie viele Stellen der Dezimalpunkt wandert: nach links positiv, nach rechts negativ. Zum Ordnen vergleicht man zuerst die Exponenten.",
+   "merksatz": "Zahl zwischen 1 und 10 mal 10 hoch n. Grösserer Exponent = grössere Zahl.",
    "uebungen": [
     "m3-3a-sci",
     "m3-3a-negexp",
@@ -7704,30 +7705,30 @@
     },
     {
      "t": 3.5,
-     "text": "Schritt 1: Das Komma nach links schieben, bis eine Zahl zwischen 1 und 10 bleibt: 1.5."
+     "text": "Schritt 1: Dezimalpunkt nach links schieben, bis 1.5 dasteht (zwischen 1 und 10)."
     },
     {
      "t": 6.4,
-     "text": "Schritt 2: Das Komma ist 8 Stellen gewandert. Also mal 10 hoch 8."
+     "text": "Schritt 2: Der Punkt ist 8 Stellen gewandert. Also mal 10 hoch 8."
     },
     {
      "t": 9.8,
-     "text": "Schritt 3: Winzige Zahlen: Komma nach rechts, die Hochzahl wird negativ."
+     "text": "Schritt 3: Winzige Zahlen: Punkt nach rechts, der Exponent wird negativ."
     },
     {
      "t": 14.2,
-     "text": "Ordnen: Zuerst die Hochzahlen vergleichen. 9 · 10³ < 2 · 10⁴ < 1.5 · 10⁸."
+     "text": "Ordnen: Zuerst die Exponenten vergleichen. 9 · 10³ < 2 · 10⁴ < 1.5 · 10⁸."
     },
     {
      "t": 19.1,
-     "text": "Merke: Zahl zwischen 1 und 10 mal 10 hoch n. Die Hochzahl zählt die Stellen."
+     "text": "Merke: Zahl zwischen 1 und 10 mal 10 hoch n. Der Exponent zählt die Stellen."
     }
    ],
    "datei": "clips/wissenschaftliche-schreibweise.mp4",
    "poster": "clips/wissenschaftliche-schreibweise.jpg",
    "quelle": "werkstatt/szenen/wissenschaftlich.py",
    "stand": "2026-12-24",
-   "rev": 1798124437
+   "rev": 1798125189
   },
   {
    "id": "trinom-faktorisieren",
@@ -7768,8 +7769,8 @@
    "datei": "clips/trinom-faktorisieren.mp4",
    "poster": "clips/trinom-faktorisieren.jpg",
    "quelle": "werkstatt/szenen/trinom_faktorisieren.py",
-   "stand": "2026-11-22",
-   "rev": 1795363981
+   "stand": "2026-12-24",
+   "rev": 1798125149
   },
   {
    "id": "bruchterm-kuerzen",
@@ -7813,8 +7814,8 @@
    "datei": "clips/bruchterm-kuerzen.mp4",
    "poster": "clips/bruchterm-kuerzen.jpg",
    "quelle": "werkstatt/szenen/bruchterm_kuerzen.py",
-   "stand": "2026-11-22",
-   "rev": 1795363989
+   "stand": "2026-12-24",
+   "rev": 1798125002
   },
   {
    "id": "bruttozins-nettozins",
@@ -7822,8 +7823,8 @@
    "lernziele": [
     "M3K4-4a-1"
    ],
-   "kernidee": "Die Bank schreibt den Zins gut (Gutschrift). Der Bruttozins ist der ganze Zins. Davon werden 35 % Verrechnungssteuer abgezogen; was bleibt, ist der Nettozins. Der Saldo ist der Kontostand nach allen Gutschriften und Lastschriften.",
-   "merksatz": "Bruttozins − 35 % Verrechnungssteuer = Nettozins (65 %).",
+   "kernidee": "Die Bank schreibt den Zins gut (Gutschrift). Der Bruttojahreszins ist der ganze Zins. Ist er grösser als 200 Fr., werden 35 % Verrechnungssteuer abgezogen; was bleibt, ist der Nettojahreszins. Der Saldo ist der Kontostand nach allen Gutschriften und Lastschriften.",
+   "merksatz": "Bruttojahreszins − 35 % Verrechnungssteuer = Nettojahreszins (Steuer nur bei mehr als 200 Fr. Zins).",
    "uebungen": [
     "m3-4a-netto",
     "m3-4a-jz"
@@ -7832,19 +7833,19 @@
    "schritte": [
     {
      "t": 0.6,
-     "text": "Auf einem Sparkonto liegen 5000 Fr. Der Zinssatz ist 1 % pro Jahr."
+     "text": "Auf einem Sparkonto liegen 30 000 Fr. Der Zinssatz ist 1 % pro Jahr."
     },
     {
      "t": 3.5,
-     "text": "Schritt 1: Bruttozins: 1 % von 5000 Fr. = 50 Fr."
+     "text": "Schritt 1: Bruttojahreszins: 1 % von 30 000 Fr. = 300 Fr."
     },
     {
      "t": 8.4,
-     "text": "Schritt 2: Der Staat behält 35 % als Verrechnungssteuer: 17.50 Fr."
+     "text": "Schritt 2: Bei mehr als 200 Fr. Zins gehen 35 % Verrechnungssteuer weg: 105 Fr."
     },
     {
      "t": 14.3,
-     "text": "Schritt 3: Nettozins = 50 − 17.50 = 32.50 Fr. Das wird gutgeschrieben."
+     "text": "Schritt 3: Nettojahreszins = 300 − 105 = 195 Fr. Das wird gutgeschrieben."
     },
     {
      "t": 18.7,
@@ -7852,14 +7853,14 @@
     },
     {
      "t": 22.1,
-     "text": "Merke: Vom Bruttozins gehen 35 % Verrechnungssteuer weg. Es bleibt der Nettozins."
+     "text": "Merke: Brutto minus 35 % Verrechnungssteuer gibt netto – bei mehr als 200 Fr. Zins."
     }
    ],
    "datei": "clips/bruttozins-nettozins.mp4",
    "poster": "clips/bruttozins-nettozins.jpg",
    "quelle": "werkstatt/szenen/bruttozins.py",
    "stand": "2026-12-24",
-   "rev": 1798124371
+   "rev": 1798125012
   },
   {
    "id": "gauss-summe-kredit",
@@ -7948,7 +7949,7 @@
    "poster": "clips/autokosten-km.jpg",
    "quelle": "werkstatt/szenen/autokosten.py",
    "stand": "2026-12-24",
-   "rev": 1798124371
+   "rev": 1798124982
   },
   {
    "id": "kegel-sektorwinkel",
@@ -7992,7 +7993,7 @@
    "poster": "clips/kegel-sektorwinkel.jpg",
    "quelle": "werkstatt/szenen/kegel_sektor.py",
    "stand": "2026-12-24",
-   "rev": 1798124391
+   "rev": 1798125045
   },
   {
    "id": "zusammengesetzte-koerper-fassregel",
@@ -8038,7 +8039,7 @@
    "poster": "clips/zusammengesetzte-koerper-fassregel.jpg",
    "quelle": "werkstatt/szenen/fassregel.py",
    "stand": "2026-12-24",
-   "rev": 1798124387
+   "rev": 1798125036
   },
   {
    "id": "oktaeder-volumen",
@@ -8079,7 +8080,7 @@
    "poster": "clips/oktaeder-volumen.jpg",
    "quelle": "werkstatt/szenen/oktaeder_volumen.py",
    "stand": "2026-12-24",
-   "rev": 1798124414
+   "rev": 1798125067
   },
   {
    "id": "eckenwinkel-fussball",
@@ -8120,8 +8121,8 @@
    "datei": "clips/eckenwinkel-fussball.mp4",
    "poster": "clips/eckenwinkel-fussball.jpg",
    "quelle": "werkstatt/szenen/eckenwinkel_fussball.py",
-   "stand": "2026-11-22",
-   "rev": 1795364158
+   "stand": "2026-12-24",
+   "rev": 1798125025
   },
   {
    "id": "ungleichung-sachverhalt",
@@ -8146,7 +8147,7 @@
     },
     {
      "t": 5.4,
-     "text": "Schritt 2: Wie eine Gleichung lösen: durch 12 teilen. x ≤ 4.17."
+     "text": "Schritt 2: Wie eine Gleichung lösen: durch 12 teilen. x ≤ 4.16…"
     },
     {
      "t": 8.3,
@@ -8165,7 +8166,7 @@
    "poster": "clips/ungleichung-sachverhalt.jpg",
    "quelle": "werkstatt/szenen/ungleichung_text.py",
    "stand": "2026-12-24",
-   "rev": 1798124434
+   "rev": 1798125166
   },
   {
    "id": "diophantische-gleichung",
@@ -8205,7 +8206,7 @@
    "poster": "clips/diophantische-gleichung.jpg",
    "quelle": "werkstatt/szenen/diophantisch.py",
    "stand": "2026-12-24",
-   "rev": 1798124379
+   "rev": 1798125021
   },
   {
    "id": "ungleichungssystem-grafisch",
@@ -8245,8 +8246,8 @@
    "datei": "clips/ungleichungssystem-grafisch.mp4",
    "poster": "clips/ungleichungssystem-grafisch.jpg",
    "quelle": "werkstatt/szenen/ungleichungssystem.py",
-   "stand": "2026-11-22",
-   "rev": 1795364191
+   "stand": "2026-12-24",
+   "rev": 1798125163
   },
   {
    "id": "lotto-binomialkoeffizient",
@@ -8290,8 +8291,8 @@
    "datei": "clips/lotto-binomialkoeffizient.mp4",
    "poster": "clips/lotto-binomialkoeffizient.jpg",
    "quelle": "werkstatt/szenen/lotto.py",
-   "stand": "2026-11-22",
-   "rev": 1795364199
+   "stand": "2026-12-24",
+   "rev": 1798125057
   }
  ]
 }

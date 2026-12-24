@@ -20,8 +20,9 @@ class Clip(MatheoSzene):
                   ).move_to(V(-2.8, -0.1))
         gitter = VGroup(*[Line(ax.c2p(x, -3), ax.c2p(x, 3), color="#DDD5C4", stroke_width=1.5) for x in range(-4, 5)],
                         *[Line(ax.c2p(-4, y), ax.c2p(4, y), color="#DDD5C4", stroke_width=1.5) for y in range(-3, 4)])
-        zahlen = VGroup(*[formel(str(x), 24).next_to(ax.c2p(x, 0), DOWN, 0.12) for x in range(-4, 5) if x],
-                        *[formel(str(y), 24).next_to(ax.c2p(0, y), LEFT, 0.12) for y in range(-3, 4) if y])
+        zahlen = VGroup(*[formel(str(x), 24).next_to(ax.c2p(x, 0), DOWN, 0.22) for x in range(-4, 5) if x],
+                        *[formel(str(y), 24).next_to(ax.c2p(0, y), LEFT, 0.22) for y in range(-3, 4) if y])
+        zahlen[1].shift(LEFT * 0.3)      # −3: Platz für den Pfeil nach unten
         lx = formel("x", 34).next_to(ax.c2p(4, 0), RIGHT, 0.15)
         ly = formel("y", 34).next_to(ax.c2p(0, 3), UP, 0.1)
 
@@ -50,7 +51,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 4
-        self.schritt("Schritt 2: Negative Zahlen gehen nach links oder nach unten. Q(−3 | −2):")
+        self.schritt("Schritt 2: Minus heisst nach links oder nach unten. Hier liegt Q(−3 | −2).")
         q1 = Arrow(o, ax.c2p(-3, 0), buff=0, color=BLAU, stroke_width=6, tip_length=0.2)
         q2 = Arrow(ax.c2p(-3, 0), ax.c2p(-3, -2), buff=0, color=ROT, stroke_width=6, tip_length=0.2)
         self.play(GrowArrow(q1))

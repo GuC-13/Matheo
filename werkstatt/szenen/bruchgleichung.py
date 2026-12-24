@@ -2,12 +2,12 @@ from matheo_stil import *
 
 META = {
     "id": "gleichung-mit-bruechen",
-    "titel": "Gleichungen mit Brüchen – mit dem Hauptnenner malnehmen",
+    "titel": "Gleichungen mit Brüchen – mit dem gemeinsamen Nenner malnehmen",
     "lernziele": ["M2K1-1c-2", "M3K6-6a-5", "M2K1-1c-1"],
     "uebungen": ["m2-1c-fraceq", "m2-1c-eq"],
-    "kernidee": "Stehen Brüche in einer Gleichung, multipliziert man beide Seiten mit dem Hauptnenner. Dann "
+    "kernidee": "Stehen Brüche in einer Gleichung, multipliziert man beide Seiten mit dem gemeinsamen Nenner. Dann "
                 "verschwinden die Brüche, und man löst wie gewohnt. Probe nicht vergessen.",
-    "merksatz": "Beide Seiten mal den Hauptnenner – dann sind die Brüche weg.",
+    "merksatz": "Beide Seiten mal den gemeinsamen Nenner – dann sind die Brüche weg.",
 }
 
 
@@ -23,7 +23,7 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 2
-        self.schritt("Schritt 1: Der Hauptnenner von 2 und 3 ist 6. Beide Seiten mal 6 nehmen.")
+        self.schritt("Schritt 1: Der gemeinsame Nenner von 2 und 3 ist 6. Beide Seiten mal 6 nehmen.")
         z1 = MathTex(r"6\cdot\frac{x}{2} + 6\cdot\frac{x}{3} = 6\cdot 10", font_size=48).move_to(V(-2.6, 0.65))
         self.play(Write(z1))
         self.pause(1.5)
@@ -41,14 +41,14 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 5
-        self.schritt("Probe: 12 halbe sind 6, 12 drittel sind 4. Zusammen 10. Stimmt!")
+        self.schritt("Probe: Die Hälfte von 12 ist 6, ein Drittel ist 4. Zusammen 10. Stimmt!")
         p = formel(r"6 + 4 = 10\;\checkmark", 44, color=VIOLETT).move_to(V(X, -0.3))
         self.play(Write(p))
         self.pause(2.0)
 
         # 6
-        m = Text("Beide Seiten mal den\nHauptnenner → Brüche weg", font_size=28).move_to(V(X, 1.5))
-        self.schritt("Merke: Beide Seiten mit dem Hauptnenner malnehmen. Dann sind die Brüche weg.")
+        m = Text("Beide Seiten mal den\ngemeinsamen Nenner\n→ Brüche weg", font_size=28).move_to(V(X, 1.5))
+        self.schritt("Merke: Beide Seiten mit dem gemeinsamen Nenner malnehmen. Dann sind die Brüche weg.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
         self.pause(3.5)

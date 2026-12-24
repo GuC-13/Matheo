@@ -49,15 +49,15 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 5
-        q = Square(2.0, color=TINTE, stroke_width=3).move_to(V(0.2, -1.2))
-        falsch = Line(V(-0.8, -1.2), V(0.7, -0.2), color=TINTE, stroke_width=3)
+        q = Square(2.0, color=TINTE, stroke_width=3).move_to(V(-0.6, -1.2))
+        falsch = Line(V(-1.6, -1.2), V(-0.1, -0.2), color=TINTE, stroke_width=3)
         self.schritt("Achtung: Die Teile müssen gleich gross sein. Sonst ist es kein halbes Quadrat!")
         self.play(Create(q), Create(falsch))
-        self.play(Create(Cross(scale_factor=0.5, stroke_color=ROT, stroke_width=6).move_to(V(0.2, -1.2))))
+        self.play(Create(Cross(scale_factor=0.5, stroke_color=ROT, stroke_width=6).move_to(V(-0.6, -1.2))))
         self.pause(2.0)
 
         # 6
-        m = Text("Nenner: Anzahl gleicher Teile\nZähler: Anzahl gefärbter Teile", font_size=26).move_to(V(4.0, -0.3))
+        m = Text("Nenner: Anzahl gleicher Teile\nZähler: Anzahl gefärbter Teile", font_size=26).move_to(V(4.0, -0.5))
         self.schritt("Merke: Der Nenner zählt die gleichen Teile, der Zähler die gefärbten Teile.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)

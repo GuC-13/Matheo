@@ -41,7 +41,7 @@ class Clip(MatheoSzene):
         self.schritt("Schritt 2: B mit B' verbinden. Wo sich die zwei Linien kreuzen, liegt Z.")
         bb = Line(P["B"], BILD["B"], color=GRAU, stroke_width=3)
         self.play(Create(bb))
-        self.play(FadeIn(punkt(Z, ROT, 0.11)), Write(formel("Z", 36, color=ROT).move_to(Z + V(0.42, 0.05))))
+        self.play(FadeIn(punkt(Z, ROT, 0.11)), Write(formel("Z", 36, color=ROT).move_to(Z + V(-0.35, -0.38))))
         self.pause(2.0)
 
         # 4
@@ -56,8 +56,8 @@ class Clip(MatheoSzene):
 
         # 5
         self.schritt("Übrigens: Zwei Spiegelungen an senkrechten Achsen durch Z ergeben dieselbe Punktspiegelung.")
-        a1 = DashedLine(Z + V(-1.3, 0), Z + V(1.3, 0), color=ROT, stroke_width=3)
-        a2 = DashedLine(Z + V(0, -1.3), Z + V(0, 1.3), color=ROT, stroke_width=3)
+        a1 = DashedLine(Z + V(-0.95, 0), Z + V(0.95, 0), color=ROT, stroke_width=3)
+        a2 = DashedLine(Z + V(0, -0.95), Z + V(0, 0.95), color=ROT, stroke_width=3)
         self.play(Create(a1), Create(a2))
         self.play(Create(rechter_winkel(Z, Z + V(1, 0), Z + V(0, 1), 0.25, ROT)))
         self.pause(3.0)

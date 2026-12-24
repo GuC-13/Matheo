@@ -10,17 +10,17 @@ META = {
     "merksatz": "Steil = schnell. Waagrecht = Pause. Fallend = zurück.",
 }
 
-PKT = [(0, 0), (20, 4), (30, 4), (40, 6), (70, 0)]
+PKT = [(0, 0), (20, 3), (30, 3), (40, 6), (70, 0)]
 
 
 class Clip(MatheoSzene):
     def construct(self):
         self.titel("Weg-Zeit-Graphen lesen")
         ax = Axes(x_range=[0, 75, 10], y_range=[0, 7, 1], x_length=8.0, y_length=4.0, tips=False,
-                  axis_config={"color": TINTE, "stroke_width": 3}).move_to(V(-2.2, -0.3))
-        zx = VGroup(*[formel(str(i), 28).next_to(ax.c2p(i, 0), DOWN, 0.1) for i in range(0, 80, 10)])
-        zy = VGroup(*[formel(str(i), 28).next_to(ax.c2p(0, i), LEFT, 0.1) for i in range(0, 8, 2)])
-        lx = Text("Zeit (min)", font_size=20).next_to(ax.c2p(75, 0), DOWN, 0.4)
+                  axis_config={"color": TINTE, "stroke_width": 3}).move_to(V(-2.2, 0.0))
+        zx = VGroup(*[formel(str(i), 28).next_to(ax.c2p(i, 0), DOWN, 0.22) for i in range(0, 80, 10)])
+        zy = VGroup(*[formel(str(i), 28).next_to(ax.c2p(0, i), LEFT, 0.22) for i in range(0, 8, 2)])
+        lx = Text("Zeit (min)", font_size=20).next_to(ax.c2p(75, 0), DOWN, 0.6)
         ly = Text("Weg (km)", font_size=20).next_to(ax.c2p(0, 7), UP, 0.1)
         st = [Line(ax.c2p(*PKT[i]), ax.c2p(*PKT[i + 1]), stroke_width=6) for i in range(4)]
         farben = [BLAU, GRAU, VIOLETT, GRUEN]
@@ -32,7 +32,7 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 2
-        self.schritt("Schritt 1: Der Graph steigt. In 20 Minuten fährt man 4 km weit weg.")
+        self.schritt("Schritt 1: Der Graph steigt. In 20 Minuten fährt man 3 km weit weg.")
         self.play(Create(st[0].set_color(farben[0])))
         t1 = Text("fahren", font_size=24, color=BLAU).move_to(V(X, 1.8))
         self.play(FadeIn(t1))
@@ -46,7 +46,7 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 4
-        self.schritt("Dann geht es weiter – noch steiler. Steil heisst: schneller unterwegs.")
+        self.schritt("Dann 3 km in nur 10 Minuten: Der Graph ist steiler. Steil heisst schneller.")
         self.play(Create(st[2].set_color(farben[2])))
         t3 = Text("schneller fahren", font_size=24, color=VIOLETT).move_to(V(X, 0.6))
         self.play(FadeIn(t3))

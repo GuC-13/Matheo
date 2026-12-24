@@ -47,7 +47,7 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 6
-        m = Text("feste Kosten\n+ km · Kosten pro km\n: km", font_size=28).move_to(V(X + 0.4, -0.4))
+        m = Text("(feste Kosten\n+ km · Kosten pro km)\n: Anzahl km", font_size=28).move_to(V(X + 0.4, -0.4))
         self.schritt("Merke: Alle Kosten zusammenzählen und durch die km teilen.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)

@@ -26,7 +26,7 @@ class Clip(MatheoSzene):
                          (("A", A, V(-0.3, 0.25)), ("B", B, V(-0.3, -0.2)), ("C", C, V(0.05, 0.35)))])
         so = liste(["So geht's:", "1. Senkrecht zur Achse gehen", "2. Häuschen zählen",
                     "3. Gleich weit weitergehen", "4. Bildpunkte verbinden"], 1.3, 2.0, 26, 0.62)
-        so[0].set_color(BLAU)
+        so[0].set_color(BLAU).shift(UP * 0.25)
 
         # 1
         self.schritt("Die Achse ist wie ein Spiegel. Das Bild liegt genau gegenüber.")

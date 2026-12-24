@@ -2,12 +2,12 @@ from matheo_stil import *
 
 META = {
     "id": "steigung-naeherung",
-    "titel": "Kleine Steigungen: Wegstrecke statt waagrechter Strecke",
+    "titel": "Kleine Steigungen: Wegstrecke statt horizontaler Länge",
     "lernziele": ["M2K9-9b-3"],
     "uebungen": ["m2-9b-1", "m2-9b-hoehe"],
-    "kernidee": "Bei kleinen Steigungen ist die schräge Wegstrecke fast gleich lang wie die waagrechte Strecke. "
+    "kernidee": "Bei kleinen Steigungen ist die schräge Wegstrecke fast gleich lang wie die horizontale Länge. "
                 "Man darf darum näherungsweise mit der Wegstrecke rechnen. Mit Pythagoras sieht man: Der Fehler ist winzig.",
-    "merksatz": "Kleine Steigung: Wegstrecke ≈ waagrechte Strecke.",
+    "merksatz": "Kleine Steigung: Wegstrecke ≈ horizontale Länge.",
 }
 
 
@@ -28,8 +28,8 @@ class Clip(MatheoSzene):
         self.pause(2.0)
 
         # 2
-        self.schritt("Schritt 1: Bei kleiner Steigung: waagrecht ist fast gleich lang wie der Weg.")
-        f1 = formel(r"\text{waagrecht} \approx 1000 \text{ m}", 42, color=BLAU).move_to(V(-3.0, 1.6))
+        self.schritt("Schritt 1: Kleine Steigung: Die horizontale Länge ist fast gleich lang wie der Weg.")
+        f1 = formel(r"\text{horizontal} \approx 1000 \text{ m}", 42, color=BLAU).move_to(V(-3.0, 1.6))
         self.play(Write(f1))
         self.pause(1.5)
 
@@ -40,7 +40,7 @@ class Clip(MatheoSzene):
         self.pause(1.5)
 
         # 4
-        self.schritt("Schritt 3: Kontrolle mit Pythagoras: waagrecht 999.55 m – immer noch 3.0 %.")
+        self.schritt("Schritt 3: Kontrolle mit Pythagoras: horizontal 999.55 m – immer noch 3.0 %.")
         f3 = formel(r"\sqrt{1000^2 - 30^2} \approx 999.55", 40).move_to(V(X, 1.6))
         f4 = formel(r"30 : 999.55 \approx 3.0\,\%", 40, color=VIOLETT).move_to(V(X, 0.7))
         self.play(Write(f3))
@@ -48,7 +48,7 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 5
-        m = Text("Kleine Steigung:\nWegstrecke ≈ waagrechte Strecke", font_size=26).move_to(V(X + 0.4, -1.7))
+        m = Text("Kleine Steigung:\nWegstrecke ≈ horizontale Länge", font_size=26).move_to(V(X + 0.55, -1.7))
         self.schritt("Merke: Bei kleinen Steigungen darf man mit der Wegstrecke rechnen.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)

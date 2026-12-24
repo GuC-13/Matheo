@@ -22,8 +22,8 @@ class Clip(MatheoSzene):
             [V(-6.0, 0.2), V(-5.0, 0.9), V(-3.8, 0.5), V(-2.6, 1.4), V(-1.2, 1.2)])
         a, b = V(-5.6, 0.45), V(-1.6, 1.25)
         dorfA = VGroup(punkt(a, ROT, 0.11), Text("Au", font_size=24).next_to(a, DOWN, 0.12))
-        dorfB = VGroup(punkt(b, ROT, 0.11), Text("Berg", font_size=24).next_to(b, UP, 0.12))
-        ms = Text("1 : 50 000", font_size=26, weight=BOLD).move_to(V(-1.5, -0.45))
+        dorfB = VGroup(punkt(b, ROT, 0.11), Text("Berg", font_size=24).next_to(b, DOWN, 0.2))
+        ms = Text("1 : 50 000", font_size=26, weight=BOLD).move_to(V(-1.85, -0.4))
 
         # 1
         self.schritt("Auf der Karte steht der Massstab 1 : 50 000.")
@@ -40,7 +40,7 @@ class Clip(MatheoSzene):
         lin = Line(a, b, color=BLAU, stroke_width=5)
         self.schritt("Schritt 1: Auf der Karte messen. Von Au nach Berg sind es 6 cm (Luftlinie).")
         self.play(Create(lin))
-        self.play(Write(Text("6 cm", font_size=26, color=BLAU).move_to((a + b) / 2 + V(0.2, 0.4))))
+        self.play(Write(Text("6 cm", font_size=26, color=BLAU).move_to((a + b) / 2 + V(0.95, -0.2))))
         self.pause(2.0)
 
         # 4

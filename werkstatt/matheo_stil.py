@@ -25,7 +25,7 @@ GRAU = "#8A93A6"
 SCHRIFT = "Avenir Next"
 
 config.background_color = PAPIER
-Text.set_default(font=SCHRIFT, color=TINTE)
+Text.set_default(font=SCHRIFT, color=TINTE, line_spacing=0.75)      # mehrzeilige Texte: Zeilen berühren sich nicht
 MathTex.set_default(color=TINTE)
 Tex.set_default(color=TINTE)
 Line.set_default(color=TINTE)

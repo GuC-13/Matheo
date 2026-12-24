@@ -43,7 +43,7 @@ class Clip(MatheoSzene):
         # 2
         self.schritt("Schritt 1: Für jede Seite gibt es ein Rechteck. Es ist so breit wie die Seite und so hoch wie das Prisma.")
         self.play(LaggedStart(*[FadeIn(r) for r in recs], lag_ratio=0.4))
-        bl = VGroup(*[Text(str(b), font_size=24).next_to(r, DOWN, 0.1) for b, r in zip(breiten, recs)])
+        bl = VGroup(*[Text(str(b), font_size=24).move_to(r.get_bottom() + UP * 0.3) for b, r in zip(breiten, recs)])
         self.play(FadeIn(bl))
         self.pause(2.0)
 

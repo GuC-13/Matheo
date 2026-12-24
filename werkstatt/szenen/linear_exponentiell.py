@@ -33,14 +33,14 @@ class Clip(MatheoSzene):
         # 2
         self.schritt("Schritt 1: Bei A kommen jede Woche 2 cm dazu. Immer plus 2: linear.")
         pa = VGroup(*[sprung(za[i].get_top() + UP * 0.1, za[i + 1].get_top() + UP * 0.1, 0.35, BLAU) for i in range(5)])
-        ta = VGroup(*[formel("+2", 24, color=BLAU).next_to(pa[i], UP, 0.02) for i in range(5)])
+        ta = VGroup(*[formel("+2", 24, color=BLAU).move_to(V(-2.95 + 1.3 * i, 1.3 + 0.86)) for i in range(5)])
         self.play(LaggedStart(*[Create(p) for p in pa], lag_ratio=0.2), FadeIn(ta))
         self.pause(2.0)
 
         # 3
         self.schritt("Schritt 2: Bei B verdoppelt sich die Höhe. Immer mal 2: exponentiell.")
         pb = VGroup(*[sprung(zb[i].get_top() + UP * 0.1, zb[i + 1].get_top() + UP * 0.1, 0.35, ROT) for i in range(5)])
-        tb = VGroup(*[formel(r"\cdot 2", 24, color=ROT).next_to(pb[i], UP, 0.02) for i in range(5)])
+        tb = VGroup(*[formel(r"\cdot 2", 24, color=ROT).move_to(V(-2.95 + 1.3 * i, -0.4 + 0.86)) for i in range(5)])
         self.play(LaggedStart(*[Create(p) for p in pb], lag_ratio=0.2), FadeIn(tb))
         self.pause(2.0)
 

@@ -26,7 +26,7 @@ class Clip(MatheoSzene):
         zb = Circle(R, color=TINTE, stroke_width=5).move_to(M)
         striche = VGroup(*[Line(pos(30 * i, R - 0.25), pos(30 * i, R), color=TINTE, stroke_width=4) for i in range(12)])
         zahlen = VGroup(*[Text(str(12 if i == 0 else i), font_size=24).move_to(pos(30 * i, R - 0.55)) for i in range(12)])
-        minute = Line(M, pos(0, R - 0.35), color=BLAU, stroke_width=6)
+        minute = Line(M, pos(0, 1.35), color=BLAU, stroke_width=6)
 
         # 1
         self.schritt("Der Minutenzeiger dreht in 60 Minuten einmal ganz herum: 360°.")
@@ -41,7 +41,7 @@ class Clip(MatheoSzene):
 
         # 3
         self.schritt("Schritt 2: In 20 Minuten dreht er 20 · 6° = 120°.")
-        sek = Sector(radius=1.2, start_angle=PI / 2, angle=-120 * DEGREES, arc_center=M, color=BLAU, fill_opacity=0.3, stroke_width=0)
+        sek = Sector(radius=1.0, start_angle=PI / 2, angle=-120 * DEGREES, arc_center=M, color=BLAU, fill_opacity=0.3, stroke_width=0)
         self.play(Rotate(minute, -120 * DEGREES, about_point=M), FadeIn(sek), run_time=2.0)
         f2 = formel(r"20 \cdot 6^\circ = 120^\circ", 42).move_to(V(X, 1.1))
         self.play(Write(f2))
@@ -50,7 +50,7 @@ class Clip(MatheoSzene):
         # 4
         self.schritt("Schritt 3: Der Stundenzeiger ist langsamer: 360° in 12 Stunden, also 30° pro Stunde.")
         f3 = formel(r"360^\circ : 12 = 30^\circ \text{ pro h}", 42, color=ROT).move_to(V(X, 0.0))
-        stunde = Line(M, pos(0, R - 0.9), color=ROT, stroke_width=8)
+        stunde = Line(M, pos(0, 0.85), color=ROT, stroke_width=8)
         self.play(Create(stunde))
         self.play(Rotate(stunde, -30 * DEGREES, about_point=M), run_time=1.5)
         self.play(Write(f3))

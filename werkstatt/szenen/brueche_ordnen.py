@@ -20,7 +20,7 @@ class Clip(MatheoSzene):
 
         # 1
         self.schritt("Welcher Bruch ist am grössten: zwei Drittel, drei Viertel oder fünf Achtel?")
-        br = VGroup(*[MathTex(r"\frac{%d}{%d}" % (z, n), font_size=60, color=f) for z, n, f in B]).arrange(RIGHT, buff=1.0).move_to(V(-3.4, 2.0))
+        br = VGroup(*[MathTex(r"\frac{%d}{%d}" % (z, n), font_size=52, color=f) for z, n, f in B]).arrange(RIGHT, buff=1.0).move_to(V(-3.4, 2.15))
         self.play(Write(br))
         self.pause(2.0)
 
@@ -32,9 +32,9 @@ class Clip(MatheoSzene):
 
         # 3
         self.schritt("Schritt 2: Alle Brüche erweitern, bis unten 24 steht.")
-        erw = VGroup(MathTex(r"\frac{2}{3} = \frac{16}{24}", font_size=46, color=BLAU),
-                     MathTex(r"\frac{3}{4} = \frac{18}{24}", font_size=46, color=GRUEN),
-                     MathTex(r"\frac{5}{8} = \frac{15}{24}", font_size=46, color=VIOLETT)).arrange(RIGHT, buff=0.5).move_to(V(-2.9, 0.7))
+        erw = VGroup(MathTex(r"\frac{2}{3} = \frac{16}{24}", font_size=42, color=BLAU),
+                     MathTex(r"\frac{3}{4} = \frac{18}{24}", font_size=42, color=GRUEN),
+                     MathTex(r"\frac{5}{8} = \frac{15}{24}", font_size=42, color=VIOLETT)).arrange(RIGHT, buff=0.5).move_to(V(-2.9, 0.7))
         self.play(LaggedStart(*[Write(e) for e in erw], lag_ratio=0.6))
         self.pause(2.0)
 
@@ -52,7 +52,7 @@ class Clip(MatheoSzene):
         self.pause(2.5)
 
         # 5
-        m = Text("Gleicher Nenner →\nder grössere Zähler gewinnt", font_size=28).move_to(V(X, -1.3))
+        m = Text("Gleicher Nenner →\nder grössere Zähler gewinnt", font_size=28).move_to(V(X, -1.4))
         self.schritt("Merke: Bei gleichem Nenner ist der Bruch mit dem grösseren Zähler grösser.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)

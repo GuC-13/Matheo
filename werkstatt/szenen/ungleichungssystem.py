@@ -15,9 +15,9 @@ class Clip(MatheoSzene):
     def construct(self):
         self.titel("Ungleichungssystem grafisch")
         ax = Axes(x_range=[0, 7, 1], y_range=[0, 7, 1], x_length=4.6, y_length=4.6, tips=False,
-                  axis_config={"color": TINTE, "stroke_width": 2}).move_to(V(-3.3, -0.3))
-        xl = VGroup(*[formel(str(i), 22).next_to(ax.c2p(i, 0), DOWN, 0.12) for i in range(1, 7)])
-        yl = VGroup(*[formel(str(i), 22).next_to(ax.c2p(0, i), LEFT, 0.12) for i in range(1, 7)])
+                  axis_config={"color": TINTE, "stroke_width": 2}).move_to(V(-3.3, -0.1))
+        xl = VGroup(*[formel(str(i), 22).next_to(ax.c2p(i, 0), DOWN, 0.22) for i in range(1, 7)])
+        yl = VGroup(*[formel(str(i), 22).next_to(ax.c2p(0, i), LEFT, 0.22) for i in range(1, 7)])
         X = 3.3
 
         # 1

@@ -29,9 +29,9 @@ class Clip(MatheoSzene):
 
         # 3
         self.schritt("Schritt 2: Jedes Jahr mal 1.2: 1000, 1200, 1440, 1728 …")
-        z = VGroup(*[formel(str(w).replace("000", "\\,000") if w == 1000 else str(w), 40).move_to(V(-5.3 + 2.0 * i, 0.7)) for i, w in enumerate(W)])
+        z = VGroup(*[formel(str(w), 40).move_to(V(-5.3 + 2.0 * i, 0.4)) for i, w in enumerate(W)])
         bs = VGroup(*[sprung(z[i].get_top() + UP * 0.1, z[i + 1].get_top() + UP * 0.1, 0.4, GRUEN) for i in range(3)])
-        ts = VGroup(*[formel(r"\cdot 1.2", 24, color=GRUEN).next_to(bs[i], UP, 0.02) for i in range(3)])
+        ts = VGroup(*[formel(r"\cdot 1.2", 24, color=GRUEN).move_to(V(-4.3 + 2.0 * i, 0.4 + 1.04)) for i in range(3)])
         self.play(FadeIn(z[0]))
         for i in range(3):
             self.play(Create(bs[i]), FadeIn(ts[i]), FadeIn(z[i + 1]))
@@ -39,7 +39,7 @@ class Clip(MatheoSzene):
 
         # 4
         ax = Axes(x_range=[0, 4, 1], y_range=[0, 1800, 600], x_length=3.4, y_length=2.4, tips=False,
-                  axis_config={"color": TINTE, "stroke_width": 2, "include_ticks": False}).move_to(V(-3.4, -1.4))
+                  axis_config={"color": TINTE, "stroke_width": 2, "include_ticks": False}).move_to(V(-3.4, -1.45))
         bal = VGroup(*[Rectangle(width=0.5, height=ax.c2p(0, w)[1] - ax.c2p(0, 0)[1], stroke_width=0,
                                  fill_color=BLAU, fill_opacity=0.6).move_to(ax.c2p(i + 0.5, 0), aligned_edge=DOWN) for i, w in enumerate(W)])
         self.schritt("Schritt 3: In der Grafik wird jeder Balken um ein Fünftel grösser.")

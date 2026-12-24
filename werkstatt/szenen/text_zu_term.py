@@ -42,12 +42,12 @@ class Clip(MatheoSzene):
 
         # 4
         self.schritt("Schritt 3: Ist das Heft 4 Fr. teuer, setzen wir x = 4 ein: Der Rucksack kostet 14 Fr.")
-        e = formel(r"2 \cdot (4 + 3) = 14", 44, color=ROT).move_to(V(X + 1.9, -1.2))
+        e = formel(r"2 \cdot (4 + 3) = 14", 44, color=ROT).move_to(V(X + 2.35, -1.2))
         self.play(Write(e))
         self.pause(2.5)
 
         # 5
-        m = Text("unbekannt → x\n«mehr» = +   «weniger» = −\n«doppelt» = · 2", font_size=28).move_to(V(X + 1.8, 0.5))
+        m = Text("unbekannt → x\n«mehr» = +\n«weniger» = −\n«doppelt» = · 2", font_size=28).move_to(V(X + 1.9, 0.9))
         self.schritt("Merke: Unbekanntes heisst x. «Mehr» ist plus, «weniger» ist minus, «doppelt» ist mal 2.")
         self.play(FadeIn(m))
         self.merksatz(m, GRUEN)
