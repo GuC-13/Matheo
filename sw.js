@@ -1,4 +1,4 @@
-const CACHE_NAME = "matheo-cache-v5";
+const CACHE_NAME = "matheo-cache-v6";
 const FILES_TO_CACHE = ["./", "./index.html", "./daten/katalog.json"];
 
 self.addEventListener("install", (event) => {
@@ -6,9 +6,10 @@ self.addEventListener("install", (event) => {
   self.skipWaiting();
 });
 
+// Nur eigene alte Versionen löschen: andere Apps liegen unter derselben Adresse
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith("matheo-cache-") && k !== CACHE_NAME).map((k) => caches.delete(k))))
   );
   self.clients.claim();
 });
