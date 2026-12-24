@@ -4,7 +4,7 @@ META = {
     "id": "fuellgraph",
     "titel": "Füllgraphen – wie schnell steigt das Wasser?",
     "lernziele": ["M2K3-3a-2"],
-    "uebungen": ["m2-3a-fuell", "m2-3a-typ", "m2-3a-1"],
+    "uebungen": ["m2-3a-fuell"],
     "kernidee": "Fliesst gleichmässig Wasser in ein Gefäss, steigt der Pegel in schmalen Teilen schnell (steiler "
                 "Graph) und in breiten Teilen langsam (flacher Graph). Ein gerades Gefäss gibt eine Gerade.",
     "merksatz": "Schmal → steil. Breit → flach. Gerades Gefäss → gerade Linie.",

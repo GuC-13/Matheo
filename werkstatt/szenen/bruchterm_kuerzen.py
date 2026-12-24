@@ -4,7 +4,7 @@ META = {
     "id": "bruchterm-kuerzen",
     "titel": "Bruchterme kürzen – erst faktorisieren",
     "lernziele": ["M3K3-3b-4"],
-    "uebungen": ["m3-3b-3", "m3-3b-4"],
+    "uebungen": ["m3-3b-4", "m3-3b-2"],
     "kernidee": "Kürzen darf man nur Faktoren, nie einzelne Summanden. Darum zerlegt man Zähler und Nenner zuerst in "
                 "Produkte (ausklammern, binomische Formel). Dann streicht man gleiche Faktoren oben und unten.",
     "merksatz": "Aus Summen kürzen nur die Dummen: zuerst faktorisieren, dann kürzen.",

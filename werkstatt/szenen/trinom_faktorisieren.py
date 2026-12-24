@@ -4,7 +4,7 @@ META = {
     "id": "trinom-faktorisieren",
     "titel": "Trinome faktorisieren – zwei Zahlen suchen",
     "lernziele": ["M3K3-3b-3"],
-    "uebungen": ["m3-3b-3", "m3-3b-4", "m3-3b-2"],
+    "uebungen": ["m3-3b-4", "m3-3b-3"],
     "kernidee": "Bei x² + bx + c sucht man zwei Zahlen, deren Produkt c und deren Summe b ist. Dann gilt "
                 "x² + bx + c = (x + p)(x + q). Beispiel: x² + 7x + 12 = (x + 3)(x + 4), weil 3 · 4 = 12 und 3 + 4 = 7.",
     "merksatz": "x² + bx + c: Zwei Zahlen mit Produkt c und Summe b.",

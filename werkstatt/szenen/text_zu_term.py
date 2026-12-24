@@ -4,7 +4,7 @@ META = {
     "id": "text-zu-term",
     "titel": "Vom Text zum Term – Wörter in Rechenzeichen übersetzen",
     "lernziele": ["M1K8-8a-1"],
-    "uebungen": ["8a-1", "2b-sachterm"],
+    "uebungen": ["2b-sachterm", "2a-wortterm"],
     "kernidee": "Für eine unbekannte Zahl schreibt man eine Variable, z. B. x. Dann übersetzt man die Wörter: "
                 "«mehr» heisst plus, «weniger» minus, «doppelt so viel» mal 2.",
     "merksatz": "Unbekannt → x. «mehr» = +, «weniger» = −, «doppelt» = · 2.",

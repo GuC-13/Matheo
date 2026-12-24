@@ -4,7 +4,7 @@ META = {
     "id": "zeit-rechnet-mit-60",
     "titel": "Zeit rechnet mit 60 – Stunden und Minuten",
     "lernziele": ["M1K3-3b-2"],
-    "uebungen": ["3b-zeit"],          # Mathe-Duell-Übungen (IDs)
+    "uebungen": ["3b-zeitum", "3b-zeitrechnen", "3b-zeit"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "Eine Stunde hat 60 Minuten, nicht 100. Darum ist 0.5 h = 30 min, und beim Addieren "
                 "wird zuerst bis zur vollen Stunde aufgefüllt.",
     "merksatz": "1 h = 60 min. 0.5 h = 30 min, 0.25 h = 15 min. Beim Addieren: zuerst zur vollen Stunde auffüllen.",

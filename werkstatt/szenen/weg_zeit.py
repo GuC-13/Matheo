@@ -4,7 +4,7 @@ META = {
     "id": "weg-zeit-graph",
     "titel": "Weg-Zeit-Graphen lesen – steigen, waagrecht, fallen",
     "lernziele": ["M2K3-3a-3", "M2K3-3a-4", "M3K1-1a-5"],
-    "uebungen": ["m2-3a-1", "m2-9a-v"],
+    "uebungen": ["m2-3a-wegzeit", "m2-3a-weggeschichte"],
     "kernidee": "Im Weg-Zeit-Graphen zeigt die Höhe, wie weit man von zu Hause weg ist. Steigt der Graph, entfernt "
                 "man sich; je steiler, desto schneller. Waagrecht heisst Pause. Fällt er, kommt man zurück.",
     "merksatz": "Steil = schnell. Waagrecht = Pause. Fallend = zurück.",

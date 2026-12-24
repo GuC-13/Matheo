@@ -4,7 +4,7 @@ META = {
     "id": "wahrscheinlichkeit-laplace",
     "titel": "Wahrscheinlichkeit: günstige durch mögliche Ergebnisse",
     "lernziele": ["M2K7-7a-1", "M3K6-6a-10"],
-    "uebungen": ["m2-7a-1", "m2-7c-laplace", "5-dice"],
+    "uebungen": ["m2-7c-laplace", "5-dice", "5-bag"],
     "kernidee": "Sind alle Ergebnisse gleich wahrscheinlich, gilt: Wahrscheinlichkeit = günstige Ergebnisse durch "
                 "mögliche Ergebnisse. Man kann sie als Bruch, Dezimalzahl oder in Prozent angeben.",
     "merksatz": "P = günstige : mögliche Ergebnisse. Als Bruch, Dezimalzahl oder Prozent.",

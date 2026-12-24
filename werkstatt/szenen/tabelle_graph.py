@@ -4,7 +4,7 @@ META = {
     "id": "wertetabelle-graph",
     "titel": "Von der Wertetabelle zum Graphen",
     "lernziele": ["M2K3-3a-1", "M3K6-6a-8"],
-    "uebungen": ["m2-3a-1", "m3-1b-tabelle"],
+    "uebungen": ["bw-koord-tap", "m3-1b-tabelle"],
     "kernidee": "Jede Spalte der Tabelle ist ein Wertepaar und wird ein Punkt im Koordinatensystem: x nach rechts, "
                 "y nach oben. Verbindet man die Punkte, sieht man, wie sich die Grösse verändert.",
     "merksatz": "Jedes Wertepaar wird ein Punkt: x nach rechts, y nach oben.",

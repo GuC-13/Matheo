@@ -4,7 +4,7 @@ META = {
     "id": "textgleichung",
     "titel": "Textaufgaben mit Gleichungen lösen",
     "lernziele": ["M1K8-8b-2", "M3K7-7a-2", "M3K6-6a-7"],
-    "uebungen": ["8b-text", "8b-1", "m3-7b-text"],
+    "uebungen": ["8b-text", "8b-1"],
     "kernidee": "Die gesuchte Zahl heisst x. Den Text Satz für Satz in einen Term übersetzen und mit dem Ergebnis "
                 "gleichsetzen. Dann die Gleichung Schritt für Schritt lösen und die Probe machen.",
     "merksatz": "Gesucht = x. Text übersetzen, Gleichung lösen, Probe machen.",

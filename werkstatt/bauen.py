@@ -74,6 +74,8 @@ def meta_uebernehmen():
         c = nach_id.get(meta['id'])
         if not c:
             print('noch nicht gebaut:', f); continue
+        if os.path.basename(c['quelle']) != f:      # ältere Szene mit derselben ID darf den Clip nicht überschreiben
+            print(f"übergangen: {f} (Clip {c['id']} stammt aus {os.path.basename(c['quelle'])})"); continue
         for feld in ('titel', 'kernidee', 'merksatz', 'uebungen'):
             c[feld] = meta.get(feld, [] if feld == 'uebungen' else '')
     json.dump(kat, open(KATALOG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

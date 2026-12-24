@@ -2004,6 +2004,7 @@
    "stand": "2026-11-14",
    "rev": 1794661776,
    "uebungen": [
+    "3a-strich",
     "3a-chart",
     "3a-chart-tap"
    ]
@@ -2053,6 +2054,7 @@
    "stand": "2026-11-14",
    "rev": 1794661790,
    "uebungen": [
+    "3b-mass",
     "bw-mass-1"
    ]
   },
@@ -2097,6 +2099,8 @@
    "stand": "2026-11-14",
    "rev": 1794661806,
    "uebungen": [
+    "3b-zeitum",
+    "3b-zeitrechnen",
     "3b-zeit"
    ]
   },
@@ -5942,8 +5946,8 @@
    "kernidee": "Für eine unbekannte Zahl schreibt man eine Variable, z. B. x. Dann übersetzt man die Wörter: «mehr» heisst plus, «weniger» minus, «doppelt so viel» mal 2.",
    "merksatz": "Unbekannt → x. «mehr» = +, «weniger» = −, «doppelt» = · 2.",
    "uebungen": [
-    "8a-1",
-    "2b-sachterm"
+    "2b-sachterm",
+    "2a-wortterm"
    ],
    "dauer": 23.9,
    "schritte": [
@@ -6031,8 +6035,7 @@
    "merksatz": "Gesucht = x. Text übersetzen, Gleichung lösen, Probe machen.",
    "uebungen": [
     "8b-text",
-    "8b-1",
-    "m3-7b-text"
+    "8b-1"
    ],
    "dauer": 26.9,
    "schritte": [
@@ -6366,16 +6369,17 @@
   },
   {
    "id": "gleichung-mit-bruechen",
-   "titel": "Gleichungen mit Brüchen – die Nenner loswerden",
+   "titel": "Gleichungen mit Brüchen – mit dem gemeinsamen Nenner malnehmen",
    "lernziele": [
     "M2K1-1c-2",
     "M3K6-6a-5",
     "M2K1-1c-1"
    ],
-   "kernidee": "Multipliziert man beide Seiten mit einem gemeinsamen Nenner, verschwinden alle Brüche. Übrig bleibt eine gewöhnliche Gleichung.",
-   "merksatz": "Gleichung mit Brüchen: beide Seiten mit dem gemeinsamen Nenner multiplizieren – jeden Summanden!",
+   "kernidee": "Stehen Brüche in einer Gleichung, multipliziert man beide Seiten mit dem gemeinsamen Nenner. Dann verschwinden die Brüche, und man löst wie gewohnt. Probe nicht vergessen.",
+   "merksatz": "Beide Seiten mal den gemeinsamen Nenner – dann sind die Brüche weg.",
    "uebungen": [
-    "m2-1c-fraceq"
+    "m2-1c-fraceq",
+    "m2-1c-eq"
    ],
    "dauer": 23.3,
    "schritte": [
@@ -6462,7 +6466,7 @@
    "kernidee": "Jede Spalte der Tabelle ist ein Wertepaar und wird ein Punkt im Koordinatensystem: x nach rechts, y nach oben. Verbindet man die Punkte, sieht man, wie sich die Grösse verändert.",
    "merksatz": "Jedes Wertepaar wird ein Punkt: x nach rechts, y nach oben.",
    "uebungen": [
-    "m2-3a-1",
+    "bw-koord-tap",
     "m3-1b-tabelle"
    ],
    "dauer": 24.3,
@@ -6505,8 +6509,8 @@
    "kernidee": "Im Weg-Zeit-Graphen zeigt die Höhe, wie weit man von zu Hause weg ist. Steigt der Graph, entfernt man sich; je steiler, desto schneller. Waagrecht heisst Pause. Fällt er, kommt man zurück.",
    "merksatz": "Steil = schnell. Waagrecht = Pause. Fallend = zurück.",
    "uebungen": [
-    "m2-3a-1",
-    "m2-9a-v"
+    "m2-3a-wegzeit",
+    "m2-3a-weggeschichte"
    ],
    "dauer": 25.3,
    "schritte": [
@@ -6596,9 +6600,7 @@
    "kernidee": "Fliesst gleichmässig Wasser in ein Gefäss, steigt der Pegel in schmalen Teilen schnell (steiler Graph) und in breiten Teilen langsam (flacher Graph). Ein gerades Gefäss gibt eine Gerade.",
    "merksatz": "Schmal → steil. Breit → flach. Gerades Gefäss → gerade Linie.",
    "uebungen": [
-    "m2-3a-fuell",
-    "m2-3a-typ",
-    "m2-3a-1"
+    "m2-3a-fuell"
    ],
    "dauer": 23.6,
    "schritte": [
@@ -7018,9 +7020,9 @@
    "kernidee": "Sind alle Ergebnisse gleich wahrscheinlich, gilt: Wahrscheinlichkeit = günstige Ergebnisse durch mögliche Ergebnisse. Man kann sie als Bruch, Dezimalzahl oder in Prozent angeben.",
    "merksatz": "P = günstige : mögliche Ergebnisse. Als Bruch, Dezimalzahl oder Prozent.",
    "uebungen": [
-    "m2-7a-1",
     "m2-7c-laplace",
-    "5-dice"
+    "5-dice",
+    "5-bag"
    ],
    "dauer": 27.07,
    "schritte": [
@@ -7377,9 +7379,9 @@
    "kernidee": "Bei einer proportionalen Zuordnung ist y immer gleich viel mal x. Dieser Faktor a ist der Preis pro Einheit und gleichzeitig die Steigung der Geraden: y = a · x. Die Gerade geht durch den Nullpunkt.",
    "merksatz": "Proportional: y = a · x. a ist der Wert für 1 Einheit und die Steigung.",
    "uebungen": [
-    "m3-1a-1",
     "m3-1a-gleichung",
-    "m3-1a-graph-m"
+    "m3-1a-graph-m",
+    "m3-1a-1"
    ],
    "dauer": 24.57,
    "schritte": [
@@ -7739,9 +7741,8 @@
    "kernidee": "Bei x² + bx + c sucht man zwei Zahlen, deren Produkt c und deren Summe b ist. Dann gilt x² + bx + c = (x + p)(x + q). Beispiel: x² + 7x + 12 = (x + 3)(x + 4), weil 3 · 4 = 12 und 3 + 4 = 7.",
    "merksatz": "x² + bx + c: Zwei Zahlen mit Produkt c und Summe b.",
    "uebungen": [
-    "m3-3b-3",
     "m3-3b-4",
-    "m3-3b-2"
+    "m3-3b-3"
    ],
    "dauer": 22.7,
    "schritte": [
@@ -7781,8 +7782,8 @@
    "kernidee": "Kürzen darf man nur Faktoren, nie einzelne Summanden. Darum zerlegt man Zähler und Nenner zuerst in Produkte (ausklammern, binomische Formel). Dann streicht man gleiche Faktoren oben und unten.",
    "merksatz": "Aus Summen kürzen nur die Dummen: zuerst faktorisieren, dann kürzen.",
    "uebungen": [
-    "m3-3b-3",
-    "m3-3b-4"
+    "m3-3b-4",
+    "m3-3b-2"
    ],
    "dauer": 24.8,
    "schritte": [

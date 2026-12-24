@@ -4,7 +4,7 @@ META = {
     "id": "groessen-komma-wandert",
     "titel": "Längen umrechnen – das Komma wandert",
     "lernziele": ["M1K3-3b-1"],
-    "uebungen": ["bw-mass-1"],          # Mathe-Duell-Übungen (IDs)
+    "uebungen": ["3b-mass", "bw-mass-1"],          # Mathe-Duell-Übungen (IDs)
     "kernidee": "In der Stellentafel bleiben die Ziffern stehen. Beim Wechsel der Einheit rückt nur das Komma "
                 "hinter die Spalte der neuen Einheit; leere Spalten werden mit 0 gefüllt.",
     "merksatz": "Kleinere Einheit → grössere Masszahl (×10 pro Spalte). Grössere Einheit → kleinere Masszahl (:10 pro Spalte).",

@@ -4,7 +4,7 @@ META = {
     "id": "geradengleichung-sachverhalt",
     "titel": "Vom Sachverhalt zur Geradengleichung y = a · x",
     "lernziele": ["M3K1-1a-1"],
-    "uebungen": ["m3-1a-1", "m3-1a-gleichung", "m3-1a-graph-m"],
+    "uebungen": ["m3-1a-gleichung", "m3-1a-graph-m", "m3-1a-1"],
     "kernidee": "Bei einer proportionalen Zuordnung ist y immer gleich viel mal x. Dieser Faktor a ist der Preis pro Einheit "
                 "und gleichzeitig die Steigung der Geraden: y = a · x. Die Gerade geht durch den Nullpunkt.",
     "merksatz": "Proportional: y = a · x. a ist der Wert für 1 Einheit und die Steigung.",
